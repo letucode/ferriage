@@ -93,14 +93,3 @@ devecocli build
 本项目以 [Apache License 2.0](LICENSE) 发布，版权与商标声明见 [NOTICE](NOTICE)。
 
 原生媒体依赖（FFmpeg、libvpx、openh264、libaom、LAME、libogg、libvorbis、Kvazaar 等）的许可证、版本与源码信息见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。如分发二进制产物，请自行确保满足 LGPL 等第三方许可证的全部义务。
-
-## 参与贡献
-
-欢迎通过 GitHub Issue 反馈问题或提交 Pull Request。提交前请：
-
-- 遵循 Conventional Commits 提交信息规范；
-- 确保 `devecocli build` 通过；
-- 不要提交签名材料、证书、密码或 `local.properties`；
-- 涉及权限、隐私或第三方依赖变更时，同步更新相关文档与声明。
-
-安全敏感问题请勿公开提交 Issue，请通过仓库维护者的私密渠道或 GitHub Security Advisories 联系。

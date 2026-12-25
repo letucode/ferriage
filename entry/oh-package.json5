@@ -4,7 +4,7 @@
   "description": "HarmonyOS application module",
   "main": "",
   "author": "",
-  "license": "",
+  "license": "Apache-2.0",
   "dependencies": {
     "libffmpegbridge.so": "file:./src/main/cpp/types/libffmpegbridge"
   }

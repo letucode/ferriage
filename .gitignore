@@ -68,6 +68,3 @@ Thumbs.db
 # 杂项
 *.bak
 *.orig
-
-# 应用内法务正文（开发者本地编辑，不入库）
-/entry/src/main/resources/rawfile/legal/

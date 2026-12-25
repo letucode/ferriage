@@ -20,18 +20,14 @@ import {
   ROUTE_FILE_BACKUP,
   ROUTE_KEEP_SCREEN,
   ROUTE_LANGUAGE,
-  ROUTE_LICENSES,
   ROUTE_LOGIN,
   ROUTE_MEDIA_CAPABILITIES,
   ROUTE_NAVIGATION,
   ROUTE_PHOTO_BACKUP,
-  ROUTE_PRIVACY_POLICY,
   ROUTE_THEME,
   ROUTE_TRASH,
-  ROUTE_USER_AGREEMENT,
   createEmptyAccount
 } from '../model/Models';
-import { LegalDocKind } from '../model/LegalDocument';
 import { AccountSnapshot, AccountStore } from '../service/AccountStore';
 import { AccountCacheService } from '../service/AccountCacheService';
 import { AccountHealthService } from '../service/AccountHealthService';
@@ -58,8 +54,6 @@ import { ContactBackupView } from '../view/ContactBackupView';
 import { DiagnosticsView } from '../view/DiagnosticsView';
 import { FileBackupView } from '../view/FileBackupView';
 import { MediaCapabilitiesView } from '../view/MediaCapabilitiesView';
-import { LegalDocumentView } from '../view/LegalDocumentView';
-import { LicensesView } from '../view/LicensesView';
 import { LoginView } from '../view/LoginView';
 import { MainView } from '../view/MainView';
 import { PhotoBackupView } from '../view/PhotoBackupView';
@@ -903,12 +897,6 @@ struct Index {
       ContactBackupView({ account: this.current })
     } else if (name === ROUTE_FILE_BACKUP) {
       FileBackupView({ account: this.current })
-    } else if (name === ROUTE_LICENSES) {
-      LicensesView()
-    } else if (name === ROUTE_PRIVACY_POLICY) {
-      LegalDocumentView({ kind: LegalDocKind.Privacy })
-    } else if (name === ROUTE_USER_AGREEMENT) {
-      LegalDocumentView({ kind: LegalDocKind.Agreement })
     } else if (name === ROUTE_LOGIN) {
       LoginView({
         onLoggedIn: (account: CloudAccount): void => {

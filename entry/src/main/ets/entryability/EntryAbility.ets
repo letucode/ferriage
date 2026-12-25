@@ -35,7 +35,7 @@ import { AppLanguage, LanguageService } from '../service/LanguageService';
 /** 日志域 */
 const DOMAIN = 0x0000;
 /** 日志标签 */
-const TAG = 'NxtcloudAbility';
+const TAG = 'FerriageAbility';
 
 /** 主 EntryAbility */
 export default class EntryAbility extends UIAbility {

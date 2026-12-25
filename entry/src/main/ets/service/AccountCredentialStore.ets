@@ -17,9 +17,13 @@ export class CredentialResult {
 /** 账号凭据存储 */
 export class AccountCredentialStore {
   /** 新版 alias 前缀（128-bit 双哈希） */
-  private static readonly ALIAS_PREFIX: string = 'nxtcloud.account.v2.';
+  private static readonly ALIAS_PREFIX: string = 'ferriage.account.v2.';
   /** 旧版 alias 前缀，仅用于一次性迁移 */
-  private static readonly LEGACY_PREFIX: string = 'nxtcloud.account.';
+  private static readonly LEGACY_PREFIX: string = 'ferriage.account.';
+  /** 历史版本 alias 前缀（v2），用于兼容旧安装数据迁移 */
+  private static readonly OLD_V2_PREFIX: string = 'nxtcloud.account.v2.';
+  /** 历史版本 alias 前缀（v1），用于兼容旧安装数据迁移 */
+  private static readonly OLD_LEGACY_PREFIX: string = 'nxtcloud.account.';
 
   /** 31 基数滚动哈希，seed 与 multiplier 用于派生相互独立的散列段 */
   private static hashOf(accountId: string, seed: number, multiplier: number): number {
@@ -40,6 +44,18 @@ export class AccountCredentialStore {
   /** 旧版 alias：仅用于迁移历史数据 */
   private static legacyAliasOf(accountId: string): string {
     return `${AccountCredentialStore.LEGACY_PREFIX}${AccountCredentialStore.hashOf(accountId, 0, 31).toString(16)}`;
+  }
+
+  /** 历史 v2 alias：读取旧版凭据并迁移到新前缀 */
+  private static oldV2AliasOf(accountId: string): string {
+    const low: string = AccountCredentialStore.hashOf(accountId, 1, 31).toString(16);
+    const high: string = AccountCredentialStore.hashOf(accountId, 7, 131).toString(16);
+    return `${AccountCredentialStore.OLD_V2_PREFIX}${low}.${high}`;
+  }
+
+  /** 历史 v1 alias：读取旧版凭据并迁移到新前缀 */
+  private static oldLegacyAliasOf(accountId: string): string {
+    return `${AccountCredentialStore.OLD_LEGACY_PREFIX}${AccountCredentialStore.hashOf(accountId, 0, 31).toString(16)}`;
   }
 
   /** 字符串转字节 */
@@ -64,6 +80,8 @@ export class AccountCredentialStore {
       }
       // 同时清理可能残留的旧版 alias，避免重复条目
       AccountCredentialStore.removeByAlias(AccountCredentialStore.legacyAliasOf(accountId));
+      AccountCredentialStore.removeByAlias(AccountCredentialStore.oldV2AliasOf(accountId));
+      AccountCredentialStore.removeByAlias(AccountCredentialStore.oldLegacyAliasOf(accountId));
       const attributes = new Map<asset.Tag, asset.Value>();
       attributes.set(asset.Tag.ALIAS, alias);
       attributes.set(asset.Tag.SECRET, AccountCredentialStore.bytesOf(secret));
@@ -125,16 +143,25 @@ export class AccountCredentialStore {
       if (primary.status !== 'missing') {
         return primary;
       }
-      // 新版未命中：尝试旧版 alias 并迁移
-      const legacyAlias: string = AccountCredentialStore.legacyAliasOf(accountId);
-      const legacy: CredentialResult = AccountCredentialStore.queryByAlias(legacyAlias, accountId);
-      if (legacy.status === 'ok') {
-        if (AccountCredentialStore.save(accountId, legacy.secret)) {
-          AccountCredentialStore.removeByAlias(legacyAlias);
+      // 新版未命中：尝试历史 v2 alias 并迁移
+      const oldV2Alias: string = AccountCredentialStore.oldV2AliasOf(accountId);
+      const oldV2: CredentialResult = AccountCredentialStore.queryByAlias(oldV2Alias, accountId);
+      if (oldV2.status === 'ok') {
+        if (AccountCredentialStore.save(accountId, oldV2.secret)) {
+          AccountCredentialStore.removeByAlias(oldV2Alias);
         }
-        return legacy;
+        return oldV2;
       }
-      return legacy;
+      // 再尝试历史 v1 alias 并迁移
+      const oldLegacyAlias: string = AccountCredentialStore.oldLegacyAliasOf(accountId);
+      const oldLegacy: CredentialResult = AccountCredentialStore.queryByAlias(oldLegacyAlias, accountId);
+      if (oldLegacy.status === 'ok') {
+        if (AccountCredentialStore.save(accountId, oldLegacy.secret)) {
+          AccountCredentialStore.removeByAlias(oldLegacyAlias);
+        }
+        return oldLegacy;
+      }
+      return oldLegacy;
     } catch (error) {
       const outcome = new CredentialResult();
       outcome.status = 'error';
@@ -161,5 +188,7 @@ export class AccountCredentialStore {
     }
     AccountCredentialStore.removeByAlias(AccountCredentialStore.aliasOf(accountId));
     AccountCredentialStore.removeByAlias(AccountCredentialStore.legacyAliasOf(accountId));
+    AccountCredentialStore.removeByAlias(AccountCredentialStore.oldV2AliasOf(accountId));
+    AccountCredentialStore.removeByAlias(AccountCredentialStore.oldLegacyAliasOf(accountId));
   }
 }

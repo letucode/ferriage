@@ -4,8 +4,13 @@ Copyright 2026 Ferriage contributors
 This product includes software developed by third parties.
 See THIRD_PARTY_NOTICES.md for third-party component licenses and source links.
 
-Trademark notice:
+Ferriage 以 Apache License 2.0 发布，版权与第三方组件许可见 LICENSE、THIRD_PARTY_NOTICES.md。
+
+Trademark notice / 商标声明:
 Nextcloud is a trademark of Nextcloud GmbH. Ferriage is an independent
 third-party HarmonyOS client and is not affiliated with, endorsed by, or
 sponsored by Nextcloud GmbH. The Nextcloud name is used only to describe
 compatibility.
+Nextcloud 名称与图标商标归 Nextcloud GmbH 所有。Ferriage 是独立的 HarmonyOS
+第三方客户端，与 Nextcloud GmbH 无隶属、授权、赞助或合作关系，仅将 Nextcloud
+名称用于说明兼容关系。

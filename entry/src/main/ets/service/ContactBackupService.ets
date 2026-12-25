@@ -837,7 +837,7 @@ export class ContactBackupService {
   private static appendVCard(lines: string[], item: contact.Contact): void {
     lines.push('BEGIN:VCARD');
     lines.push('VERSION:3.0');
-    lines.push('PRODID:-//Nxtcloud//Contacts Backup//CN');
+    lines.push('PRODID:-//Ferriage//Contacts Backup//CN');
 
     const fullName: string = ContactBackupService.fullNameOf(item);
     lines.push(`FN:${ContactBackupService.escape(fullName)}`);

@@ -447,18 +447,12 @@ export const ROUTE_LANGUAGE: string = 'Language';
 export const ROUTE_DIAGNOSTICS: string = 'Diagnostics';
 /** 媒体能力诊断页路由名 */
 export const ROUTE_MEDIA_CAPABILITIES: string = 'MediaCapabilities';
-/** 开源许可与第三方组件页路由名 */
-export const ROUTE_LICENSES: string = 'Licenses';
 /** 媒体库备份页路由名 */
 export const ROUTE_PHOTO_BACKUP: string = 'PhotoBackup';
 /** 联系人备份页路由名 */
 export const ROUTE_CONTACT_BACKUP: string = 'ContactBackup';
 /** 文件备份页路由名 */
 export const ROUTE_FILE_BACKUP: string = 'FileBackup';
-/** 应用内隐私政策阅读页路由名 */
-export const ROUTE_PRIVACY_POLICY: string = 'PrivacyPolicy';
-/** 应用内用户协议阅读页路由名 */
-export const ROUTE_USER_AGREEMENT: string = 'UserAgreement';
 
 
 

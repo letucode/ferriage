@@ -2902,7 +2902,7 @@
     },
     {
       "name": "settings_about_sub",
-      "value": "查看开源许可等"
+      "value": "查看版本信息"
     },
     {
       "name": "settings_nav",
@@ -3114,7 +3114,7 @@
     },
     {
       "name": "settings_kw_about",
-      "value": "关于 版本 隐私 许可 致谢 商标"
+      "value": "关于 版本"
     },
     {
       "name": "toast_cleared",
@@ -4355,102 +4355,6 @@
     {
       "name": "about_subtitle",
       "value": "Nextcloud 第三方客户端"
-    },
-    {
-      "name": "about_licenses_title",
-      "value": "开源许可"
-    },
-    {
-      "name": "about_licenses_sub",
-      "value": "第三方组件与许可证"
-    },
-    {
-      "name": "licenses_title",
-      "value": "开源许可"
-    },
-    {
-      "name": "licenses_note_ffmpeg",
-      "value": "媒体解码与转码；构建时已关闭 GPL 组件"
-    },
-    {
-      "name": "licenses_note_libvpx",
-      "value": "VP8、VP9 编解码"
-    },
-    {
-      "name": "licenses_note_openh264",
-      "value": "H.264 解码"
-    },
-    {
-      "name": "licenses_note_libaom",
-      "value": "AV1 编解码"
-    },
-    {
-      "name": "licenses_note_lame",
-      "value": "MP3 编码"
-    },
-    {
-      "name": "licenses_note_libogg",
-      "value": "Ogg 容器解析"
-    },
-    {
-      "name": "licenses_note_libvorbis",
-      "value": "Vorbis 音频编解码"
-    },
-    {
-      "name": "licenses_note_kvazaar",
-      "value": "HEVC 编码"
-    },
-    {
-      "name": "licenses_note_other",
-      "value": "如 OpenSSL、Opus、dav1d 等"
-    },
-    {
-      "name": "licenses_other_name",
-      "value": "其他构建依赖"
-    },
-    {
-      "name": "licenses_other_license",
-      "value": "按各自许可证"
-    },
-    {
-      "name": "licenses_source_title",
-      "value": "源码与许可说明"
-    },
-    {
-      "name": "licenses_source_body",
-      "value": "本应用静态链接上述开源组件。依据 LGPL 等许可证要求，如需对应组件源码或可重新链接的目标文件，可通过 contact@example.com 与我们联系获取。\n各组件的著作权与许可归其各自作者所有，具体条款以组件发布方提供的许可证文本为准。"
-    },
-    {
-      "name": "licenses_trademark_title",
-      "value": "商标"
-    },
-    {
-      "name": "licenses_trademark_body",
-      "value": "Nextcloud 名称与图标商标归 Nextcloud GmbH 所有。本应用是独立的 HarmonyOS 第三方客户端，与 Nextcloud GmbH 无隶属关系。"
-    },
-    {
-      "name": "legal_doc_privacy_title",
-      "value": "隐私政策"
-    },
-    {
-      "name": "legal_doc_agreement_title",
-      "value": "用户协议"
-    },
-    {
-      "name": "legal_doc_loading",
-      "value": "加载中…"
-    },
-    {
-      "name": "legal_doc_empty",
-      "value": "协议内容尚未配置，请稍后再试。"
-    },
-    {
-      "name": "legal_doc_version_fmt",
-      "value": "版本：%s"
-    },
-    {
-      "name": "legal_doc_effective_fmt",
-      "value": "生效日期：%s"
     },
     {
       "name": "diag_title",

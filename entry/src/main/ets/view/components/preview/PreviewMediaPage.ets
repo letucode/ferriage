@@ -718,7 +718,7 @@ export struct PreviewVideoPage {
     }
     const headers: Record<string, string> = {};
     const mediaSource: media.MediaSource | undefined =
-      media.createMediaSourceWithUrl('https://progressive.nxtcloud.local/media.mp4', headers);
+      media.createMediaSourceWithUrl('https://progressive.ferriage.local/media.mp4', headers);
     if (mediaSource === undefined) {
       throw new Error('createMediaSourceWithUrl failed');
     }
@@ -2206,7 +2206,7 @@ export struct PreviewAudioPage {
     }
     const headers: Record<string, string> = {};
     const mediaSource: media.MediaSource | undefined =
-      media.createMediaSourceWithUrl('https://progressive.nxtcloud.local/audio.mp4', headers);
+      media.createMediaSourceWithUrl('https://progressive.ferriage.local/audio.mp4', headers);
     if (mediaSource === undefined) {
       throw new Error('createMediaSourceWithUrl failed');
     }

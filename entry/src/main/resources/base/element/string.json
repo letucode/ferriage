@@ -2902,7 +2902,7 @@
     },
     {
       "name": "settings_about_sub",
-      "value": "View open-source licenses and more"
+      "value": "View version information"
     },
     {
       "name": "settings_nav",
@@ -3114,7 +3114,7 @@
     },
     {
       "name": "settings_kw_about",
-      "value": "about version privacy license credits trademark"
+      "value": "about version"
     },
     {
       "name": "toast_cleared",
@@ -4355,102 +4355,6 @@
     {
       "name": "about_subtitle",
       "value": "Third-party Nextcloud client"
-    },
-    {
-      "name": "about_licenses_title",
-      "value": "Open-source licenses"
-    },
-    {
-      "name": "about_licenses_sub",
-      "value": "Third-party components and licenses"
-    },
-    {
-      "name": "licenses_title",
-      "value": "Open-source licenses and third-party components"
-    },
-    {
-      "name": "licenses_note_ffmpeg",
-      "value": "Media decoding and transcoding; GPL components disabled at build time"
-    },
-    {
-      "name": "licenses_note_libvpx",
-      "value": "VP8 / VP9 codecs"
-    },
-    {
-      "name": "licenses_note_openh264",
-      "value": "H.264 decoding"
-    },
-    {
-      "name": "licenses_note_libaom",
-      "value": "AV1 codecs"
-    },
-    {
-      "name": "licenses_note_lame",
-      "value": "MP3 encoding"
-    },
-    {
-      "name": "licenses_note_libogg",
-      "value": "Ogg container parsing"
-    },
-    {
-      "name": "licenses_note_libvorbis",
-      "value": "Vorbis audio codecs"
-    },
-    {
-      "name": "licenses_note_kvazaar",
-      "value": "HEVC encoding"
-    },
-    {
-      "name": "licenses_note_other",
-      "value": "Such as OpenSSL, Opus, and dav1d"
-    },
-    {
-      "name": "licenses_other_name",
-      "value": "Other build dependencies"
-    },
-    {
-      "name": "licenses_other_license",
-      "value": "Under their respective licenses"
-    },
-    {
-      "name": "licenses_source_title",
-      "value": "Source and license notes"
-    },
-    {
-      "name": "licenses_source_body",
-      "value": "This app statically links the open-source components above. To comply with LGPL and similar licenses, contact contact@example.com if you need the corresponding source code or relinkable object files.\nCopyright and licenses for each component belong to its authors; the license text published by the component owner prevails."
-    },
-    {
-      "name": "licenses_trademark_title",
-      "value": "Trademarks"
-    },
-    {
-      "name": "licenses_trademark_body",
-      "value": "The Nextcloud name and logo are trademarks of Nextcloud GmbH. This app is an independent HarmonyOS third-party client and isn\u0027t affiliated with Nextcloud GmbH."
-    },
-    {
-      "name": "legal_doc_privacy_title",
-      "value": "Privacy Policy"
-    },
-    {
-      "name": "legal_doc_agreement_title",
-      "value": "User Agreement"
-    },
-    {
-      "name": "legal_doc_loading",
-      "value": "Loading..."
-    },
-    {
-      "name": "legal_doc_empty",
-      "value": "Content isn\u0027t configured yet. Please add the in-app legal document file."
-    },
-    {
-      "name": "legal_doc_version_fmt",
-      "value": "Version: %s"
-    },
-    {
-      "name": "legal_doc_effective_fmt",
-      "value": "Effective: %s"
     },
     {
       "name": "diag_title",

@@ -19,7 +19,8 @@ Ferriage 是一个面向 HarmonyOS 的独立 Nextcloud 第三方客户端，使�
 - DevEco Studio
 - HarmonyOS SDK：`compileSdkVersion 26.0.1`、`targetSdkVersion 26.0.1`、`compatibleSdkVersion 6.1.1(24)`，`runtimeOS: HarmonyOS`
 - ohpm
-- HarmonyOS NDK / CMake / BiSheng 工具链（构建原生媒体桥接库所需）
+- HarmonyOS NDK / CMake / BiSheng 工具链
+- 构建完整原生媒体依赖时还需要（Windows + DevEco Studio 环境）：Git Bash、`git`、`curl`、`tar`、`Meson`、`CMake`、`Ninja`
 - 设备类型：phone、tablet、2in1
 
 ## 构建
@@ -34,15 +35,15 @@ ohpm install --all
 
 ### 2. 准备并构建原生媒体依赖
 
-原生库位于 `entry/src/main/cpp/`，源码与静态库不入库，需要本地生成。脚本默认 ABI 为 `arm64-v8a`，部分脚本支持传入 `x86_64` 或 `both`，具体用法以各脚本头部注释为准。
+原生库位于 `entry/src/main/cpp/`，源码与静态库不入库，需要本地生成。当前脚本按 Windows + DevEco Studio 默认路径编写；需要在 Git Bash 中执行，并通过 `OHOS_NDK`（优先）或 `DEVECO_HOME` 指定 HarmonyOS NDK / DevEco 安装路径。脚本默认 ABI 为 `arm64-v8a`，部分脚本支持传入 `x86_64` 或 `both`，具体用法以各脚本头部注释为准。
 
 ```bash
 cd entry/src/main/cpp
 
-# 拉取 FFmpeg、openh264、libaom 源码
+# 拉取 FFmpeg、openh264、libaom 源码（需要 git 与网络）
 bash fetch_sources.sh
 
-# 构建 openh264 与 libaom（FFmpeg 的前置依赖）
+# 构建 openh264 与 libaom（FFmpeg 的前置依赖；openh264 需要 Meson）
 bash build_openh264_ohos.sh
 bash build_aom_ohos.sh
 
@@ -54,8 +55,9 @@ ABI=arm64-v8a bash build_ffmpeg_trimmed.sh
 # ABI=arm64-v8a bash build_ffmpeg_ohos.sh
 ```
 
+- 如果仅需要无原生媒体能力的桩实现，可跳过上述原生依赖步骤：`CMakeLists.txt` 在找不到 FFmpeg 静态库时会自动回退构建 `ffmpeg_stub.cpp`，此时只需执行 `ohpm install --all` 并配置签名即可构建。
 - `build_external_deps_ohos.sh` 会额外构建 libvpx、LAME、libogg、libvorbis、Kvazaar，并读取 `entry/src/main/cpp/prebuilt/universal/` 下的 OpenSSL、Opus、dav1d 预编译包（仓库不入库，版本由本地环境决定）。
-- 如果仅需要无原生媒体能力的桩实现，可跳过上述步骤：`CMakeLists.txt` 在找不到 FFmpeg 静态库时会回退构建 `ffmpeg_stub.cpp`。
+- 非 Windows 环境目前未适配上述脚本；如需在 macOS/Linux 上使用原生媒体能力，请自行调整工具链路径，或使用上面的 stub 回退方式构建。
 
 ### 3. 构建 HAP
 
@@ -69,7 +71,11 @@ devecocli build
 
 ## 签名说明
 
-本仓库**不包含任何签名材料**。请使用 DevEco Studio 自动签名或自行准备调试/发布证书，并确保以下内容不被提交到版本库：
+本仓库**不包含任何签名材料和签名配置**，`build-profile.json5` 中也没有预设 `signingConfig`。请使用 DevEco Studio 打开工程后配置自动签名，或自行准备调试/发布证书与签名配置；在 DevEco Studio 中完成签名配置后会自动补充对应配置。
+
+如果使用命令行直接构建，请先确保已在 DevEco Studio 或 `build-profile.json5` 中配置可用的签名；未配置签名时请以实际构建输出为准。
+
+并请确保以下内容不被提交到版本库：
 
 - `.sign/`
 - `signature/`

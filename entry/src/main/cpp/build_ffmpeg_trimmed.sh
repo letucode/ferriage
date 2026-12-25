@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # 交叉编译 FFmpeg（LGPL，静态库）供媒体预览兼容层使用。
 # 前置：build_openh264_ohos.sh、build_aom_ohos.sh 已生成对应 ABI 的静态库。
-# 用法：ABI=arm64-v8a ./build_ffmpeg_ohos.sh
+# 用法：ABI=arm64-v8a ./build_ffmpeg_trimmed.sh
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

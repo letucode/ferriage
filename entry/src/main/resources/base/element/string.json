@@ -1,0 +1,4864 @@
+{
+  "string": [
+    {
+      "name": "biometric_reason",
+      "value": "Unlock app lock on this device"
+    },
+    {
+      "name": "photo_backup_permission_reason",
+      "value": "Back up photos and videos from this device to your Nextcloud"
+    },
+    {
+      "name": "contact_backup_permission_reason",
+      "value": "Back up contacts from this device to your Nextcloud"
+    },
+    {
+      "name": "file_backup_permission_reason",
+      "value": "Remember the backup folders you choose and keep access to them"
+    },
+    {
+      "name": "common_cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "common_confirm",
+      "value": "OK"
+    },
+    {
+      "name": "common_retry",
+      "value": "Retry"
+    },
+    {
+      "name": "common_close",
+      "value": "Close"
+    },
+    {
+      "name": "common_delete",
+      "value": "Delete"
+    },
+    {
+      "name": "common_remove",
+      "value": "Remove"
+    },
+    {
+      "name": "common_clear",
+      "value": "Clear"
+    },
+    {
+      "name": "common_clean",
+      "value": "Clean up"
+    },
+    {
+      "name": "common_apply",
+      "value": "Apply"
+    },
+    {
+      "name": "common_loading",
+      "value": "Loading…"
+    },
+    {
+      "name": "error_generic",
+      "value": "Something went wrong. Please try again."
+    },
+    {
+      "name": "error_network",
+      "value": "Network connection failed. Check your network and try again."
+    },
+    {
+      "name": "error_timeout",
+      "value": "Request timed out. Please try again."
+    },
+    {
+      "name": "error_permission",
+      "value": "Permission missing. Allow it in system settings."
+    },
+    {
+      "name": "error_unauthorized",
+      "value": "Your session has expired. Sign in again."
+    },
+    {
+      "name": "error_forbidden",
+      "value": "You don\u0027t have permission to do that."
+    },
+    {
+      "name": "error_not_found",
+      "value": "Content not found. It may have been deleted."
+    },
+    {
+      "name": "error_conflict",
+      "value": "An item with the same name already exists. Use a different name."
+    },
+    {
+      "name": "error_server",
+      "value": "Server temporarily unavailable. Please try again."
+    },
+    {
+      "name": "error_maintenance",
+      "value": "The server is under maintenance. Please try again later."
+    },
+    {
+      "name": "preview_no_online_editor",
+      "value": "Online editing is not enabled on this server. Using local preview."
+    },
+    {
+      "name": "diag_pdf_title",
+      "value": "PDF preview diagnostics"
+    },
+    {
+      "name": "diag_pdf_none",
+      "value": "No data. Open a PDF once."
+    },
+    {
+      "name": "diag_pdf_reason_auth",
+      "value": "Likely authentication or session failure: the page redirected to login, so Basic auth did not take effect (a login session may be required)."
+    },
+    {
+      "name": "diag_pdf_reason_route",
+      "value": "Viewer route unavailable: /apps/files/pdfviewer or /f/{fileId} returned 404 (app disabled or parameters invalid)."
+    },
+    {
+      "name": "diag_pdf_reason_forbidden",
+      "value": "No permission: the viewer route returned 403 (file access denied or a session is required)."
+    },
+    {
+      "name": "diag_pdf_reason_webview",
+      "value": "WebView load error: likely a network, certificate, or connection issue (see the error event\u0027s errorCode/errorInfo)."
+    },
+    {
+      "name": "diag_pdf_reason_blank",
+      "value": "Page loaded but content is blank: likely rendering or subresource authorization failed (see the content event)."
+    },
+    {
+      "name": "diag_pdf_reason_ready",
+      "value": "Marked as ready; if the page is still blank, it is likely a page style or frontend issue (see the content event)."
+    },
+    {
+      "name": "diag_pdf_reason_unknown",
+      "value": "No clear cause matched. Copy the full snapshot for further analysis."
+    },
+    {
+      "name": "error_rate_limited",
+      "value": "Too many requests. Please try again later."
+    },
+    {
+      "name": "error_cancelled",
+      "value": "Cancelled"
+    },
+    {
+      "name": "error_load",
+      "value": "Failed to load. Check your network and try again."
+    },
+    {
+      "name": "error_save",
+      "value": "Failed to save. Please try again."
+    },
+    {
+      "name": "error_create",
+      "value": "Failed to create. Please try again."
+    },
+    {
+      "name": "error_delete",
+      "value": "Failed to delete. Please try again."
+    },
+    {
+      "name": "error_rename",
+      "value": "Failed to rename. Please try again."
+    },
+    {
+      "name": "error_move",
+      "value": "Failed to move. Please try again."
+    },
+    {
+      "name": "error_upload",
+      "value": "Upload failed. Please try again later."
+    },
+    {
+      "name": "error_download",
+      "value": "Download failed. Check your network and try again."
+    },
+    {
+      "name": "error_restore",
+      "value": "Failed to restore. Please try again."
+    },
+    {
+      "name": "error_share",
+      "value": "Failed to share. Please try again later."
+    },
+    {
+      "name": "error_permission_update",
+      "value": "Failed to update permissions. Please try again."
+    },
+    {
+      "name": "error_remove",
+      "value": "Failed to remove. Please try again."
+    },
+    {
+      "name": "error_select_files",
+      "value": "Failed to select files. Please try again."
+    },
+    {
+      "name": "error_favorite",
+      "value": "Failed to update favorite. Please try again."
+    },
+    {
+      "name": "error_album_create",
+      "value": "Failed to create album. Please try again."
+    },
+    {
+      "name": "error_album_delete",
+      "value": "Failed to delete album. Please try again."
+    },
+    {
+      "name": "error_album_remove",
+      "value": "Failed to remove from album. Please try again."
+    },
+    {
+      "name": "error_backup_start",
+      "value": "Failed to start backup. Please try again."
+    },
+    {
+      "name": "error_add_folder",
+      "value": "Failed to add folder. Please try again."
+    },
+    {
+      "name": "error_remove_folder",
+      "value": "Failed to remove backup folder. Please try again."
+    },
+    {
+      "name": "error_check_target",
+      "value": "Cannot check the target location. Check your network and try again."
+    },
+    {
+      "name": "error_target_name",
+      "value": "Cannot generate a target name. Please try again."
+    },
+    {
+      "name": "error_link_create",
+      "value": "Failed to create link. Please try again."
+    },
+    {
+      "name": "error_share_cancel",
+      "value": "Failed to stop sharing. Please try again."
+    },
+    {
+      "name": "error_link_delete",
+      "value": "Failed to delete link. Please try again."
+    },
+    {
+      "name": "login_need_server",
+      "value": "Enter your Nextcloud server address"
+    },
+    {
+      "name": "login_flow_unsupported",
+      "value": "This server doesn\u0027t support browser sign-in. Use an app password instead."
+    },
+    {
+      "name": "login_info_incomplete",
+      "value": "The server returned incomplete sign-in information. Please try again."
+    },
+    {
+      "name": "login_network_failed",
+      "value": "Cannot connect to the server. Check the address and network."
+    },
+    {
+      "name": "login_poll_incomplete",
+      "value": "Authorization isn\u0027t complete yet. Finish signing in in your browser."
+    },
+    {
+      "name": "login_credentials_incomplete",
+      "value": "The server returned incomplete credentials. Please try again."
+    },
+    {
+      "name": "login_poll_network",
+      "value": "Network lost while waiting for authorization. Sign in again."
+    },
+    {
+      "name": "login_title",
+      "value": "Connect to a Nextcloud server"
+    },
+    {
+      "name": "login_busy",
+      "value": "Please wait…"
+    },
+    {
+      "name": "login_browser_button",
+      "value": "Sign in with browser"
+    },
+    {
+      "name": "login_show_manual",
+      "value": "Use an app password"
+    },
+    {
+      "name": "login_hide_manual",
+      "value": "Hide app password sign-in"
+    },
+    {
+      "name": "login_user_placeholder",
+      "value": "Login name or email"
+    },
+    {
+      "name": "login_app_password",
+      "value": "App password"
+    },
+    {
+      "name": "login_app_password_hint",
+      "value": "An app password is not your account password. Generate one in Nextcloud on the web under Settings → Security."
+    },
+    {
+      "name": "login_submit",
+      "value": "Sign in"
+    },
+    {
+      "name": "login_add_account",
+      "value": "Add account"
+    },
+    {
+      "name": "login_connecting",
+      "value": "Connecting to server…"
+    },
+    {
+      "name": "login_waiting",
+      "value": "Waiting for browser authorization"
+    },
+    {
+      "name": "login_browser_open_failed",
+      "value": "Couldn\u0027t open the browser. Check your default browser."
+    },
+    {
+      "name": "login_poll_timeout",
+      "value": "Authorization timed out. Start sign-in again."
+    },
+    {
+      "name": "login_reading_account",
+      "value": "Reading account info…"
+    },
+    {
+      "name": "login_fill_all",
+      "value": "Enter the server address, login name and app password."
+    },
+    {
+      "name": "login_verifying",
+      "value": "Verifying app password…"
+    },
+    {
+      "name": "login_account_unreadable",
+      "value": "Couldn\u0027t read account info. Check the login name and app password."
+    },
+    {
+      "name": "login_browser_opened",
+      "value": "Authorization page opened in your browser"
+    },
+    {
+      "name": "login_browser_return",
+      "value": "You\u0027ll return here automatically after you authorize."
+    },
+    {
+      "name": "login_cancel_wait",
+      "value": "Cancel waiting"
+    },
+    {
+      "name": "backup_account_unavailable",
+      "value": "This account isn\u0027t available. Sign in first."
+    },
+    {
+      "name": "backup_photos_permission",
+      "value": "Access to photos and videos isn\u0027t granted. Allow it in system settings."
+    },
+    {
+      "name": "backup_contacts_permission",
+      "value": "Access to contacts isn\u0027t granted. Allow it in system settings."
+    },
+    {
+      "name": "backup_enable_photo_or_video",
+      "value": "Turn on at least photos or videos."
+    },
+    {
+      "name": "backup_content_none_hint",
+      "value": "No photos or videos selected. Nothing will be backed up."
+    },
+    {
+      "name": "backup_need_folder",
+      "value": "Add a backup folder first."
+    },
+    {
+      "name": "backup_folder_unauthorized",
+      "value": "Backup folder access has expired. Remove and add it again."
+    },
+    {
+      "name": "backup_failed_photos",
+      "value": "Media backup failed. Please try again."
+    },
+    {
+      "name": "backup_failed_files",
+      "value": "File backup failed. Please try again."
+    },
+    {
+      "name": "backup_failed_contacts",
+      "value": "Contact backup failed. Please try again."
+    },
+    {
+      "name": "backup_scan_failed",
+      "value": "Failed to scan the folder. Please try again."
+    },
+    {
+      "name": "backup_read_contacts_failed",
+      "value": "Failed to read contacts. Check permissions and try again."
+    },
+    {
+      "name": "backup_remote_path_unknown",
+      "value": "Cannot determine the cloud path. Please try again."
+    },
+    {
+      "name": "backup_remote_dir_failed",
+      "value": "Failed to create the cloud folder. Please try again later."
+    },
+    {
+      "name": "backup_upload_failed",
+      "value": "Upload failed. Please try again later."
+    },
+    {
+      "name": "backup_failure_title",
+      "value": "Backup failure details"
+    },
+    {
+      "name": "backup_failure_retry_backup",
+      "value": "Retry backup"
+    },
+    {
+      "name": "backup_failure_view_reason",
+      "value": "View reason"
+    },
+    {
+      "name": "backup_failure_retry_item",
+      "value": "Retry"
+    },
+    {
+      "name": "backup_failure_reverify_item",
+      "value": "Re-verify"
+    },
+    {
+      "name": "backup_status_reverifying",
+      "value": "Verifying remote content…"
+    },
+    {
+      "name": "backup_verify_degraded_toast",
+      "value": "%d item(s) were verified by size only (server did not provide checksums)"
+    },
+    {
+      "name": "backup_failure_ignore",
+      "value": "Ignore"
+    },
+    {
+      "name": "backup_failure_ignore_done",
+      "value": "Item ignored. It will not be retried."
+    },
+    {
+      "name": "backup_failure_retry_all",
+      "value": "Retry all"
+    },
+    {
+      "name": "backup_failure_attempts",
+      "value": "Attempted %d times"
+    },
+    {
+      "name": "backup_failure_more_items",
+      "value": "Showing the first %d items only"
+    },
+    {
+      "name": "backup_failure_media_fallback",
+      "value": "Media file"
+    },
+    {
+      "name": "backup_retry_still_failed",
+      "value": "Retry finished. %d item(s) still failed; details are shown."
+    },
+    {
+      "name": "backup_retry_item_done",
+      "value": "This item was backed up successfully"
+    },
+    {
+      "name": "backup_retry_item_failed",
+      "value": "This item still failed. See the reason."
+    },
+    {
+      "name": "backup_reason_unknown_title",
+      "value": "Backup failed"
+    },
+    {
+      "name": "backup_reason_unknown_suggestion",
+      "value": "Try again. If it keeps failing, check your network, sign-in status, and destination folder permissions."
+    },
+    {
+      "name": "backup_reason_auth_title",
+      "value": "Sign-in expired"
+    },
+    {
+      "name": "backup_reason_auth_suggestion",
+      "value": "Go back to account settings and sign in again, then retry."
+    },
+    {
+      "name": "backup_reason_forbidden_title",
+      "value": "No write permission"
+    },
+    {
+      "name": "backup_reason_forbidden_suggestion",
+      "value": "Make sure the destination folder is not read-only and the server allows writes."
+    },
+    {
+      "name": "backup_reason_permission_title",
+      "value": "Cannot access media"
+    },
+    {
+      "name": "backup_reason_permission_suggestion",
+      "value": "Allow photo and video access for this app in system settings."
+    },
+    {
+      "name": "backup_reason_network_title",
+      "value": "Network connection failed"
+    },
+    {
+      "name": "backup_reason_network_suggestion",
+      "value": "Check your network, or turn off \"Wi-Fi only\" and retry."
+    },
+    {
+      "name": "backup_reason_timeout_title",
+      "value": "Network timeout"
+    },
+    {
+      "name": "backup_reason_timeout_suggestion",
+      "value": "The network or server is slow. Try again later."
+    },
+    {
+      "name": "backup_reason_server_title",
+      "value": "Server error"
+    },
+    {
+      "name": "backup_reason_server_suggestion",
+      "value": "The server is temporarily unavailable. Try again later."
+    },
+    {
+      "name": "backup_reason_storage_title",
+      "value": "Not enough cloud storage"
+    },
+    {
+      "name": "backup_reason_storage_suggestion",
+      "value": "Free up cloud storage and retry."
+    },
+    {
+      "name": "backup_reason_conflict_title",
+      "value": "Cloud file conflict"
+    },
+    {
+      "name": "backup_reason_conflict_suggestion",
+      "value": "A file with the same name or a conflicting state exists. Retry later or clean it up."
+    },
+    {
+      "name": "backup_reason_rate_title",
+      "value": "Too many requests"
+    },
+    {
+      "name": "backup_reason_rate_suggestion",
+      "value": "The server is rate limiting. Try again later."
+    },
+    {
+      "name": "backup_reason_changed_title",
+      "value": "File changed during backup"
+    },
+    {
+      "name": "backup_reason_changed_suggestion",
+      "value": "The file is still being written (for example recording, downloading, or syncing). Wait until it settles and retry; if it keeps changing, ignore it or remove its backup source."
+    },
+    {
+      "name": "backup_reason_verify_title",
+      "value": "Upload verification failed"
+    },
+    {
+      "name": "backup_reason_verify_suggestion",
+      "value": "The file may not have been fully uploaded or the server verification failed. Try again later; if it persists, check cloud storage and server status."
+    },
+    {
+      "name": "backup_reason_verify_unavailable_title",
+      "value": "Unable to confirm upload result"
+    },
+    {
+      "name": "backup_reason_verify_unavailable_suggestion",
+      "value": "The server cannot confirm size or checksum right now. Try again later; no need to delete the file."
+    },
+    {
+      "name": "backup_reason_verify_mismatch_title",
+      "value": "Upload content verification mismatched"
+    },
+    {
+      "name": "backup_reason_verify_mismatch_suggestion",
+      "value": "It will be re-uploaded once automatically; if it keeps failing, check network stability and server storage."
+    },
+    {
+      "name": "backup_reason_verify_size_title",
+      "value": "Upload size verification mismatched"
+    },
+    {
+      "name": "backup_reason_verify_size_suggestion",
+      "value": "The remote size still does not match after re-upload. Try again later; if it persists, check server storage or quota."
+    },
+    {
+      "name": "backup_reverify_passed",
+      "value": "Re-verification passed; failure record cleared"
+    },
+    {
+      "name": "backup_reverify_failed",
+      "value": "Re-verification failed"
+    },
+    {
+      "name": "backup_reverify_no_file",
+      "value": "No backed-up file is available for re-verification"
+    },
+    {
+      "name": "backup_reverify_content_changed",
+      "value": "Contacts have changed; please back up again"
+    },
+    {
+      "name": "backup_reason_verify_unsupported_title",
+      "value": "Server does not support strong verification"
+    },
+    {
+      "name": "backup_reason_verify_unsupported_suggestion",
+      "value": "Downgraded to size verification; enable checksum support on the server for content verification."
+    },
+    {
+      "name": "backup_reason_remote_title",
+      "value": "Cloud folder unavailable"
+    },
+    {
+      "name": "backup_reason_remote_suggestion",
+      "value": "Try again later. If it persists, check that the destination folder exists and is writable."
+    },
+    {
+      "name": "error_share_no_permission",
+      "value": "Failed to share. Check whether you have sharing permission."
+    },
+    {
+      "name": "error_favorite_busy",
+      "value": "Favorite is still updating. Try again in a moment."
+    },
+    {
+      "name": "dialog_delete_album_title",
+      "value": "Delete album"
+    },
+    {
+      "name": "dialog_delete_album_message",
+      "value": "Delete “%s”? The album collection is removed; original photos are not deleted."
+    },
+    {
+      "name": "dialog_remove_photo_title",
+      "value": "Remove from album"
+    },
+    {
+      "name": "dialog_remove_photo_message",
+      "value": "Remove this item from “%s”? The original file is not deleted."
+    },
+    {
+      "name": "dialog_remove_photos_title",
+      "value": "Remove selected photos"
+    },
+    {
+      "name": "dialog_delete_albums_title",
+      "value": "Delete selected albums"
+    },
+    {
+      "name": "dialog_delete_media_title",
+      "value": "Delete media"
+    },
+    {
+      "name": "dialog_delete_media_item_message",
+      "value": "Delete “%s”? It can be restored from the cloud trash for a while."
+    },
+    {
+      "name": "dialog_permanent_delete_title",
+      "value": "Delete permanently"
+    },
+    {
+      "name": "dialog_permanent_delete_message",
+      "value": "“%s” will be permanently deleted and cannot be recovered."
+    },
+    {
+      "name": "dialog_delete_file_title",
+      "value": "Delete"
+    },
+    {
+      "name": "dialog_delete_folder_message",
+      "value": "Delete folder “%s”? It will be moved to the cloud trash."
+    },
+    {
+      "name": "dialog_delete_file_message",
+      "value": "Delete “%s”? It will be moved to the cloud trash."
+    },
+    {
+      "name": "dialog_delete_batch_title",
+      "value": "Delete selected items"
+    },
+    {
+      "name": "dialog_reset_fingerprint_title",
+      "value": "Reset content fingerprint"
+    },
+    {
+      "name": "dialog_reset_fingerprint_message",
+      "value": "The next backup ignores the last fingerprint and uploads contact cards (vCard) again. Cloud history files are not deleted."
+    },
+    {
+      "name": "dialog_remove_source_title",
+      "value": "Remove backup folder"
+    },
+    {
+      "name": "dialog_remove_source_message",
+      "value": "Backup of “%s” will stop and folder access will be revoked. Files already uploaded are not deleted."
+    },
+    {
+      "name": "dialog_clear_history_title",
+      "value": "Clear incremental records"
+    },
+    {
+      "name": "dialog_clear_history_files_message",
+      "value": "Local file upload records will be cleared. Cloud files are not deleted.\nThe next backup rescans and checks the cloud: unchanged files are skipped, missing files are uploaded, and files with the same name but different content are saved as conflict copies without overwriting cloud files."
+    },
+    {
+      "name": "dialog_clear_history_media_message",
+      "value": "Local media upload records will be cleared. Cloud files are not deleted.\nThe next backup rescans and checks the cloud: unchanged files are skipped, missing files are uploaded, and files with the same name but different content are saved as conflict copies without overwriting cloud files."
+    },
+    {
+      "name": "dialog_clear_cache_title",
+      "value": "Clear cache"
+    },
+    {
+      "name": "dialog_clear_cache_message",
+      "value": "Preview, avatar, album and activity indexes, transcoded files, download temp files and media indexes will be deleted. Playback progress and transfer checkpoints are kept."
+    },
+    {
+      "name": "dialog_cancel_share_title",
+      "value": "Stop sharing"
+    },
+    {
+      "name": "dialog_cancel_share_message",
+      "value": "Stop sharing with “%s”? They will no longer be able to access it."
+    },
+    {
+      "name": "dialog_delete_link_title",
+      "value": "Delete link"
+    },
+    {
+      "name": "dialog_delete_link_message",
+      "value": "Delete this share link? It will stop working immediately and anyone with it will lose access."
+    },
+    {
+      "name": "cache_clear_preview_title",
+      "value": "Clear preview cache"
+    },
+    {
+      "name": "cache_clear_preview_message",
+      "value": "Thumbnails and preview images are deleted and regenerated when you browse again."
+    },
+    {
+      "name": "cache_clear_avatar_title",
+      "value": "Clear avatar cache"
+    },
+    {
+      "name": "cache_clear_avatar_message",
+      "value": "Local avatar images are deleted and downloaded again when needed."
+    },
+    {
+      "name": "cache_clear_media_index_title",
+      "value": "Clear album and activity indexes"
+    },
+    {
+      "name": "cache_clear_media_index_message",
+      "value": "Local album and activity indexes are deleted and resynced on first open, which may be slower for a moment."
+    },
+    {
+      "name": "cache_clear_transcode_title",
+      "value": "Clear transcode cache"
+    },
+    {
+      "name": "cache_clear_transcode_message",
+      "value": "Audio and video transcode files are deleted; playback in progress will stop."
+    },
+    {
+      "name": "cache_clear_download_title",
+      "value": "Clear download temp files"
+    },
+    {
+      "name": "cache_clear_download_message",
+      "value": "Unfinished download temp files are deleted; downloads in progress must restart."
+    },
+    {
+      "name": "cache_clear_index_title",
+      "value": "Clear media and file indexes"
+    },
+    {
+      "name": "cache_clear_index_message",
+      "value": "This account\u0027s data in the file and media index databases is deleted and reloaded on first browse."
+    },
+    {
+      "name": "cache_clear_generic_title",
+      "value": "Clear cache"
+    },
+    {
+      "name": "cache_clear_generic_message",
+      "value": "This account\u0027s local cache is deleted. Cloud files are not affected."
+    },
+    {
+      "name": "common_reset",
+      "value": "Reset"
+    },
+    {
+      "name": "action_cancel_share",
+      "value": "Stop sharing"
+    },
+    {
+      "name": "action_delete_link",
+      "value": "Delete link"
+    },
+    {
+      "name": "toast_account_switched",
+      "value": "Account switched"
+    },
+    {
+      "name": "toast_logged_out",
+      "value": "Signed out"
+    },
+    {
+      "name": "toast_account_removed",
+      "value": "Account removed"
+    },
+    {
+      "name": "toast_albums_deleted",
+      "value": "Albums deleted: %d"
+    },
+    {
+      "name": "toast_albums_deleted_partial",
+      "value": "Albums deleted: %d · Failed: %d"
+    },
+    {
+      "name": "toast_media_deleted",
+      "value": "Media deleted: %d"
+    },
+    {
+      "name": "toast_media_deleted_partial",
+      "value": "Media deleted: %d · Failed: %d"
+    },
+    {
+      "name": "error_state_title",
+      "value": "Failed to load"
+    },
+    {
+      "name": "common_more_actions",
+      "value": "More actions"
+    },
+    {
+      "name": "common_folder",
+      "value": "Folder"
+    },
+    {
+      "name": "common_deleted",
+      "value": "Deleted"
+    },
+    {
+      "name": "common_updating_favorite",
+      "value": "Updating favorite…"
+    },
+    {
+      "name": "common_favorited",
+      "value": "Favorited"
+    },
+    {
+      "name": "label_original_location",
+      "value": "Original location: %s"
+    },
+    {
+      "name": "action_download",
+      "value": "Download"
+    },
+    {
+      "name": "action_favorite",
+      "value": "Favorite"
+    },
+    {
+      "name": "action_unfavorite",
+      "value": "Remove favorite"
+    },
+    {
+      "name": "action_rename",
+      "value": "Rename"
+    },
+    {
+      "name": "loading_activity",
+      "value": "Loading activity…"
+    },
+    {
+      "name": "loading_shares",
+      "value": "Loading shares…"
+    },
+    {
+      "name": "loading_albums",
+      "value": "Loading albums…"
+    },
+    {
+      "name": "loading_photos",
+      "value": "Loading photos…"
+    },
+    {
+      "name": "loading_media",
+      "value": "Loading media…"
+    },
+    {
+      "name": "loading_date_range",
+      "value": "Loading date range…"
+    },
+    {
+      "name": "loading_earlier_media",
+      "value": "Loading earlier media…"
+    },
+    {
+      "name": "loading_cloud_dir",
+      "value": "Loading cloud folder…"
+    },
+    {
+      "name": "loading_generic",
+      "value": "Loading…"
+    },
+    {
+      "name": "loading_users",
+      "value": "Loading users…"
+    },
+    {
+      "name": "loading_more_media",
+      "value": "Loading more media…"
+    },
+    {
+      "name": "empty_search_activity",
+      "value": "No matching activity"
+    },
+    {
+      "name": "empty_activity",
+      "value": "No activity yet"
+    },
+    {
+      "name": "empty_activity_hint",
+      "value": "File activity will appear here"
+    },
+    {
+      "name": "empty_search_hint",
+      "value": "Try another keyword"
+    },
+    {
+      "name": "empty_search_albums",
+      "value": "No matching albums"
+    },
+    {
+      "name": "empty_albums",
+      "value": "No albums yet"
+    },
+    {
+      "name": "empty_albums_hint",
+      "value": "Create an album to organize your photos"
+    },
+    {
+      "name": "action_new_album",
+      "value": "New album"
+    },
+    {
+      "name": "empty_album_photos",
+      "value": "No photos in this album yet"
+    },
+    {
+      "name": "empty_album_photos_filtered",
+      "value": "No matching photos"
+    },
+    {
+      "name": "empty_album_photos_hint",
+      "value": "Content you upload will appear here"
+    },
+    {
+      "name": "empty_album_photos_filtered_hint",
+      "value": "Adjust the owner or media type filter"
+    },
+    {
+      "name": "action_add_photos",
+      "value": "Add photos"
+    },
+    {
+      "name": "action_clear_filter",
+      "value": "Clear filters"
+    },
+    {
+      "name": "empty_search_files",
+      "value": "No matching items"
+    },
+    {
+      "name": "empty_trash",
+      "value": "Trash is empty"
+    },
+    {
+      "name": "empty_trash_hint",
+      "value": "Deleted files stay here until you empty the trash"
+    },
+    {
+      "name": "empty_favorites",
+      "value": "No favorites yet"
+    },
+    {
+      "name": "empty_files",
+      "value": "No files yet"
+    },
+    {
+      "name": "empty_favorites_hint",
+      "value": "Tap Favorite and it will appear here"
+    },
+    {
+      "name": "empty_files_hint",
+      "value": "Content you upload will appear here"
+    },
+    {
+      "name": "action_new_folder",
+      "value": "New folder"
+    },
+    {
+      "name": "empty_filter_title",
+      "value": "No items match the filters"
+    },
+    {
+      "name": "empty_filter_hint",
+      "value": "Try adjusting the filters, or clear them to see everything"
+    },
+    {
+      "name": "action_clear_filters",
+      "value": "Clear filters"
+    },
+    {
+      "name": "empty_not_logged_in",
+      "value": "Not signed in"
+    },
+    {
+      "name": "empty_not_logged_in_hint",
+      "value": "Sign in to a Nextcloud account to browse files, albums and activity"
+    },
+    {
+      "name": "action_login_nextcloud",
+      "value": "Sign in to Nextcloud"
+    },
+    {
+      "name": "empty_search_settings",
+      "value": "No matching settings"
+    },
+    {
+      "name": "empty_search_shares",
+      "value": "No matching shares"
+    },
+    {
+      "name": "empty_shares",
+      "value": "No shares yet"
+    },
+    {
+      "name": "empty_shares_received_hint",
+      "value": "Content other users share with you will appear here"
+    },
+    {
+      "name": "empty_shares_hint",
+      "value": "Create a share from file details"
+    },
+    {
+      "name": "empty_add_media",
+      "value": "No media to add"
+    },
+    {
+      "name": "empty_add_media_loaded_hint",
+      "value": "No matching media in the loaded range"
+    },
+    {
+      "name": "empty_add_media_filter_hint",
+      "value": "Try adjusting the filters"
+    },
+    {
+      "name": "empty_add_media_empty",
+      "value": "Account media is empty"
+    },
+    {
+      "name": "action_load_more",
+      "value": "Load more"
+    },
+    {
+      "name": "empty_other_albums",
+      "value": "No other albums"
+    },
+    {
+      "name": "empty_albums_pick_hint",
+      "value": "Create an album to organize photos"
+    },
+    {
+      "name": "empty_search_media_title",
+      "value": "Searching media"
+    },
+    {
+      "name": "empty_search_media_hint",
+      "value": "The server is returning images and videos"
+    },
+    {
+      "name": "empty_media",
+      "value": "No media yet"
+    },
+    {
+      "name": "empty_media_hint",
+      "value": "Content you upload will appear here"
+    },
+    {
+      "name": "empty_media_images",
+      "value": "No images"
+    },
+    {
+      "name": "empty_media_videos",
+      "value": "No videos"
+    },
+    {
+      "name": "empty_media_date",
+      "value": "No media in this date range"
+    },
+    {
+      "name": "perm_biometric_denied",
+      "value": "Biometric permission isn\u0027t granted. Allow it in system settings."
+    },
+    {
+      "name": "perm_biometric_denied_short",
+      "value": "Biometric permission isn\u0027t granted"
+    },
+    {
+      "name": "perm_biometric_unavailable",
+      "value": "No biometric method is enabled. Use your password."
+    },
+    {
+      "name": "perm_biometric_failed",
+      "value": "Biometric verification failed. Enter your password."
+    },
+    {
+      "name": "lock_enter_pin",
+      "value": "Enter your 6-digit passcode to unlock"
+    },
+    {
+      "name": "lock_pin_wrong",
+      "value": "Incorrect passcode. Try again."
+    },
+    {
+      "name": "lock_pin_placeholder",
+      "value": "6-digit passcode"
+    },
+    {
+      "name": "action_unlock",
+      "value": "Unlock"
+    },
+    {
+      "name": "lock_verifying",
+      "value": "Verifying…"
+    },
+    {
+      "name": "lock_use_fingerprint",
+      "value": "Unlock with fingerprint"
+    },
+    {
+      "name": "lock_use_face",
+      "value": "Unlock with face"
+    },
+    {
+      "name": "lock_privacy_hint",
+      "value": "App lock only protects access on this device. It doesn\u0027t change your Nextcloud password."
+    },
+    {
+      "name": "backup_running_photos",
+      "value": "Media backup is running"
+    },
+    {
+      "name": "backup_running_files",
+      "value": "File backup is running"
+    },
+    {
+      "name": "backup_running_contacts",
+      "value": "Contact backup is running"
+    },
+    {
+      "name": "backup_stop_other",
+      "value": "Stop the backup of %s first"
+    },
+    {
+      "name": "backup_no_retryable",
+      "value": "No failed items to retry"
+    },
+    {
+      "name": "backup_photos_at_least_one",
+      "value": "Keep at least photos or videos on"
+    },
+    {
+      "name": "backup_stopped_photos",
+      "value": "Media backup stopped"
+    },
+    {
+      "name": "backup_stopped_files",
+      "value": "Folder backup stopped"
+    },
+    {
+      "name": "backup_stopped_contacts",
+      "value": "Backup stopped"
+    },
+    {
+      "name": "backup_stopping_now",
+      "value": "Stopping backup. Please wait…"
+    },
+    {
+      "name": "backup_save_failed",
+      "value": "Failed to save settings. Please try again."
+    },
+    {
+      "name": "backup_auto_enabled",
+      "value": "Auto check is on"
+    },
+    {
+      "name": "backup_history_cleared",
+      "value": "Incremental records cleared"
+    },
+    {
+      "name": "backup_photos_done",
+      "value": "Backup complete · Uploaded: %d · Unchanged: %d · Failed: %d"
+    },
+    {
+      "name": "backup_since_date",
+      "value": "Start date: %s"
+    },
+    {
+      "name": "backup_not_checked",
+      "value": "Not checked yet"
+    },
+    {
+      "name": "backup_last_check",
+      "value": "Last check: %s"
+    },
+    {
+      "name": "backup_all_dates",
+      "value": "All dates"
+    },
+    {
+      "name": "backup_since_from",
+      "value": "Since %s"
+    },
+    {
+      "name": "backup_start_label",
+      "value": "Start: %s"
+    },
+    {
+      "name": "backup_pick_start",
+      "value": "Tap to choose a start date"
+    },
+    {
+      "name": "backup_other_account",
+      "value": "Another account"
+    },
+    {
+      "name": "backup_last_stopped",
+      "value": "Last backup: processed %d/%d (stopped)"
+    },
+    {
+      "name": "backup_stopping",
+      "value": "Stopping backup…"
+    },
+    {
+      "name": "backup_running_media",
+      "value": "Backing up media"
+    },
+    {
+      "name": "backup_running_for",
+      "value": "Backing up for %s"
+    },
+    {
+      "name": "backup_media_title",
+      "value": "Media backup"
+    },
+    {
+      "name": "backup_background_running",
+      "value": "Background task is running. You can switch apps."
+    },
+    {
+      "name": "backup_foreground_only",
+      "value": "Foreground only"
+    },
+    {
+      "name": "backup_other_account_hint",
+      "value": "Stop that account\u0027s backup before backing up this account."
+    },
+    {
+      "name": "perm_photos_rationale",
+      "value": "Access to photos and videos is needed to back up media."
+    },
+    {
+      "name": "action_grant_photos",
+      "value": "Allow photo and video access"
+    },
+    {
+      "name": "backup_uploaded",
+      "value": "Uploaded: %d"
+    },
+    {
+      "name": "backup_skipped",
+      "value": "Unchanged: %d"
+    },
+    {
+      "name": "backup_failed_count",
+      "value": "Failed: %d"
+    },
+    {
+      "name": "backup_recorded_media",
+      "value": "Recorded media"
+    },
+    {
+      "name": "backup_date_range",
+      "value": "Backup date range"
+    },
+    {
+      "name": "backup_retry_failed",
+      "value": "Retry failed items"
+    },
+    {
+      "name": "backup_stop",
+      "value": "Stop backup"
+    },
+    {
+      "name": "backup_stop_account",
+      "value": "Stop backup of %s"
+    },
+    {
+      "name": "backup_running_progress",
+      "value": "%s is backing up · Processed: %d/%d"
+    },
+    {
+      "name": "backup_failed_items",
+      "value": "%d failed last time"
+    },
+    {
+      "name": "backup_select_folder_hint",
+      "value": "No folder selected. In the system picker, open the target folder and tap Select."
+    },
+    {
+      "name": "backup_folder_added",
+      "value": "Backup folder added: %s"
+    },
+    {
+      "name": "backup_folder_removed",
+      "value": "Backup folder removed"
+    },
+    {
+      "name": "backup_files_done",
+      "value": "Backup complete · Uploaded: %d · Unchanged: %d · Failed: %d"
+    },
+    {
+      "name": "backup_files_progress",
+      "value": "Processed: %d/%d"
+    },
+    {
+      "name": "backup_scanned",
+      "value": "Scanned: %d"
+    },
+    {
+      "name": "backup_scanning",
+      "value": "Scanning"
+    },
+    {
+      "name": "backup_percent",
+      "value": "%d"
+    },
+    {
+      "name": "backup_stop_other_files_hint",
+      "value": "Stop that account\u0027s backup before backing up folders for this account."
+    },
+    {
+      "name": "backup_recent_scan_count",
+      "value": "Files in last scan"
+    },
+    {
+      "name": "backup_history_count_files",
+      "value": "Files recorded: %d"
+    },
+    {
+      "name": "backup_unauthorized",
+      "value": "Access expired"
+    },
+    {
+      "name": "backup_unauthorized_hint",
+      "value": "Access expired. Remove and add again."
+    },
+    {
+      "name": "backup_source_readable",
+      "value": "System-authorized folder · Readable"
+    },
+    {
+      "name": "backup_folder_title",
+      "value": "Folder backup"
+    },
+    {
+      "name": "backup_not_added",
+      "value": "No backup folder added"
+    },
+    {
+      "name": "backup_add_folder_hint",
+      "value": "Add and authorize a folder with the system file picker to back up its files."
+    },
+    {
+      "name": "backup_adding",
+      "value": "Adding…"
+    },
+    {
+      "name": "backup_add_folder",
+      "value": "Add backup folder"
+    },
+    {
+      "name": "backup_section_content",
+      "value": "What to back up"
+    },
+    {
+      "name": "backup_section_auto",
+      "value": "Auto check"
+    },
+    {
+      "name": "backup_section_location",
+      "value": "Backup location"
+    },
+    {
+      "name": "backup_section_options",
+      "value": "Options"
+    },
+    {
+      "name": "backup_option_wifi",
+      "value": "Wi-Fi only"
+    },
+    {
+      "name": "backup_option_wifi_hint",
+      "value": "Pause on cellular data; resume when Wi-Fi returns"
+    },
+    {
+      "name": "backup_option_hidden",
+      "value": "Include hidden files"
+    },
+    {
+      "name": "backup_option_hidden_hint",
+      "value": "Back up files and folders whose names start with “.”"
+    },
+    {
+      "name": "backup_section_records",
+      "value": "Incremental records"
+    },
+    {
+      "name": "backup_section_help",
+      "value": "Help"
+    },
+    {
+      "name": "backup_help_button",
+      "value": "Help"
+    },
+    {
+      "name": "backup_file_records",
+      "value": "File records"
+    },
+    {
+      "name": "backup_auto_check",
+      "value": "Auto-check backup"
+    },
+    {
+      "name": "backup_select_root",
+      "value": "Choose backup folder"
+    },
+    {
+      "name": "backup_contact_no_change",
+      "value": "Contacts unchanged. Upload skipped."
+    },
+    {
+      "name": "backup_contacts_done",
+      "value": "Contacts backed up: %d"
+    },
+    {
+      "name": "backup_fingerprint_reset",
+      "value": "Content fingerprint reset"
+    },
+    {
+      "name": "perm_contacts_rationale",
+      "value": "Access to contacts is needed to export contact card (vCard) backups."
+    },
+    {
+      "name": "action_grant_contacts",
+      "value": "Allow contact access"
+    },
+    {
+      "name": "backup_contacts_read",
+      "value": "Contacts read: %d"
+    },
+    {
+      "name": "backup_running_contacts_for",
+      "value": "%s is backing up contacts"
+    },
+    {
+      "name": "backup_stop_other_contacts_hint",
+      "value": "Stop that account\u0027s backup before backing up contacts for this account."
+    },
+    {
+      "name": "backup_files_title",
+      "value": "Backup file"
+    },
+    {
+      "name": "backup_none",
+      "value": "None"
+    },
+    {
+      "name": "backup_contact_count",
+      "value": "Contacts"
+    },
+    {
+      "name": "backup_contact_title",
+      "value": "Contact backup"
+    },
+    {
+      "name": "backup_contact_action_subtitle",
+      "value": "Generate a contact backup file now; skip if nothing changed"
+    },
+    {
+      "name": "backup_contact_force_subtitle",
+      "value": "Ignore the comparison this time and regenerate and upload the contact backup file"
+    },
+    {
+      "name": "backup_fingerprint",
+      "value": "Content fingerprint"
+    },
+    {
+      "name": "backup_fingerprint_hint",
+      "value": "Detect changes from the fingerprint of the whole contact card"
+    },
+    {
+      "name": "backup_root_folder",
+      "value": "Account root"
+    },
+    {
+      "name": "backup_running_files_for",
+      "value": "%s is backing up · Processed: %d/%d"
+    },
+    {
+      "name": "action_backup_now",
+      "value": "Back up now"
+    },
+    {
+      "name": "backup_action_subtitle",
+      "value": "Check now and upload only new or changed content"
+    },
+    {
+      "name": "backup_force_subtitle",
+      "value": "Ignore upload records this time and overwrite same-name files on the cloud"
+    },
+    {
+      "name": "backup_select_folder_title",
+      "value": "Choose folder"
+    },
+    {
+      "name": "backup_whole_account",
+      "value": "Whole account"
+    },
+    {
+      "name": "time_just_now",
+      "value": "Just now"
+    },
+    {
+      "name": "time_minutes_ago",
+      "value": "%d min ago"
+    },
+    {
+      "name": "time_hours_ago",
+      "value": "%d hr ago"
+    },
+    {
+      "name": "time_days_ago",
+      "value": "%d d ago"
+    },
+    {
+      "name": "backup_auto_subtitle",
+      "value": "Check and upload new content when you open or return to the app"
+    },
+    {
+      "name": "common_list_separator",
+      "value": ", "
+    },
+    {
+      "name": "common_selected",
+      "value": "%s, selected"
+    },
+    {
+      "name": "common_follow_system",
+      "value": "Follow system"
+    },
+    {
+      "name": "settings_language",
+      "value": "Language preference"
+    },
+    {
+      "name": "settings_language_hint",
+      "value": "Choose app language"
+    },
+    {
+      "name": "language_follow_system_hint",
+      "value": "Use the system language"
+    },
+    {
+      "name": "language_chinese",
+      "value": "Simplified Chinese"
+    },
+    {
+      "name": "language_chinese_hint",
+      "value": "Show the interface in Simplified Chinese"
+    },
+    {
+      "name": "language_english",
+      "value": "English"
+    },
+    {
+      "name": "language_english_hint",
+      "value": "Show the interface in English"
+    },
+    {
+      "name": "date_all",
+      "value": "All dates"
+    },
+    {
+      "name": "date_since",
+      "value": "Since %s"
+    },
+    {
+      "name": "date_until",
+      "value": "Until %s"
+    },
+    {
+      "name": "date_range",
+      "value": "%s – %s"
+    },
+    {
+      "name": "option_theme_title",
+      "value": "Theme"
+    },
+    {
+      "name": "option_theme_subtitle",
+      "value": "Choose light, dark or follow system. Changes apply immediately."
+    },
+    {
+      "name": "option_theme_system_hint",
+      "value": "Switch with the system light/dark mode"
+    },
+    {
+      "name": "option_theme_light",
+      "value": "Light"
+    },
+    {
+      "name": "option_theme_light_hint",
+      "value": "Bright background"
+    },
+    {
+      "name": "option_theme_dark",
+      "value": "Dark"
+    },
+    {
+      "name": "option_theme_dark_hint",
+      "value": "Easier on the eyes in low light"
+    },
+    {
+      "name": "option_awake_title",
+      "value": "Keep screen on"
+    },
+    {
+      "name": "option_awake_subtitle",
+      "value": "Follow the system, keep the screen on, or only while charging"
+    },
+    {
+      "name": "option_awake_system_hint",
+      "value": "The system decides when to turn off the screen"
+    },
+    {
+      "name": "option_awake_on",
+      "value": "Always on"
+    },
+    {
+      "name": "option_awake_on_hint",
+      "value": "Keep the screen on while the app is in the foreground"
+    },
+    {
+      "name": "option_awake_charging",
+      "value": "While charging"
+    },
+    {
+      "name": "option_awake_charging_hint",
+      "value": "Keep the screen on only while charging"
+    },
+    {
+      "name": "error_credentials",
+      "value": "Login name or app password is incorrect"
+    },
+    {
+      "name": "tab_files",
+      "value": "Files"
+    },
+    {
+      "name": "tab_favorites",
+      "value": "Favorites"
+    },
+    {
+      "name": "tab_media",
+      "value": "Media"
+    },
+    {
+      "name": "tab_albums",
+      "value": "Albums"
+    },
+    {
+      "name": "tab_activity",
+      "value": "Activity"
+    },
+    {
+      "name": "tab_settings",
+      "value": "Settings"
+    },
+    {
+      "name": "tab_favorites_desc",
+      "value": "Starred items"
+    },
+    {
+      "name": "tab_media_desc",
+      "value": "Photos and videos"
+    },
+    {
+      "name": "tab_albums_desc",
+      "value": "Albums on your Nextcloud server"
+    },
+    {
+      "name": "tab_activity_desc",
+      "value": "Activity on your server"
+    },
+    {
+      "name": "nav_fixed_hint",
+      "value": "Files and Settings are always shown. Turn on other pages to display them."
+    },
+    {
+      "name": "nav_title",
+      "value": "Navigation bar"
+    },
+    {
+      "name": "nav_tabs_only",
+      "value": "Files and Settings only"
+    },
+    {
+      "name": "common_selected_state",
+      "value": "Selected"
+    },
+    {
+      "name": "action_select_all",
+      "value": "Select all"
+    },
+    {
+      "name": "action_deselect_all",
+      "value": "Deselect all"
+    },
+    {
+      "name": "action_exit_selection",
+      "value": "Exit selection"
+    },
+    {
+      "name": "action_selection_actions",
+      "value": "Selection actions"
+    },
+    {
+      "name": "action_select_mode",
+      "value": "Select"
+    },
+    {
+      "name": "common_unselected",
+      "value": "Not selected"
+    },
+    {
+      "name": "common_unlimited",
+      "value": "Any"
+    },
+    {
+      "name": "media_type_all",
+      "value": "Any"
+    },
+    {
+      "name": "media_type_images",
+      "value": "Photos only"
+    },
+    {
+      "name": "media_type_videos",
+      "value": "Videos only"
+    },
+    {
+      "name": "file_type_images",
+      "value": "Images"
+    },
+    {
+      "name": "file_type_videos",
+      "value": "Videos"
+    },
+    {
+      "name": "file_type_archives",
+      "value": "Archives"
+    },
+    {
+      "name": "file_type_other",
+      "value": "Other"
+    },
+    {
+      "name": "file_type_all",
+      "value": "Any"
+    },
+    {
+      "name": "file_type_selected_count",
+      "value": "%d types selected"
+    },
+    {
+      "name": "owner_mine",
+      "value": "Mine only"
+    },
+    {
+      "name": "owner_all",
+      "value": "All users"
+    },
+    {
+      "name": "owner_any",
+      "value": "Any"
+    },
+    {
+      "name": "owner_current_tag",
+      "value": "(This account)"
+    },
+    {
+      "name": "label_directory_scope",
+      "value": "Folder scope"
+    },
+    {
+      "name": "label_root",
+      "value": "Root"
+    },
+    {
+      "name": "label_trash",
+      "value": "Trash"
+    },
+    {
+      "name": "label_favorites",
+      "value": "Favorites"
+    },
+    {
+      "name": "label_files",
+      "value": "Files"
+    },
+    {
+      "name": "label_my_files",
+      "value": "My files"
+    },
+    {
+      "name": "label_all_files",
+      "value": "All"
+    },
+    {
+      "name": "header_selected_count",
+      "value": "%d selected"
+    },
+    {
+      "name": "header_syncing",
+      "value": "Syncing…"
+    },
+    {
+      "name": "search_searching_server",
+      "value": "Searching server…"
+    },
+    {
+      "name": "search_this_folder",
+      "value": "This folder"
+    },
+    {
+      "name": "search_server_files",
+      "value": "Server files"
+    },
+    {
+      "name": "search_no_files",
+      "value": "No matching files"
+    },
+    {
+      "name": "search_try_other",
+      "value": "Try other keywords"
+    },
+    {
+      "name": "search_files_placeholder",
+      "value": "Search files and folders"
+    },
+    {
+      "name": "activity_title",
+      "value": "Activity"
+    },
+    {
+      "name": "activity_loading",
+      "value": "Loading activity…"
+    },
+    {
+      "name": "activity_empty",
+      "value": "No activity yet"
+    },
+    {
+      "name": "activity_loading_short",
+      "value": "Loading…"
+    },
+    {
+      "name": "activity_date",
+      "value": "Activity date"
+    },
+    {
+      "name": "activity_type_sheet_title",
+      "value": "Activity type"
+    },
+    {
+      "name": "activity_type_favorite",
+      "value": "Favorites"
+    },
+    {
+      "name": "activity_type_file_change",
+      "value": "File changes"
+    },
+    {
+      "name": "activity_type_share",
+      "value": "Shares"
+    },
+    {
+      "name": "activity_type_other",
+      "value": "Other"
+    },
+    {
+      "name": "activity_filtered_empty",
+      "value": "No matching activity"
+    },
+    {
+      "name": "activity_filtered_empty_hint",
+      "value": "Try adjusting the filters"
+    },
+    {
+      "name": "a11y_parent_folder",
+      "value": "Select parent folder"
+    },
+    {
+      "name": "a11y_more",
+      "value": "More"
+    },
+    {
+      "name": "a11y_new",
+      "value": "New"
+    },
+    {
+      "name": "a11y_search",
+      "value": "Search"
+    },
+    {
+      "name": "action_restore",
+      "value": "Restore"
+    },
+    {
+      "name": "action_add_favorite",
+      "value": "Add to favorites"
+    },
+    {
+      "name": "action_share",
+      "value": "Share"
+    },
+    {
+      "name": "action_upload",
+      "value": "Upload"
+    },
+    {
+      "name": "action_move",
+      "value": "Move"
+    },
+    {
+      "name": "action_copy",
+      "value": "Copy"
+    },
+    {
+      "name": "menu_browse",
+      "value": "Browse"
+    },
+    {
+      "name": "menu_view",
+      "value": "View"
+    },
+    {
+      "name": "menu_sort",
+      "value": "Sort order"
+    },
+    {
+      "name": "menu_other",
+      "value": "Other"
+    },
+    {
+      "name": "menu_collaboration",
+      "value": "Collaboration"
+    },
+    {
+      "name": "filter_owner",
+      "value": "Owner"
+    },
+    {
+      "name": "filter_folder_scope",
+      "value": "Folder scope"
+    },
+    {
+      "name": "filter_modified",
+      "value": "Modified"
+    },
+    {
+      "name": "filter_file_type",
+      "value": "Item type"
+    },
+    {
+      "name": "view_list",
+      "value": "List view"
+    },
+    {
+      "name": "view_grid",
+      "value": "Grid view"
+    },
+    {
+      "name": "sort_name",
+      "value": "Name"
+    },
+    {
+      "name": "sort_size",
+      "value": "Size"
+    },
+    {
+      "name": "sort_date",
+      "value": "Modified"
+    },
+    {
+      "name": "option_folders_first",
+      "value": "Folders first"
+    },
+    {
+      "name": "option_favorites_first",
+      "value": "Favorites first"
+    },
+    {
+      "name": "option_show_hidden",
+      "value": "Show hidden files"
+    },
+    {
+      "name": "transfer_hint_same",
+      "value": "Same as the source folder"
+    },
+    {
+      "name": "transfer_hint_child",
+      "value": "Can\u0027t select this folder or a subfolder"
+    },
+    {
+      "name": "select_user",
+      "value": "Select users"
+    },
+    {
+      "name": "label_type",
+      "value": "Type"
+    },
+    {
+      "name": "label_owner",
+      "value": "Owner"
+    },
+    {
+      "name": "label_location",
+      "value": "Location"
+    },
+    {
+      "name": "label_size",
+      "value": "Size"
+    },
+    {
+      "name": "label_share",
+      "value": "Sharing"
+    },
+    {
+      "name": "value_file",
+      "value": "File"
+    },
+    {
+      "name": "value_folder",
+      "value": "Folder"
+    },
+    {
+      "name": "value_loading",
+      "value": "Loading…"
+    },
+    {
+      "name": "value_not_shared",
+      "value": "Not shared"
+    },
+    {
+      "name": "value_unknown",
+      "value": "Unknown"
+    },
+    {
+      "name": "value_shared",
+      "value": "Shared"
+    },
+    {
+      "name": "share_inner",
+      "value": "Internal: %d"
+    },
+    {
+      "name": "share_outer",
+      "value": "Links: %d"
+    },
+    {
+      "name": "share_users",
+      "value": "Shared with users"
+    },
+    {
+      "name": "share_groups",
+      "value": "Shared with groups"
+    },
+    {
+      "name": "share_public_link",
+      "value": "Public link"
+    },
+    {
+      "name": "share_email",
+      "value": "Email share"
+    },
+    {
+      "name": "share_federated",
+      "value": "Federated share"
+    },
+    {
+      "name": "share_rooms",
+      "value": "Room share"
+    },
+    {
+      "name": "dialog_conflict_title",
+      "value": "An item with the same name exists at the target"
+    },
+    {
+      "name": "dialog_conflict_message",
+      "value": "Choose how to resolve the conflict"
+    },
+    {
+      "name": "action_auto_rename",
+      "value": "Auto-rename"
+    },
+    {
+      "name": "action_overwrite",
+      "value": "Overwrite"
+    },
+    {
+      "name": "action_cancel_action",
+      "value": "Cancel"
+    },
+    {
+      "name": "picker_choose_destination",
+      "value": "Choose destination"
+    },
+    {
+      "name": "loading_folder",
+      "value": "Loading folder…"
+    },
+    {
+      "name": "picker_no_subfolders",
+      "value": "No subfolders here"
+    },
+    {
+      "name": "upload_finished",
+      "value": "Upload done · Succeeded: %d · Failed: %d"
+    },
+    {
+      "name": "upload_cancelled_account",
+      "value": "Account switched. Upload cancelled."
+    },
+    {
+      "name": "upload_only_folders",
+      "value": "Upload complete: only empty folders were created."
+    },
+    {
+      "name": "transfer_moved_partial",
+      "value": "Move done · Succeeded: %d · Failed: %d"
+    },
+    {
+      "name": "transfer_copied_partial",
+      "value": "Copy done · Succeeded: %d · Failed: %d"
+    },
+    {
+      "name": "favorite_batch_partial",
+      "value": "Updated: %d · Failed: %d"
+    },
+    {
+      "name": "toast_favorite_added",
+      "value": "Added to favorites"
+    },
+    {
+      "name": "toast_favorite_removed",
+      "value": "Removed from favorites"
+    },
+    {
+      "name": "label_activity",
+      "value": "Activity"
+    },
+    {
+      "name": "toast_created",
+      "value": "Created: %s"
+    },
+    {
+      "name": "error_dup_check",
+      "value": "Couldn\u0027t check for duplicate file names. Check your network and try again."
+    },
+    {
+      "name": "toast_capability_type",
+      "value": "The server can\u0027t create this file type."
+    },
+    {
+      "name": "toast_capability_ext",
+      "value": "The server can\u0027t create %s files."
+    },
+    {
+      "name": "toast_capability_text",
+      "value": "The server can\u0027t create text files."
+    },
+    {
+      "name": "toast_folder_summary_exists",
+      "value": "Folder description already exists."
+    },
+    {
+      "name": "toast_folder_summary_created",
+      "value": "Folder description created."
+    },
+    {
+      "name": "error_search_unavailable",
+      "value": "Search is unavailable. Try again later."
+    },
+    {
+      "name": "error_search",
+      "value": "Search failed. Please try again."
+    },
+    {
+      "name": "toast_slide_same_folder",
+      "value": "Swipe between images in the same folder only."
+    },
+    {
+      "name": "toast_restored_to",
+      "value": "Restored to %s"
+    },
+    {
+      "name": "toast_restored",
+      "value": "Restored"
+    },
+    {
+      "name": "toast_target_same",
+      "value": "Target is the same as the current folder."
+    },
+    {
+      "name": "toast_folder_no_overwrite",
+      "value": "Folders can\u0027t be overwritten. Use auto-rename."
+    },
+    {
+      "name": "toast_already_in_dir",
+      "value": "Already in this folder."
+    },
+    {
+      "name": "toast_moved",
+      "value": "Moved"
+    },
+    {
+      "name": "toast_moved_renamed",
+      "value": "Target existed; moved with a new name."
+    },
+    {
+      "name": "toast_delete_partial",
+      "value": "Delete done · Succeeded: %d · Failed: %d"
+    },
+    {
+      "name": "toast_empty_selection",
+      "value": "Nothing selected."
+    },
+    {
+      "name": "label_scanning",
+      "value": "Scanning…"
+    },
+    {
+      "name": "label_creating_dirs",
+      "value": "Creating folders…"
+    },
+    {
+      "name": "label_uploaded_progress",
+      "value": "%d/%d · Uploaded"
+    },
+    {
+      "name": "label_choose_save",
+      "value": "Choose a save location…"
+    },
+    {
+      "name": "toast_saved_local",
+      "value": "Saved to this device."
+    },
+    {
+      "name": "toast_download_cancelled",
+      "value": "Download cancelled."
+    },
+    {
+      "name": "toast_upload_cancelled",
+      "value": "Upload cancelled."
+    },
+    {
+      "name": "label_cancelling",
+      "value": "Cancelling…"
+    },
+    {
+      "name": "toast_copied",
+      "value": "Copied"
+    },
+    {
+      "name": "toast_deleted",
+      "value": "Deleted"
+    },
+    {
+      "name": "toast_preview_server_unavailable",
+      "value": "Online document server unavailable. Using local preview."
+    },
+    {
+      "name": "toast_preview_protocol",
+      "value": "Online document server protocol mismatch. Using local preview."
+    },
+    {
+      "name": "toast_preview_format",
+      "value": "This format isn\u0027t supported online. Using local preview."
+    },
+    {
+      "name": "toast_preview_unsupported",
+      "value": "Preview isn\u0027t supported for this item."
+    },
+    {
+      "name": "toast_preview_failed_local",
+      "value": "Online document failed to load. Using local preview."
+    },
+    {
+      "name": "toast_enter_folder_name",
+      "value": "Enter a folder name."
+    },
+    {
+      "name": "toast_folder_created",
+      "value": "Folder created."
+    },
+    {
+      "name": "toast_name_exists",
+      "value": "An item with the same name already exists."
+    },
+    {
+      "name": "toast_renamed",
+      "value": "Renamed"
+    },
+    {
+      "name": "value_deleted_project",
+      "value": "Deleted item"
+    },
+    {
+      "name": "action_upload_local",
+      "value": "Upload files"
+    },
+    {
+      "name": "action_upload_folder",
+      "value": "Upload folder"
+    },
+    {
+      "name": "upload_scan_skipped",
+      "value": "%d item(s) couldn\u0027t be read and were skipped."
+    },
+    {
+      "name": "upload_scan_limit",
+      "value": "Folder is too large to upload in one go."
+    },
+    {
+      "name": "action_new_text",
+      "value": "New text file"
+    },
+    {
+      "name": "action_new_docx",
+      "value": "New DOCX document"
+    },
+    {
+      "name": "action_new_xlsx",
+      "value": "New XLSX spreadsheet"
+    },
+    {
+      "name": "action_new_pptx",
+      "value": "New PPTX presentation"
+    },
+    {
+      "name": "menu_path",
+      "value": "Path"
+    },
+    {
+      "name": "activity_folder_none",
+      "value": "No activity for this folder yet."
+    },
+    {
+      "name": "activity_file_none",
+      "value": "No activity for this file yet."
+    },
+    {
+      "name": "label_source_item",
+      "value": "Source: %s"
+    },
+    {
+      "name": "action_move_here",
+      "value": "Move here"
+    },
+    {
+      "name": "action_copy_here",
+      "value": "Copy here"
+    },
+    {
+      "name": "dialog_move_selected_title",
+      "value": "Move selected items"
+    },
+    {
+      "name": "dialog_copy_selected_title",
+      "value": "Copy selected items"
+    },
+    {
+      "name": "placeholder_folder_name",
+      "value": "Enter a folder name"
+    },
+    {
+      "name": "placeholder_new_name",
+      "value": "Enter a new name"
+    },
+    {
+      "name": "action_create",
+      "value": "Create"
+    },
+    {
+      "name": "common_save",
+      "value": "Save"
+    },
+    {
+      "name": "media_label",
+      "value": "Media"
+    },
+    {
+      "name": "media_filter_date",
+      "value": "Taken date"
+    },
+    {
+      "name": "media_filter_type",
+      "value": "Media type"
+    },
+    {
+      "name": "view_waterfall",
+      "value": "Waterfall"
+    },
+    {
+      "name": "sort_media_name",
+      "value": "Name"
+    },
+    {
+      "name": "sort_media_size",
+      "value": "Size"
+    },
+    {
+      "name": "media_scope_personal",
+      "value": "Personal files"
+    },
+    {
+      "name": "media_scope_all",
+      "value": "All files"
+    },
+    {
+      "name": "media_toast_latest",
+      "value": "Up to date"
+    },
+    {
+      "name": "media_toast_refresh_failed",
+      "value": "Refresh failed. Please try again."
+    },
+    {
+      "name": "media_toast_search_degraded",
+      "value": "Server search failed. Showing local results only."
+    },
+    {
+      "name": "media_working_renaming",
+      "value": "Renaming…"
+    },
+    {
+      "name": "media_toast_name_exists",
+      "value": "An item with the same name already exists."
+    },
+    {
+      "name": "media_working_deleting",
+      "value": "Deleting…"
+    },
+    {
+      "name": "media_toast_video_failed",
+      "value": "Video failed to load."
+    },
+    {
+      "name": "media_loaded_images",
+      "value": "Photos loaded: %d"
+    },
+    {
+      "name": "media_loaded_videos",
+      "value": "Videos loaded: %d"
+    },
+    {
+      "name": "media_loaded_both",
+      "value": "Photos: %d · Videos: %d"
+    },
+    {
+      "name": "media_working_moving",
+      "value": "Moving %d/%d"
+    },
+    {
+      "name": "media_working_copying",
+      "value": "Copying %d/%d"
+    },
+    {
+      "name": "media_working_adding",
+      "value": "Adding %d/%d"
+    },
+    {
+      "name": "media_moved_partial",
+      "value": "Moved: %d · Failed: %d"
+    },
+    {
+      "name": "media_copied_partial",
+      "value": "Copied: %d · Failed: %d"
+    },
+    {
+      "name": "media_album_created",
+      "value": "Album created"
+    },
+    {
+      "name": "media_added_new",
+      "value": "Added: %d"
+    },
+    {
+      "name": "media_added_exists",
+      "value": "Already present: %d"
+    },
+    {
+      "name": "media_added_to_album",
+      "value": "Added to album “%s”: %s"
+    },
+    {
+      "name": "media_added_to_album_simple",
+      "value": "Added to album “%s”"
+    },
+    {
+      "name": "media_activity_none",
+      "value": "No activity for this media yet."
+    },
+    {
+      "name": "media_searching_for",
+      "value": "Searching “%s”…"
+    },
+    {
+      "name": "media_found_count",
+      "value": "Found: %d"
+    },
+    {
+      "name": "search_media_placeholder",
+      "value": "Search media"
+    },
+    {
+      "name": "media_rename_title",
+      "value": "Rename media"
+    },
+    {
+      "name": "date_start",
+      "value": "Start date"
+    },
+    {
+      "name": "date_end",
+      "value": "End date"
+    },
+    {
+      "name": "date_any",
+      "value": "Any"
+    },
+    {
+      "name": "action_move_to",
+      "value": "Move to"
+    },
+    {
+      "name": "action_copy_to",
+      "value": "Copy to"
+    },
+    {
+      "name": "album_label",
+      "value": "Albums"
+    },
+    {
+      "name": "album_create",
+      "value": "New album"
+    },
+    {
+      "name": "album_name_empty",
+      "value": "Album name can\u0027t be empty."
+    },
+    {
+      "name": "album_name_short",
+      "value": "Album name must be at least 3 characters."
+    },
+    {
+      "name": "album_name_long",
+      "value": "Album name can be at most 30 characters."
+    },
+    {
+      "name": "album_name_chars",
+      "value": "Album name can\u0027t contain / or \\."
+    },
+    {
+      "name": "album_renamed",
+      "value": "Album renamed"
+    },
+    {
+      "name": "album_deleted",
+      "value": "Album deleted"
+    },
+    {
+      "name": "album_removed",
+      "value": "Removed from album"
+    },
+    {
+      "name": "album_shared_badge",
+      "value": "Shared"
+    },
+    {
+      "name": "album_shared_with_me",
+      "value": "Shared with me"
+    },
+    {
+      "name": "album_collaborators_title",
+      "value": "Collaborators"
+    },
+    {
+      "name": "album_owner_label",
+      "value": "Owner"
+    },
+    {
+      "name": "album_collaborator_readonly",
+      "value": "Read-only"
+    },
+    {
+      "name": "album_collaborator_can_edit",
+      "value": "Can edit"
+    },
+    {
+      "name": "album_add_collaborator",
+      "value": "Add collaborator"
+    },
+    {
+      "name": "album_remove_collaborator",
+      "value": "Remove collaborator"
+    },
+    {
+      "name": "album_remove_collaborator_message",
+      "value": "Remove %s?"
+    },
+    {
+      "name": "album_share_unsupported",
+      "value": "Sharing management isn\u0027t supported by this server. Use the web interface."
+    },
+    {
+      "name": "album_media_other_owner",
+      "value": "Other owner"
+    },
+    {
+      "name": "album_add_non_self_hint",
+      "value": "Includes %d media owned by others"
+    },
+    {
+      "name": "album_add_fallback_copied",
+      "value": "Archived %d as copies"
+    },
+    {
+      "name": "album_collaborator_search_placeholder",
+      "value": "Search users or groups"
+    },
+    {
+      "name": "album_no_collaborators",
+      "value": "No collaborators yet"
+    },
+    {
+      "name": "album_share_action",
+      "value": "Share album"
+    },
+    {
+      "name": "album_share_failed",
+      "value": "Sharing action failed. Try again."
+    },
+    {
+      "name": "album_share_permission_denied",
+      "value": "You don\u0027t have permission to manage this album\u0027s sharing"
+    },
+    {
+      "name": "album_collaborator_added",
+      "value": "Collaborator added"
+    },
+    {
+      "name": "album_collaborator_removed",
+      "value": "Collaborator removed"
+    },
+    {
+      "name": "album_added_n",
+      "value": "Added: %d"
+    },
+    {
+      "name": "album_existed_n",
+      "value": "Already present: %d"
+    },
+    {
+      "name": "album_failed_n",
+      "value": "Failed: %d"
+    },
+    {
+      "name": "album_nothing_to_add",
+      "value": "Nothing to add."
+    },
+    {
+      "name": "album_no_change",
+      "value": "No changes"
+    },
+    {
+      "name": "album_moved_n",
+      "value": "Moved: %d"
+    },
+    {
+      "name": "album_remove_failed_n",
+      "value": "Failed to remove: %d"
+    },
+    {
+      "name": "album_add_failed_n",
+      "value": "Failed to add: %d"
+    },
+    {
+      "name": "album_working_remove",
+      "value": "Removing %d/%d"
+    },
+    {
+      "name": "album_working_delete",
+      "value": "Deleting %d/%d"
+    },
+    {
+      "name": "album_removed_partial",
+      "value": "Removed: %d · Failed: %d"
+    },
+    {
+      "name": "album_removed_done",
+      "value": "Removed: %d"
+    },
+    {
+      "name": "album_sort_name",
+      "value": "Name"
+    },
+    {
+      "name": "album_move_to",
+      "value": "Move to album"
+    },
+    {
+      "name": "album_add_to",
+      "value": "Add to album"
+    },
+    {
+      "name": "album_remove_from",
+      "value": "Remove"
+    },
+    {
+      "name": "album_search",
+      "value": "Search albums"
+    },
+    {
+      "name": "album_add_photos",
+      "value": "Add photos"
+    },
+    {
+      "name": "album_owner_missing",
+      "value": "Album photos don\u0027t include owner information."
+    },
+    {
+      "name": "error_load_albums",
+      "value": "Couldn\u0027t load album photos."
+    },
+    {
+      "name": "album_name_placeholder",
+      "value": "Enter an album name"
+    },
+    {
+      "name": "album_rename_title",
+      "value": "Rename album"
+    },
+    {
+      "name": "settings_title",
+      "value": "Settings"
+    },
+    {
+      "name": "settings_subtitle",
+      "value": "Accounts, backups, and app settings"
+    },
+    {
+      "name": "settings_search",
+      "value": "Search settings"
+    },
+    {
+      "name": "settings_accounts",
+      "value": "Account"
+    },
+    {
+      "name": "settings_backup",
+      "value": "Backups"
+    },
+    {
+      "name": "settings_app",
+      "value": "App"
+    },
+    {
+      "name": "settings_scope_account",
+      "value": "Per account"
+    },
+    {
+      "name": "settings_scope_device",
+      "value": "This device only"
+    },
+    {
+      "name": "settings_guest_hint",
+      "value": "You\u0027re browsing as a guest. Sign in to view files, albums, and activity."
+    },
+    {
+      "name": "settings_saved_accounts",
+      "value": "Switchable accounts"
+    },
+    {
+      "name": "settings_saved_accounts_hint",
+      "value": "Manage signed-out accounts"
+    },
+    {
+      "name": "settings_add_account",
+      "value": "Add account"
+    },
+    {
+      "name": "settings_add_account_sub",
+      "value": "Sign in to another Nextcloud account"
+    },
+    {
+      "name": "settings_photo_backup",
+      "value": "Photo backup"
+    },
+    {
+      "name": "settings_photo_backup_sub",
+      "value": "Automatically upload photos and videos"
+    },
+    {
+      "name": "settings_contact_backup",
+      "value": "Contact backup"
+    },
+    {
+      "name": "settings_contact_backup_sub",
+      "value": "Export contacts as vCard backups"
+    },
+    {
+      "name": "settings_file_backup",
+      "value": "Folder backup"
+    },
+    {
+      "name": "settings_file_backup_sub",
+      "value": "Back up selected folders to Nextcloud"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Theme"
+    },
+    {
+      "name": "settings_theme_sub",
+      "value": "Light, dark, or follow system"
+    },
+    {
+      "name": "settings_awake",
+      "value": "Keep screen on"
+    },
+    {
+      "name": "settings_awake_sub",
+      "value": "System default, always on, or while charging"
+    },
+    {
+      "name": "settings_diagnostics",
+      "value": "Diagnostics"
+    },
+    {
+      "name": "settings_diagnostics_sub",
+      "value": "View diagnostic logs"
+    },
+    {
+      "name": "settings_about",
+      "value": "About"
+    },
+    {
+      "name": "settings_about_sub",
+      "value": "View open-source licenses and more"
+    },
+    {
+      "name": "settings_nav",
+      "value": "Navigation bar"
+    },
+    {
+      "name": "settings_need_login",
+      "value": "Sign-in required"
+    },
+    {
+      "name": "settings_current",
+      "value": "Current"
+    },
+    {
+      "name": "settings_signed_out",
+      "value": "Signed out"
+    },
+    {
+      "name": "settings_quota_unlimited",
+      "value": "Unlimited"
+    },
+    {
+      "name": "settings_quota_unavailable",
+      "value": "Unavailable"
+    },
+    {
+      "name": "settings_quota_usage",
+      "value": "Used: %s · Total: %s"
+    },
+    {
+      "name": "settings_storage",
+      "value": "Storage"
+    },
+    {
+      "name": "settings_used",
+      "value": "Used"
+    },
+    {
+      "name": "settings_total",
+      "value": "Total"
+    },
+    {
+      "name": "settings_cache",
+      "value": "Cache management"
+    },
+    {
+      "name": "settings_current_account",
+      "value": "Current account"
+    },
+    {
+      "name": "settings_logged_in",
+      "value": "Signed in · %s"
+    },
+    {
+      "name": "settings_signed_out_id",
+      "value": "Signed out · %s"
+    },
+    {
+      "name": "settings_username",
+      "value": "Username: %s"
+    },
+    {
+      "name": "settings_userid",
+      "value": "User ID: %s"
+    },
+    {
+      "name": "settings_server",
+      "value": "Server: %s"
+    },
+    {
+      "name": "settings_session_expired",
+      "value": "Session expired. Sign in again."
+    },
+    {
+      "name": "settings_set_current",
+      "value": "Set as current"
+    },
+    {
+      "name": "settings_set_current_sub",
+      "value": "Show this account\u0027s files, favorites, media, albums, and activity"
+    },
+    {
+      "name": "settings_trash",
+      "value": "Trash"
+    },
+    {
+      "name": "settings_trash_sub",
+      "value": "Deleted files can be restored or removed permanently"
+    },
+    {
+      "name": "settings_relogin",
+      "value": "Sign in again"
+    },
+    {
+      "name": "settings_relogin_sub",
+      "value": "App password expired. Reauthorize to restore access."
+    },
+    {
+      "name": "settings_signout",
+      "value": "Sign out"
+    },
+    {
+      "name": "settings_signout_sub",
+      "value": "Only signs out; the account stays in switchable accounts"
+    },
+    {
+      "name": "settings_remove_account",
+      "value": "Remove account"
+    },
+    {
+      "name": "settings_remove_sub",
+      "value": "Delete credentials, local cache, and backup records"
+    },
+    {
+      "name": "settings_remove_title",
+      "value": "Remove account"
+    },
+    {
+      "name": "settings_remove_message",
+      "value": "This deletes the sign-in credentials, local cache, and backup settings/records for this account. Files already in the cloud aren\u0027t deleted."
+    },
+    {
+      "name": "settings_switch_title",
+      "value": "Set as current"
+    },
+    {
+      "name": "settings_switch_message",
+      "value": "Files, favorites, media, albums, and activity will show this account. The current browsing state will reset; cloud files aren\u0027t affected."
+    },
+    {
+      "name": "settings_signout_title",
+      "value": "Sign out"
+    },
+    {
+      "name": "settings_signout_message",
+      "value": "Only signs out of this account; it stays in switchable accounts."
+    },
+    {
+      "name": "settings_hint_remove",
+      "value": "\nAn account is backing up. Backup will stop and finish uploads before removal."
+    },
+    {
+      "name": "settings_hint_switch",
+      "value": "\nAn account is backing up. Backup will stop and finish uploads before switching; unfinished items continue next time."
+    },
+    {
+      "name": "settings_hint_signout",
+      "value": "\nAn account is backing up. Backup will stop and finish uploads before signing out."
+    },
+    {
+      "name": "action_remove",
+      "value": "Remove"
+    },
+    {
+      "name": "action_switch",
+      "value": "Switch"
+    },
+    {
+      "name": "action_signout",
+      "value": "Sign out"
+    },
+    {
+      "name": "settings_kw_accounts",
+      "value": "account accounts current saved signed out switchable add storage quota switch cache trash sign out remove account"
+    },
+    {
+      "name": "settings_kw_guest",
+      "value": "guest"
+    },
+    {
+      "name": "settings_kw_saved",
+      "value": "signed out switchable saved switch account"
+    },
+    {
+      "name": "settings_kw_add",
+      "value": "add account"
+    },
+    {
+      "name": "settings_kw_nav",
+      "value": "navigation tabs show pages favorites media albums activity"
+    },
+    {
+      "name": "settings_kw_backup",
+      "value": "backup backups photo library contact folder file vcf photos videos auto upload vcf"
+    },
+    {
+      "name": "settings_kw_app",
+      "value": "app device privacy security lock appearance display theme keep screen on language navigation diagnostics about"
+    },
+    {
+      "name": "settings_kw_privacy",
+      "value": "privacy security app lock password biometric mask"
+    },
+    {
+      "name": "settings_kw_appearance",
+      "value": "appearance theme dark light system"
+    },
+    {
+      "name": "settings_kw_language",
+      "value": "language preference english chinese simplified"
+    },
+    {
+      "name": "settings_kw_awake",
+      "value": "display keep screen on awake"
+    },
+    {
+      "name": "settings_kw_diagnostics",
+      "value": "diagnostics runtime media playback logs"
+    },
+    {
+      "name": "settings_kw_about",
+      "value": "about version privacy license credits trademark"
+    },
+    {
+      "name": "toast_cleared",
+      "value": "Cleared"
+    },
+    {
+      "name": "toast_clear_failed",
+      "value": "Clear failed. Try again."
+    },
+    {
+      "name": "toast_cache_cleared",
+      "value": "Cache cleared"
+    },
+    {
+      "name": "toast_clean_failed",
+      "value": "Cleanup failed. Try again."
+    },
+    {
+      "name": "action_clear",
+      "value": "Clear"
+    },
+    {
+      "name": "cache_calculating",
+      "value": "Calculating…"
+    },
+    {
+      "name": "cache_clearable",
+      "value": "Clearable cache: %s"
+    },
+    {
+      "name": "cache_previews",
+      "value": "Previews and thumbnails"
+    },
+    {
+      "name": "cache_avatars",
+      "value": "Avatars"
+    },
+    {
+      "name": "cache_album_index",
+      "value": "Album and activity index"
+    },
+    {
+      "name": "cache_transcode",
+      "value": "Audio/video transcoding"
+    },
+    {
+      "name": "cache_downloads",
+      "value": "Temporary downloads"
+    },
+    {
+      "name": "cache_file_index",
+      "value": "Media/file index"
+    },
+    {
+      "name": "cache_db_excluded",
+      "value": "Database size isn\u0027t included"
+    },
+    {
+      "name": "cache_cleaning",
+      "value": "Cleaning…"
+    },
+    {
+      "name": "cache_clear_all",
+      "value": "Clear all cache"
+    },
+    {
+      "name": "app_lock_title",
+      "value": "App lock"
+    },
+    {
+      "name": "app_lock_unlock_title",
+      "value": "Unlock %s"
+    },
+    {
+      "name": "lock_forgot_pin",
+      "value": "Forgot PIN?"
+    },
+    {
+      "name": "lock_reset_title",
+      "value": "Reset app lock"
+    },
+    {
+      "name": "lock_reset_message",
+      "value": "Verify with your fingerprint or face to reset the app lock. You can set a new PIN in Settings afterwards."
+    },
+    {
+      "name": "lock_reset_unavailable",
+      "value": "The app lock can\u0027t be reset without biometric unlock. To reset it, clear this app\u0027s data in system Settings."
+    },
+    {
+      "name": "lock_reset_done",
+      "value": "App lock turned off. Set a new PIN in Settings."
+    },
+    {
+      "name": "app_lock_enable",
+      "value": "Enable app lock"
+    },
+    {
+      "name": "app_lock_sub",
+      "value": "Password, fingerprint, or face"
+    },
+    {
+      "name": "app_lock_on",
+      "value": "On"
+    },
+    {
+      "name": "app_lock_off",
+      "value": "Off"
+    },
+    {
+      "name": "biometric_fingerprint",
+      "value": "Fingerprint"
+    },
+    {
+      "name": "biometric_face",
+      "value": "Face"
+    },
+    {
+      "name": "app_lock_verify",
+      "value": "Verify %s"
+    },
+    {
+      "name": "app_lock_verify_cancelled",
+      "value": "%s verification cancelled"
+    },
+    {
+      "name": "app_lock_verify_failed",
+      "value": "%s verification failed"
+    },
+    {
+      "name": "app_lock_enter_current_pin",
+      "value": "Enter your current 6-digit PIN."
+    },
+    {
+      "name": "app_lock_pin_wrong",
+      "value": "Current PIN is incorrect."
+    },
+    {
+      "name": "app_lock_disabled",
+      "value": "App lock turned off"
+    },
+    {
+      "name": "app_lock_enter_new_pin",
+      "value": "Enter and confirm a 6-digit PIN."
+    },
+    {
+      "name": "app_lock_pin_mismatch",
+      "value": "PINs don\u0027t match."
+    },
+    {
+      "name": "app_lock_enter_current_pin_short",
+      "value": "Enter your current PIN."
+    },
+    {
+      "name": "app_lock_updated",
+      "value": "PIN updated"
+    },
+    {
+      "name": "app_lock_enable_failed",
+      "value": "Couldn\u0027t enable app lock. Set the PIN again."
+    },
+    {
+      "name": "app_lock_enabled",
+      "value": "App lock turned on"
+    },
+    {
+      "name": "app_lock_pin_placeholder",
+      "value": "6 digits"
+    },
+    {
+      "name": "app_lock_set_pin",
+      "value": "Set app lock PIN"
+    },
+    {
+      "name": "app_lock_change_pin",
+      "value": "Change PIN"
+    },
+    {
+      "name": "app_lock_disable",
+      "value": "Turn off app lock"
+    },
+    {
+      "name": "app_lock_disable_hint",
+      "value": "Enter your current 6-digit PIN to turn off app lock."
+    },
+    {
+      "name": "app_lock_set_hint",
+      "value": "App lock uses a 6-digit PIN. Keep it safe."
+    },
+    {
+      "name": "app_lock_current_pin",
+      "value": "Current PIN"
+    },
+    {
+      "name": "app_lock_pin",
+      "value": "PIN"
+    },
+    {
+      "name": "app_lock_new_pin",
+      "value": "New PIN"
+    },
+    {
+      "name": "app_lock_confirm_pin",
+      "value": "Confirm PIN"
+    },
+    {
+      "name": "app_lock_settings_hint",
+      "value": "Enable app lock to change the PIN and configure the options below."
+    },
+    {
+      "name": "app_lock_change_sub",
+      "value": "Verify your current PIN, then set a new one."
+    },
+    {
+      "name": "app_lock_change_disabled_sub",
+      "value": "Enable app lock to change the PIN."
+    },
+    {
+      "name": "app_lock_fingerprint",
+      "value": "Fingerprint unlock"
+    },
+    {
+      "name": "app_lock_fingerprint_sub",
+      "value": "Unlock quickly with your fingerprint"
+    },
+    {
+      "name": "app_lock_face",
+      "value": "Face unlock"
+    },
+    {
+      "name": "app_lock_face_sub",
+      "value": "Unlock quickly with face recognition"
+    },
+    {
+      "name": "app_lock_launch",
+      "value": "Lock on launch"
+    },
+    {
+      "name": "app_lock_launch_sub",
+      "value": "When off, cold starts skip the lock, but backgrounding still locks."
+    },
+    {
+      "name": "app_lock_mask",
+      "value": "Privacy mask"
+    },
+    {
+      "name": "app_lock_mask_sub",
+      "value": "Hide previews in the task switcher when backgrounded."
+    },
+    {
+      "name": "share_title",
+      "value": "Share"
+    },
+    {
+      "name": "share_select_recipient",
+      "value": "Select people to share with."
+    },
+    {
+      "name": "share_batch_sharing",
+      "value": "Sharing with several items…"
+    },
+    {
+      "name": "share_sharing",
+      "value": "Sharing…"
+    },
+    {
+      "name": "share_failed",
+      "value": "Sharing failed."
+    },
+    {
+      "name": "share_skipped",
+      "value": "Skipped %d existing"
+    },
+    {
+      "name": "share_failed_count",
+      "value": "Failed: %d"
+    },
+    {
+      "name": "share_batch_links",
+      "value": "Creating links for several items…"
+    },
+    {
+      "name": "share_creating_link",
+      "value": "Creating link…"
+    },
+    {
+      "name": "share_copied_note",
+      "value": "Copied"
+    },
+    {
+      "name": "share_copy_failed_note",
+      "value": "Copy failed; copy manually"
+    },
+    {
+      "name": "share_links_created",
+      "value": "Created: %d links"
+    },
+    {
+      "name": "share_links_created_partial",
+      "value": "Created: %d · Failed: %d"
+    },
+    {
+      "name": "share_link_created",
+      "value": "Link created"
+    },
+    {
+      "name": "share_link_create_failed",
+      "value": "Couldn\u0027t create link."
+    },
+    {
+      "name": "share_edit_permissions",
+      "value": "Change permissions"
+    },
+    {
+      "name": "share_view_only",
+      "value": "View only"
+    },
+    {
+      "name": "share_can_edit",
+      "value": "Can edit"
+    },
+    {
+      "name": "share_custom",
+      "value": "Custom…"
+    },
+    {
+      "name": "share_updating_perm",
+      "value": "Updating permissions…"
+    },
+    {
+      "name": "share_permissions_updated",
+      "value": "Permissions updated"
+    },
+    {
+      "name": "share_cancelling",
+      "value": "Removing share…"
+    },
+    {
+      "name": "share_removed",
+      "value": "Share removed"
+    },
+    {
+      "name": "share_deleting_link",
+      "value": "Deleting link…"
+    },
+    {
+      "name": "share_link_deleted",
+      "value": "Link deleted"
+    },
+    {
+      "name": "share_copy_failed",
+      "value": "Copy failed."
+    },
+    {
+      "name": "share_link_copied",
+      "value": "Link copied"
+    },
+    {
+      "name": "share_link_copy_failed_retry",
+      "value": "Couldn\u0027t copy link. Try again."
+    },
+    {
+      "name": "share_group",
+      "value": "Group"
+    },
+    {
+      "name": "share_user",
+      "value": "User"
+    },
+    {
+      "name": "share_search_placeholder",
+      "value": "Search users or groups"
+    },
+    {
+      "name": "share_searching",
+      "value": "Searching…"
+    },
+    {
+      "name": "share_no_match",
+      "value": "No matching users or groups"
+    },
+    {
+      "name": "share_no_recipients",
+      "value": "No users or groups available"
+    },
+    {
+      "name": "share_read",
+      "value": "Read"
+    },
+    {
+      "name": "share_create_perm",
+      "value": "Create"
+    },
+    {
+      "name": "share_edit_perm",
+      "value": "Edit"
+    },
+    {
+      "name": "share_share_perm",
+      "value": "Share"
+    },
+    {
+      "name": "share_delete_perm",
+      "value": "Delete"
+    },
+    {
+      "name": "share_expire",
+      "value": "Expiration date"
+    },
+    {
+      "name": "share_not_set",
+      "value": "Not set"
+    },
+    {
+      "name": "share_create_share",
+      "value": "Create share"
+    },
+    {
+      "name": "share_internal",
+      "value": "Internal sharing"
+    },
+    {
+      "name": "share_shared_with",
+      "value": "Shared with"
+    },
+    {
+      "name": "share_loading_shares",
+      "value": "Loading shares…"
+    },
+    {
+      "name": "share_no_internal",
+      "value": "No internal shares yet"
+    },
+    {
+      "name": "share_group_suffix",
+      "value": " · Group"
+    },
+    {
+      "name": "share_save_perm",
+      "value": "Save permissions"
+    },
+    {
+      "name": "share_external",
+      "value": "External sharing"
+    },
+    {
+      "name": "share_link_name_placeholder",
+      "value": "Link name (optional)"
+    },
+    {
+      "name": "share_create_link",
+      "value": "Create link"
+    },
+    {
+      "name": "share_existing_links",
+      "value": "Existing links"
+    },
+    {
+      "name": "share_no_links",
+      "value": "No shared links yet"
+    },
+    {
+      "name": "share_no_items",
+      "value": "Nothing to share"
+    },
+    {
+      "name": "preview_loading",
+      "value": "Loading…"
+    },
+    {
+      "name": "preview_loading_progress",
+      "value": "Loading %d"
+    },
+    {
+      "name": "preview_no_source",
+      "value": "No playable source"
+    },
+    {
+      "name": "preview_transcode_failed",
+      "value": "Couldn\u0027t transcode. Download to play."
+    },
+    {
+      "name": "preview_play",
+      "value": "Play"
+    },
+    {
+      "name": "preview_cannot_play",
+      "value": "Can\u0027t play this file."
+    },
+    {
+      "name": "preview_stalled",
+      "value": "Playback stalled. Try again."
+    },
+    {
+      "name": "preview_cannot_open",
+      "value": "Can\u0027t open this media."
+    },
+    {
+      "name": "preview_session_expired",
+      "value": "Session expired. Sign in again."
+    },
+    {
+      "name": "preview_network_failed",
+      "value": "Network error. Download to play."
+    },
+    {
+      "name": "preview_transcode_still_failed",
+      "value": "Still can\u0027t play after transcoding. Download to play."
+    },
+    {
+      "name": "preview_transcoding",
+      "value": "Transcoding…"
+    },
+    {
+      "name": "preview_downloading_media",
+      "value": "Downloading media…"
+    },
+    {
+      "name": "preview_download_failed",
+      "value": "Download failed. Check your network."
+    },
+    {
+      "name": "preview_buffering",
+      "value": "Buffering…"
+    },
+    {
+      "name": "preview_pause",
+      "value": "Pause"
+    },
+    {
+      "name": "preview_seek_hint",
+      "value": "Playback progress, drag to seek"
+    },
+    {
+      "name": "preview_speed",
+      "value": "Speed"
+    },
+    {
+      "name": "preview_cannot_play_video",
+      "value": "Can\u0027t play this video."
+    },
+    {
+      "name": "preview_download_to_play",
+      "value": "Download to play"
+    },
+    {
+      "name": "preview_audio_failed",
+      "value": "Couldn\u0027t load audio."
+    },
+    {
+      "name": "preview_back",
+      "value": "Back"
+    },
+    {
+      "name": "preview_rotate",
+      "value": "Rotate 90°"
+    },
+    {
+      "name": "preview_toolbar_handle",
+      "value": "Toolbar handle: drag to move, tap to toggle"
+    },
+    {
+      "name": "preview_cannot_download",
+      "value": "Can\u0027t download this file."
+    },
+    {
+      "name": "preview_downloading_progress",
+      "value": "Downloading %d"
+    },
+    {
+      "name": "preview_doc_truncated",
+      "value": "\n\n… (large file; showing the first 200000 characters)"
+    },
+    {
+      "name": "preview_doc_read_failed",
+      "value": "Couldn\u0027t read the file or detect its encoding."
+    },
+    {
+      "name": "preview_doc_loading",
+      "value": "Loading document… %d"
+    },
+    {
+      "name": "preview_doc_failed",
+      "value": "Couldn\u0027t load document."
+    },
+    {
+      "name": "preview_image_failed",
+      "value": "Couldn\u0027t load preview."
+    },
+    {
+      "name": "owner_other",
+      "value": "Other users"
+    },
+    {
+      "name": "action_done",
+      "value": "Done"
+    },
+    {
+      "name": "file_user_none",
+      "value": "No users selected"
+    },
+    {
+      "name": "file_user_summary",
+      "value": "%s and %d users in total"
+    },
+    {
+      "name": "user_search_placeholder",
+      "value": "Search username or display name"
+    },
+    {
+      "name": "no_matching_users",
+      "value": "No matching users"
+    },
+    {
+      "name": "user_search_hint",
+      "value": "Type a username to search"
+    },
+    {
+      "name": "action_clear_all",
+      "value": "Clear"
+    },
+    {
+      "name": "folder_select_this",
+      "value": "Select this folder"
+    },
+    {
+      "name": "folder_read_only",
+      "value": "Read-only"
+    },
+    {
+      "name": "permission_action_denied",
+      "value": "No permission to perform this action"
+    },
+    {
+      "name": "folder_no_write_permission",
+      "value": "This folder doesn\u0027t allow uploads or new items (insufficient permission)."
+    },
+    {
+      "name": "folder_use_current",
+      "value": "Use this folder"
+    },
+    {
+      "name": "folder_use_default",
+      "value": "Default folder \"%s\""
+    },
+    {
+      "name": "folder_use_whole_scope",
+      "value": "Use the whole scope"
+    },
+    {
+      "name": "folder_all_dirs",
+      "value": "All folders"
+    },
+    {
+      "name": "folder_current_scope",
+      "value": "Current scope"
+    },
+    {
+      "name": "folder_merge_hint",
+      "value": "Select multiple folders to browse them together; select none for the whole scope."
+    },
+    {
+      "name": "album_validation",
+      "value": "Album name must be 3–30 characters and can\u0027t contain / or \\."
+    },
+    {
+      "name": "action_add_to_album",
+      "value": "Add to album"
+    },
+    {
+      "name": "file_type_sheet_title",
+      "value": "Item type"
+    },
+    {
+      "name": "media_type_sheet_title",
+      "value": "Media type"
+    },
+    {
+      "name": "backup_not_completed",
+      "value": "No completed backup yet"
+    },
+    {
+      "name": "backup_last_completed",
+      "value": "Last completed: %s"
+    },
+    {
+      "name": "backup_last_interrupted",
+      "value": "Last backup: %s interrupted (stopped)"
+    },
+    {
+      "name": "backup_contacts_running",
+      "value": "Backing up contacts"
+    },
+    {
+      "name": "backup_for_account",
+      "value": "Backing up %s"
+    },
+    {
+      "name": "backup_auto_on",
+      "value": "Auto-check is on"
+    },
+    {
+      "name": "backup_other_running_hint",
+      "value": "Stop that account\u0027s backup before backing up this account."
+    },
+    {
+      "name": "backup_stopping_short",
+      "value": "Stopping…"
+    },
+    {
+      "name": "backup_stop_for_account",
+      "value": "Stop backup for %s"
+    },
+    {
+      "name": "backup_stop_first",
+      "value": "Stop %s\u0027s backup first."
+    },
+    {
+      "name": "backup_folder_running",
+      "value": "Backing up folders"
+    },
+    {
+      "name": "backup_last_processed",
+      "value": "Last backup: processed %d/%d (stopped)"
+    },
+    {
+      "name": "backup_last_checked",
+      "value": "Last checked: %s"
+    },
+    {
+      "name": "backup_background_active",
+      "value": "Background task running; you can switch apps."
+    },
+    {
+      "name": "backup_add_source_hint",
+      "value": "Add a backup folder before starting."
+    },
+    {
+      "name": "backup_photo_subtitle",
+      "value": "Check photos and videos now; upload only new or changed items"
+    },
+    {
+      "name": "backup_auto_check_row",
+      "value": "Auto-check backup"
+    },
+    {
+      "name": "backup_content",
+      "value": "What\u0027s backed up"
+    },
+    {
+      "name": "backup_photos",
+      "value": "Photos"
+    },
+    {
+      "name": "backup_photos_sub",
+      "value": "Upload photos from this device"
+    },
+    {
+      "name": "backup_videos",
+      "value": "Videos"
+    },
+    {
+      "name": "backup_videos_sub",
+      "value": "Upload videos; large files resume in chunks"
+    },
+    {
+      "name": "backup_time_range",
+      "value": "Backup date range"
+    },
+    {
+      "name": "backup_all_dates_desc",
+      "value": "No start date limit"
+    },
+    {
+      "name": "backup_specific_date",
+      "value": "Specific dates"
+    },
+    {
+      "name": "backup_location",
+      "value": "Backup location"
+    },
+    {
+      "name": "backup_options",
+      "value": "Options"
+    },
+    {
+      "name": "backup_wifi_only",
+      "value": "Wi-Fi only"
+    },
+    {
+      "name": "backup_wifi_only_sub",
+      "value": "Pause on cellular; resume on Wi-Fi"
+    },
+    {
+      "name": "backup_incremental",
+      "value": "Incremental records"
+    },
+    {
+      "name": "backup_media_records",
+      "value": "Media records"
+    },
+    {
+      "name": "backup_help",
+      "value": "Notes"
+    },
+    {
+      "name": "backup_choose_dir",
+      "value": "Choose backup folder"
+    },
+    {
+      "name": "backup_account_root",
+      "value": "Account root"
+    },
+    {
+      "name": "backup_stop_other_hint",
+      "value": "Stop that account\u0027s backup before backing up this device\u0027s media."
+    },
+    {
+      "name": "backup_status_contact_running",
+      "value": "Contact backup in progress"
+    },
+    {
+      "name": "backup_status_other_contact",
+      "value": "Another account is backing up contacts"
+    },
+    {
+      "name": "backup_status_reading_contacts",
+      "value": "Reading contacts…"
+    },
+    {
+      "name": "backup_status_no_contacts",
+      "value": "No contacts to back up"
+    },
+    {
+      "name": "backup_status_generating_vcard",
+      "value": "Generating vCard…"
+    },
+    {
+      "name": "backup_status_contacts_unchanged",
+      "value": "Contacts unchanged; skipped"
+    },
+    {
+      "name": "backup_status_completed",
+      "value": "Backup complete"
+    },
+    {
+      "name": "backup_status_stopped",
+      "value": "Backup stopped"
+    },
+    {
+      "name": "backup_status_paused_wifi",
+      "value": "Paused; waiting for Wi-Fi…"
+    },
+    {
+      "name": "backup_status_wifi_retry",
+      "value": "Not on Wi-Fi; auto backup will retry next time"
+    },
+    {
+      "name": "backup_status_wifi_required",
+      "value": "Wi-Fi only is enabled. Connect to Wi-Fi or turn off this option."
+    },
+    {
+      "name": "backup_status_files_running",
+      "value": "File backup in progress"
+    },
+    {
+      "name": "backup_status_other_files",
+      "value": "Another account is backing up files"
+    },
+    {
+      "name": "backup_status_checking_folders",
+      "value": "Checking backup folders…"
+    },
+    {
+      "name": "backup_status_scanning_files",
+      "value": "Scanning files…"
+    },
+    {
+      "name": "backup_status_no_retry_items",
+      "value": "No failed items to retry"
+    },
+    {
+      "name": "backup_status_no_files",
+      "value": "No files to back up"
+    },
+    {
+      "name": "backup_status_photo_running",
+      "value": "Media backup in progress"
+    },
+    {
+      "name": "backup_status_other_photo",
+      "value": "Another account is backing up media"
+    },
+    {
+      "name": "backup_status_scanning_media",
+      "value": "Scanning media…"
+    },
+    {
+      "name": "backup_status_no_media",
+      "value": "No photos or videos to back up"
+    },
+    {
+      "name": "account_exists_updated",
+      "value": "This account already exists; sign-in details updated"
+    },
+    {
+      "name": "account_save_failed",
+      "value": "Couldn\u0027t save account. Sign in again."
+    },
+    {
+      "name": "backup_stopping_for_account",
+      "value": "Stopping backup for %s; unfinished items continue next time"
+    },
+    {
+      "name": "backup_account_label",
+      "value": "This account"
+    },
+    {
+      "name": "backup_stopping_ellipsis",
+      "value": "Stopping backup…"
+    },
+    {
+      "name": "backup_cleanup_skipped",
+      "value": "%s is still finishing; its backup records will be skipped"
+    },
+    {
+      "name": "settings_remove_blocked_backup",
+      "value": "Backup for %s is still stopping. Please try removing the account again shortly."
+    },
+    {
+      "name": "share_link_default",
+      "value": "Shared link"
+    },
+    {
+      "name": "share_link_shares",
+      "value": "Link shares"
+    },
+    {
+      "name": "share_group_shares",
+      "value": "Group shares"
+    },
+    {
+      "name": "share_user_shares",
+      "value": "User shares"
+    },
+    {
+      "name": "share_search_content",
+      "value": "Search shares"
+    },
+    {
+      "name": "share_with_me",
+      "value": "Shared with me"
+    },
+    {
+      "name": "share_by_me",
+      "value": "Shared by me"
+    },
+    {
+      "name": "share_scope_by_me",
+      "value": "Shared by me"
+    },
+    {
+      "name": "share_scope_with_me",
+      "value": "Shared with me"
+    },
+    {
+      "name": "activity_trash",
+      "value": "File is in the trash"
+    },
+    {
+      "name": "activity_cannot_locate",
+      "value": "Can\u0027t locate the file"
+    },
+    {
+      "name": "activity_folder_in_files",
+      "value": "Open folders in Files"
+    },
+    {
+      "name": "activity_preview_unsupported",
+      "value": "Preview isn\u0027t supported for this type"
+    },
+    {
+      "name": "activity_preview_failed",
+      "value": "Preview failed"
+    },
+    {
+      "name": "activity_search",
+      "value": "Search activity"
+    },
+    {
+      "name": "activity_no_more",
+      "value": "No more activity"
+    },
+    {
+      "name": "activity_search_placeholder",
+      "value": "Search activity"
+    },
+    {
+      "name": "more_no_saved_accounts",
+      "value": "No signed-out accounts"
+    },
+    {
+      "name": "backup_subfolder_title",
+      "value": "Create subfolders by date taken"
+    },
+    {
+      "name": "backup_subfolder_sub",
+      "value": "Organize archives by date taken"
+    },
+    {
+      "name": "backup_by_year",
+      "value": "By year"
+    },
+    {
+      "name": "backup_by_month",
+      "value": "By year and month"
+    },
+    {
+      "name": "backup_by_day",
+      "value": "By year, month, and day"
+    },
+    {
+      "name": "a11y_updating_favorite",
+      "value": "Updating favorite"
+    },
+    {
+      "name": "backup_incremental_title",
+      "value": "Incremental and conflicts"
+    },
+    {
+      "name": "file_help_cleanup_title",
+      "value": "Folder changes and cleanup"
+    },
+    {
+      "name": "file_help_content_1",
+      "value": "Only folders granted through the system picker are backed up; you can add multiple sources."
+    },
+    {
+      "name": "file_help_content_2",
+      "value": "Remote path is “target folder / source folder name / relative path”."
+    },
+    {
+      "name": "file_help_content_3",
+      "value": "If different sources share a name, “Name (2)” is used automatically."
+    },
+    {
+      "name": "file_help_content_4",
+      "value": "Hidden files are controlled by the “Include hidden files” switch."
+    },
+    {
+      "name": "file_help_auto_1",
+      "value": "Checks when the app opens or returns to the foreground, throttled by “Auto-check interval”."
+    },
+    {
+      "name": "file_help_auto_2",
+      "value": "No new checks start in the background; backups rely on the system data-transfer long-running task."
+    },
+    {
+      "name": "file_help_auto_3",
+      "value": "Stopping ends only the current run; with auto-check on, it continues on the next launch or foreground return."
+    },
+    {
+      "name": "file_help_auto_4",
+      "value": "With “Wi-Fi only”, backups pause on cellular and resume on Wi-Fi."
+    },
+    {
+      "name": "file_help_incremental_1",
+      "value": "Upload state is determined by source folder, relative path, remote path, size, and modified time; unchanged items are skipped."
+    },
+    {
+      "name": "file_help_incremental_2",
+      "value": "Missing remote files are uploaded again automatically."
+    },
+    {
+      "name": "file_help_incremental_3",
+      "value": "If a remote file has the same name but different content, it is saved as “Name (conflict N)”, keeping the original."
+    },
+    {
+      "name": "file_help_incremental_4",
+      "value": "If remote state can\u0027t be confirmed, a conflict copy is saved; the original is never overwritten."
+    },
+    {
+      "name": "file_help_incremental_5",
+      "value": "Local edits update the remote file recorded for that entry (including conflict copies)."
+    },
+    {
+      "name": "file_help_incremental_6",
+      "value": "Local deletions don\u0027t delete remote files; renames/moves upload to the new path and keep the old file."
+    },
+    {
+      "name": "file_help_incremental_7",
+      "value": "“Force re-upload now” applies only to the next run and overwrites the corresponding remote file."
+    },
+    {
+      "name": "file_help_cleanup_1",
+      "value": "After changing the target folder, the next backup uploads to the new folder; files in the old folder aren\u0027t deleted."
+    },
+    {
+      "name": "file_help_cleanup_2",
+      "value": "Removing a backup source doesn\u0027t delete files already uploaded."
+    },
+    {
+      "name": "file_help_cleanup_3",
+      "value": "Clearing incremental records deletes only local records; remote files stay. The next backup rechecks the remote and applies the rules above."
+    },
+    {
+      "name": "photo_help_content_1",
+      "value": "Backs up photos and videos from this device\u0027s media library; either can be turned off, but at least one stays on."
+    },
+    {
+      "name": "photo_help_content_2",
+      "value": "“Backup date range” uses the date taken; modified time is used when no date taken exists."
+    },
+    {
+      "name": "photo_help_content_3",
+      "value": "Enable “Create subfolders by date taken”: by year 2026/, year-month 2026/11/, or year-month-day 2026/11/28/."
+    },
+    {
+      "name": "photo_help_content_4",
+      "value": "Media without a date goes into unknown/ so runs don\u0027t scatter across folders."
+    },
+    {
+      "name": "photo_help_auto_1",
+      "value": "Checks when the app opens or returns to the foreground, throttled by “Auto-check interval”."
+    },
+    {
+      "name": "photo_help_auto_2",
+      "value": "No new checks start in the background; backups rely on the system long-running task when backgrounded."
+    },
+    {
+      "name": "photo_help_auto_3",
+      "value": "Stopping ends only the current run; auto-check stays on."
+    },
+    {
+      "name": "photo_help_auto_4",
+      "value": "With “Wi-Fi only”, backups pause on cellular and resume on Wi-Fi."
+    },
+    {
+      "name": "photo_help_incremental_1",
+      "value": "Changes are detected by media URI, file size, and modified time; unchanged items are skipped."
+    },
+    {
+      "name": "photo_help_incremental_2",
+      "value": "Missing remote files are uploaded again automatically."
+    },
+    {
+      "name": "photo_help_incremental_3",
+      "value": "If a remote file has the same name but different content, it is saved as “Name (conflict N)”, keeping the original."
+    },
+    {
+      "name": "photo_help_incremental_4",
+      "value": "If remote state can\u0027t be confirmed, a conflict copy is saved; the original is never overwritten."
+    },
+    {
+      "name": "photo_help_incremental_5",
+      "value": "Local deletions don\u0027t delete remote files; renames/moves upload to the new path and keep the old file."
+    },
+    {
+      "name": "photo_help_incremental_6",
+      "value": "“Force re-upload now” applies only to the next run and overwrites the corresponding remote file."
+    },
+    {
+      "name": "photo_help_cleanup_title",
+      "value": "Records and cleanup"
+    },
+    {
+      "name": "photo_help_cleanup_1",
+      "value": "Incremental records store uploaded media URIs, remote paths, sizes, and modified times."
+    },
+    {
+      "name": "photo_help_cleanup_2",
+      "value": "Clearing incremental records deletes only local records; remote files stay. The next backup rechecks the remote and applies the rules above."
+    },
+    {
+      "name": "contact_help_content_1",
+      "value": "Exports this device\u0027s contacts as one vCard 3.0 file."
+    },
+    {
+      "name": "contact_help_content_2",
+      "value": "Includes name, nickname, phone, email, address, organization/title, notes, URL, and birthday; contact photos aren\u0027t included."
+    },
+    {
+      "name": "contact_help_content_3",
+      "value": "When content changes, a new contacts_timestamp.vcf is generated."
+    },
+    {
+      "name": "contact_help_auto_1",
+      "value": "Checks when the app opens or returns to the foreground, throttled by “Auto-check interval”."
+    },
+    {
+      "name": "contact_help_auto_2",
+      "value": "No new checks start in the background; backups rely on the system data-transfer long-running task."
+    },
+    {
+      "name": "contact_help_auto_3",
+      "value": "Stopping ends only the current run; auto-check stays on."
+    },
+    {
+      "name": "contact_help_auto_4",
+      "value": "With “Wi-Fi only”, backups pause on cellular and resume on Wi-Fi."
+    },
+    {
+      "name": "contact_help_fingerprint_title",
+      "value": "Incremental and conflicts"
+    },
+    {
+      "name": "contact_help_fingerprint_1",
+      "value": "The whole vCard\u0027s content fingerprint is used; unchanged content is skipped."
+    },
+    {
+      "name": "contact_help_fingerprint_2",
+      "value": "If the last vCard is deleted remotely, it is regenerated and uploaded automatically."
+    },
+    {
+      "name": "contact_help_fingerprint_3",
+      "value": "Always creates a new file and never overwrites old vCards; duplicates get a suffix."
+    },
+    {
+      "name": "contact_help_fingerprint_4",
+      "value": "After resetting the fingerprint, the next backup ignores it and uploads a fresh copy."
+    },
+    {
+      "name": "contact_help_cleanup_title",
+      "value": "Cleanup and security"
+    },
+    {
+      "name": "contact_help_cleanup_1",
+      "value": "Old vCards aren\u0027t cleaned up automatically; delete them in Nextcloud if needed."
+    },
+    {
+      "name": "contact_help_cleanup_2",
+      "value": "Backup files contain sensitive contact data; keep the Nextcloud account and target folder permissions secure."
+    },
+    {
+      "name": "about_title",
+      "value": "About"
+    },
+    {
+      "name": "about_subtitle",
+      "value": "Third-party Nextcloud client"
+    },
+    {
+      "name": "about_licenses_title",
+      "value": "Open-source licenses"
+    },
+    {
+      "name": "about_licenses_sub",
+      "value": "Third-party components and licenses"
+    },
+    {
+      "name": "licenses_title",
+      "value": "Open-source licenses and third-party components"
+    },
+    {
+      "name": "licenses_note_ffmpeg",
+      "value": "Media decoding and transcoding; GPL components disabled at build time"
+    },
+    {
+      "name": "licenses_note_libvpx",
+      "value": "VP8 / VP9 codecs"
+    },
+    {
+      "name": "licenses_note_openh264",
+      "value": "H.264 decoding"
+    },
+    {
+      "name": "licenses_note_libaom",
+      "value": "AV1 codecs"
+    },
+    {
+      "name": "licenses_note_lame",
+      "value": "MP3 encoding"
+    },
+    {
+      "name": "licenses_note_libogg",
+      "value": "Ogg container parsing"
+    },
+    {
+      "name": "licenses_note_libvorbis",
+      "value": "Vorbis audio codecs"
+    },
+    {
+      "name": "licenses_note_kvazaar",
+      "value": "HEVC encoding"
+    },
+    {
+      "name": "licenses_note_other",
+      "value": "Such as OpenSSL, Opus, and dav1d"
+    },
+    {
+      "name": "licenses_other_name",
+      "value": "Other build dependencies"
+    },
+    {
+      "name": "licenses_other_license",
+      "value": "Under their respective licenses"
+    },
+    {
+      "name": "licenses_source_title",
+      "value": "Source and license notes"
+    },
+    {
+      "name": "licenses_source_body",
+      "value": "This app statically links the open-source components above. To comply with LGPL and similar licenses, contact contact@example.com if you need the corresponding source code or relinkable object files.\nCopyright and licenses for each component belong to its authors; the license text published by the component owner prevails."
+    },
+    {
+      "name": "licenses_trademark_title",
+      "value": "Trademarks"
+    },
+    {
+      "name": "licenses_trademark_body",
+      "value": "The Nextcloud name and logo are trademarks of Nextcloud GmbH. This app is an independent HarmonyOS third-party client and isn\u0027t affiliated with Nextcloud GmbH."
+    },
+    {
+      "name": "legal_doc_privacy_title",
+      "value": "Privacy Policy"
+    },
+    {
+      "name": "legal_doc_agreement_title",
+      "value": "User Agreement"
+    },
+    {
+      "name": "legal_doc_loading",
+      "value": "Loading..."
+    },
+    {
+      "name": "legal_doc_empty",
+      "value": "Content isn\u0027t configured yet. Please add the in-app legal document file."
+    },
+    {
+      "name": "legal_doc_version_fmt",
+      "value": "Version: %s"
+    },
+    {
+      "name": "legal_doc_effective_fmt",
+      "value": "Effective: %s"
+    },
+    {
+      "name": "diag_title",
+      "value": "Diagnostics"
+    },
+    {
+      "name": "diag_permission_title",
+      "value": "Permission diagnostics"
+    },
+    {
+      "name": "diag_permission_recent",
+      "value": "Recent item permissions"
+    },
+    {
+      "name": "diag_permission_none",
+      "value": "No permission snapshots yet"
+    },
+    {
+      "name": "diag_share_api",
+      "value": "Sharing API"
+    },
+    {
+      "name": "diag_share_resharing",
+      "value": "Resharing"
+    },
+    {
+      "name": "diag_share_public",
+      "value": "Public link sharing"
+    },
+    {
+      "name": "diag_share_group",
+      "value": "Group sharing"
+    },
+    {
+      "name": "diag_share_email",
+      "value": "Email sharing"
+    },
+    {
+      "name": "common_yes",
+      "value": "Yes"
+    },
+    {
+      "name": "common_no",
+      "value": "No"
+    },
+    {
+      "name": "diag_engine",
+      "value": "Compatibility engine"
+    },
+    {
+      "name": "diag_ffmpeg_version",
+      "value": "FFmpeg version"
+    },
+    {
+      "name": "diag_copy_desc",
+      "value": "Copy recent media diagnostics (playback engine, container, codecs, playback path, and failure state)"
+    },
+    {
+      "name": "diag_copied",
+      "value": "Diagnostics copied"
+    },
+    {
+      "name": "diag_written_log",
+      "value": "Diagnostics written to the log"
+    },
+    {
+      "name": "diag_media_title",
+      "value": "Media playback diagnostics"
+    },
+    {
+      "name": "diag_capability_title",
+      "value": "Media playback capabilities"
+    },
+    {
+      "name": "diag_capability_sub",
+      "value": "AVCodec decoding/encoding capabilities"
+    },
+    {
+      "name": "action_view",
+      "value": "View"
+    },
+    {
+      "name": "cap_title",
+      "value": "Media playback capabilities"
+    },
+    {
+      "name": "action_refresh",
+      "value": "Refresh"
+    },
+    {
+      "name": "action_copy_all",
+      "value": "Copy all"
+    },
+    {
+      "name": "cap_loading",
+      "value": "Reading this device\u0027s codec capabilities…"
+    },
+    {
+      "name": "error_load_short",
+      "value": "Failed to load"
+    },
+    {
+      "name": "cap_hardware",
+      "value": "Hardware"
+    },
+    {
+      "name": "cap_software",
+      "value": "Software"
+    },
+    {
+      "name": "cap_no_detail",
+      "value": "No more capability details"
+    },
+    {
+      "name": "cap_no_codec",
+      "value": "Not detected"
+    },
+    {
+      "name": "cap_video_decode",
+      "value": "Video decoding"
+    },
+    {
+      "name": "cap_video_encode",
+      "value": "Video encoding"
+    },
+    {
+      "name": "cap_audio_decode",
+      "value": "Audio decoding"
+    },
+    {
+      "name": "cap_audio_encode",
+      "value": "Audio encoding"
+    },
+    {
+      "name": "cap_note",
+      "value": "Note: there is no system API to enumerate container formats; actual playback support depends on AVPlayer/FFmpeg probing each file."
+    },
+    {
+      "name": "cap_copied",
+      "value": "Media playback capabilities copied"
+    },
+    {
+      "name": "cap_copy_failed",
+      "value": "Copy failed"
+    },
+    {
+      "name": "backup_target_folder",
+      "value": "Target folder"
+    },
+    {
+      "name": "backup_interval",
+      "value": "Auto-check interval"
+    },
+    {
+      "name": "backup_interval_desc",
+      "value": "Minimum time between auto-checks; doesn\u0027t run in the background."
+    },
+    {
+      "name": "backup_force_reupload",
+      "value": "Force re-upload now"
+    },
+    {
+      "name": "backup_running_short",
+      "value": "Backing up…"
+    },
+    {
+      "name": "scope_use_this",
+      "value": "Use this scope"
+    },
+    {
+      "name": "scope_view_selected",
+      "value": "View"
+    },
+    {
+      "name": "scope_selected_title",
+      "value": "Selected folders"
+    },
+    {
+      "name": "scope_names_more",
+      "value": "%s and %d folders in total"
+    },
+    {
+      "name": "a11y_back",
+      "value": "Back"
+    },
+    {
+      "name": "a11y_video",
+      "value": "Video"
+    },
+    {
+      "name": "transfer_stage_preparing_upload",
+      "value": "Preparing upload…"
+    },
+    {
+      "name": "transfer_stage_verifying_upload",
+      "value": "Verifying and uploading…"
+    },
+    {
+      "name": "transfer_stage_merging",
+      "value": "Merging…"
+    },
+    {
+      "name": "transfer_stage_verifying",
+      "value": "Verifying…"
+    },
+    {
+      "name": "transfer_stage_downloading",
+      "value": "Downloading %d/%d · %s"
+    },
+    {
+      "name": "transfer_stage_downloading_single",
+      "value": "Downloading · %s"
+    },
+    {
+      "name": "transfer_stage_packaging_single",
+      "value": "Packaging · %s"
+    },
+    {
+      "name": "transfer_stage_packaging_batch",
+      "value": "Packaging %d/%d · %s"
+    },
+    {
+      "name": "transfer_stage_saving",
+      "value": "Saving…"
+    },
+    {
+      "name": "transfer_stage_saving_batch",
+      "value": "Saving %d/%d…"
+    },
+    {
+      "name": "error_cannot_open_save_location",
+      "value": "Cannot open the save location."
+    },
+    {
+      "name": "perm_biometric_cancelled",
+      "value": "Biometric verification cancelled"
+    },
+    {
+      "name": "perm_biometric_locked",
+      "value": "Biometrics locked. Use your PIN."
+    },
+    {
+      "name": "perm_biometric_timeout",
+      "value": "Biometric verification timed out. Try again."
+    },
+    {
+      "name": "perm_biometric_busy",
+      "value": "System verification is busy. Try again later."
+    },
+    {
+      "name": "file_untitled",
+      "value": "Untitled"
+    },
+    {
+      "name": "backup_background_unavailable",
+      "value": "Background task unavailable. Backup runs only while the app is open."
+    },
+    {
+      "name": "backup_background_cancelled",
+      "value": "Background task was cancelled by the system. It resumes when you return."
+    },
+    {
+      "name": "media_live_badge",
+      "value": "LIVE"
+    },
+    {
+      "name": "diag_engine_disabled",
+      "value": "Stub (disabled)"
+    },
+    {
+      "name": "diag_value_disabled",
+      "value": "Not enabled"
+    },
+    {
+      "name": "backup_notification_title",
+      "value": "Backing up"
+    },
+    {
+      "name": "backup_background_cancelled_no_progress",
+      "value": "Background task stopped because progress was not updated for a long time. It resumes when you return."
+    },
+    {
+      "name": "backup_background_cancelled_low_speed",
+      "value": "Background task stopped because the transfer speed was too low. It resumes when you return."
+    },
+    {
+      "name": "backup_background_suspended",
+      "value": "Background task was temporarily frozen by the system. It resumes when you return."
+    },
+    {
+      "name": "error_folder_download_failed",
+      "value": "Failed to download the folder. Please try again."
+    },
+    {
+      "name": "date_any_range",
+      "value": "Any"
+    },
+    {
+      "name": "date_preset_today",
+      "value": "Today"
+    },
+    {
+      "name": "date_preset_last7",
+      "value": "Last 7 days"
+    },
+    {
+      "name": "date_preset_last30",
+      "value": "Last 30 days"
+    },
+    {
+      "name": "date_preset_this_year",
+      "value": "This year"
+    },
+    {
+      "name": "date_preset_last_year",
+      "value": "Last year"
+    },
+    {
+      "name": "date_preset_custom",
+      "value": "Custom"
+    },
+    {
+      "name": "file_type_audio",
+      "value": "Audio"
+    },
+    {
+      "name": "file_type_documents",
+      "value": "Documents"
+    },
+    {
+      "name": "file_type_sheets",
+      "value": "Spreadsheets"
+    },
+    {
+      "name": "file_type_slides",
+      "value": "Presentations"
+    },
+    {
+      "name": "file_type_pdf",
+      "value": "PDF"
+    },
+    {
+      "name": "file_type_folders",
+      "value": "Folders"
+    },
+    {
+      "name": "file_type_text",
+      "value": "Text"
+    },
+    {
+      "name": "file_type_code",
+      "value": "Code"
+    },
+    {
+      "name": "facet_refreshing",
+      "value": "Refreshing options…"
+    },
+    {
+      "name": "facet_incomplete",
+      "value": "Options may be incomplete"
+    },
+    {
+      "name": "preview_cellular_buffer_limited",
+      "value": "Cellular data: pre-buffering is limited to save data"
+    },
+    {
+      "name": "preview_bandwidth_low",
+      "value": "Network is slower than the video bitrate; playback may stutter. Quality is not reduced automatically."
+    },
+    {
+      "name": "preview_decode_bottleneck",
+      "value": "The device is decoding slower than playback; the video may stutter."
+    },
+    {
+      "name": "preview_cellular_transcode_blocked",
+      "value": "Large files are not auto-transcoded on cellular. Connect to Wi-Fi or download to play."
+    },
+    {
+      "name": "diag_force_progressive",
+      "value": "Force progressive transcode (test)"
+    },
+    {
+      "name": "preview_resume_seek_before_start",
+      "value": "This part was not transcoded. Start over from the beginning to seek here."
+    },
+    {
+      "name": "settings_account_hint",
+      "value": "Manage account sign-in, cache, and trash"
+    },
+    {
+      "name": "login_add_account_hint",
+      "value": "Sign in to a new account with a browser or an app password"
+    },
+    {
+      "name": "backup_contact_hint",
+      "value": "Back up contacts from this device as vCard"
+    },
+    {
+      "name": "backup_photo_hint",
+      "value": "Back up photos and videos from this device to the server"
+    },
+    {
+      "name": "backup_file_hint",
+      "value": "Back up selected folders from this device to the server"
+    },
+    {
+      "name": "app_lock_hint",
+      "value": "Protect the app with a password, fingerprint, or face"
+    }
+  ]
+}

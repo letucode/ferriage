@@ -1,0 +1,4864 @@
+{
+  "string": [
+    {
+      "name": "biometric_reason",
+      "value": "用于解锁本机应用锁"
+    },
+    {
+      "name": "photo_backup_permission_reason",
+      "value": "用于自动备份本机照片和视频到你的 Nextcloud"
+    },
+    {
+      "name": "contact_backup_permission_reason",
+      "value": "用于备份本机联系人到你的 Nextcloud"
+    },
+    {
+      "name": "file_backup_permission_reason",
+      "value": "用于记住你选择的备份文件夹并持续访问"
+    },
+    {
+      "name": "common_cancel",
+      "value": "取消"
+    },
+    {
+      "name": "common_confirm",
+      "value": "确定"
+    },
+    {
+      "name": "common_retry",
+      "value": "重试"
+    },
+    {
+      "name": "common_close",
+      "value": "关闭"
+    },
+    {
+      "name": "common_delete",
+      "value": "删除"
+    },
+    {
+      "name": "common_remove",
+      "value": "移除"
+    },
+    {
+      "name": "common_clear",
+      "value": "清除"
+    },
+    {
+      "name": "common_clean",
+      "value": "清理"
+    },
+    {
+      "name": "common_apply",
+      "value": "应用"
+    },
+    {
+      "name": "common_loading",
+      "value": "正在加载…"
+    },
+    {
+      "name": "error_generic",
+      "value": "操作失败，请稍后重试"
+    },
+    {
+      "name": "error_network",
+      "value": "网络连接失败，请检查网络后重试"
+    },
+    {
+      "name": "error_timeout",
+      "value": "请求超时，请稍后重试"
+    },
+    {
+      "name": "error_permission",
+      "value": "缺少权限，请在系统设置中授权"
+    },
+    {
+      "name": "error_unauthorized",
+      "value": "登录状态已失效，请重新登录"
+    },
+    {
+      "name": "error_forbidden",
+      "value": "没有权限执行该操作"
+    },
+    {
+      "name": "error_not_found",
+      "value": "项目不存在，可能已被删除"
+    },
+    {
+      "name": "error_conflict",
+      "value": "同名项目已存在，请更换名称"
+    },
+    {
+      "name": "error_server",
+      "value": "服务器暂时不可用，请稍后重试"
+    },
+    {
+      "name": "error_maintenance",
+      "value": "服务器正在维护，请稍后重试"
+    },
+    {
+      "name": "preview_no_online_editor",
+      "value": "该服务器未启用在线编辑，已使用本机预览"
+    },
+    {
+      "name": "diag_pdf_title",
+      "value": "PDF 预览诊断"
+    },
+    {
+      "name": "diag_pdf_none",
+      "value": "暂无记录，打开一次 PDF 后查看"
+    },
+    {
+      "name": "diag_pdf_reason_auth",
+      "value": "疑似认证或会话未通过：网页跳转到登录页，Basic 认证未生效（可能需要登录会话）。"
+    },
+    {
+      "name": "diag_pdf_reason_route",
+      "value": "查看器路由不可用：/apps/files/pdfviewer 或 /f/{fileId} 返回 404（应用未启用或参数不正确）。"
+    },
+    {
+      "name": "diag_pdf_reason_forbidden",
+      "value": "无权限：查看器路由返回 403（文件无权访问或需要会话）。"
+    },
+    {
+      "name": "diag_pdf_reason_webview",
+      "value": "WebView 加载报错：疑似网络、证书或连接问题（见 error 事件 errorCode/errorInfo）。"
+    },
+    {
+      "name": "diag_pdf_reason_blank",
+      "value": "页面已加载但内容空白：疑似渲染或子资源鉴权失败（见 content 事件）。"
+    },
+    {
+      "name": "diag_pdf_reason_ready",
+      "value": "已标记就绪；若仍白屏，多为页面样式或前端问题（见 content 事件）。"
+    },
+    {
+      "name": "diag_pdf_reason_unknown",
+      "value": "未匹配到明确原因，请复制完整快照进一步分析。"
+    },
+    {
+      "name": "error_rate_limited",
+      "value": "请求过于频繁，请稍后重试"
+    },
+    {
+      "name": "error_cancelled",
+      "value": "操作已取消"
+    },
+    {
+      "name": "error_load",
+      "value": "加载失败，请检查网络后重试"
+    },
+    {
+      "name": "error_save",
+      "value": "保存失败，请重试"
+    },
+    {
+      "name": "error_create",
+      "value": "创建失败，请重试"
+    },
+    {
+      "name": "error_delete",
+      "value": "删除失败，请重试"
+    },
+    {
+      "name": "error_rename",
+      "value": "重命名失败，请重试"
+    },
+    {
+      "name": "error_move",
+      "value": "移动失败，请重试"
+    },
+    {
+      "name": "error_upload",
+      "value": "上传失败，请稍后重试"
+    },
+    {
+      "name": "error_download",
+      "value": "下载失败，请检查网络后重试"
+    },
+    {
+      "name": "error_restore",
+      "value": "还原失败，请重试"
+    },
+    {
+      "name": "error_share",
+      "value": "共享失败，请稍后重试"
+    },
+    {
+      "name": "error_permission_update",
+      "value": "更新权限失败，请重试"
+    },
+    {
+      "name": "error_remove",
+      "value": "移除失败，请重试"
+    },
+    {
+      "name": "error_select_files",
+      "value": "选择文件失败，请重试"
+    },
+    {
+      "name": "error_favorite",
+      "value": "更新收藏失败，请重试"
+    },
+    {
+      "name": "error_album_create",
+      "value": "新建相册失败，请重试"
+    },
+    {
+      "name": "error_album_delete",
+      "value": "删除相册失败，请重试"
+    },
+    {
+      "name": "error_album_remove",
+      "value": "从相册移除失败，请重试"
+    },
+    {
+      "name": "error_backup_start",
+      "value": "启动备份失败，请重试"
+    },
+    {
+      "name": "error_add_folder",
+      "value": "添加文件夹失败，请重试"
+    },
+    {
+      "name": "error_remove_folder",
+      "value": "移除备份文件夹失败，请重试"
+    },
+    {
+      "name": "error_check_target",
+      "value": "无法检查目标位置，请检查网络后重试"
+    },
+    {
+      "name": "error_target_name",
+      "value": "无法生成目标名称，请重试"
+    },
+    {
+      "name": "error_link_create",
+      "value": "创建链接失败，请重试"
+    },
+    {
+      "name": "error_share_cancel",
+      "value": "取消共享失败，请重试"
+    },
+    {
+      "name": "error_link_delete",
+      "value": "删除链接失败，请重试"
+    },
+    {
+      "name": "login_need_server",
+      "value": "请输入 Nextcloud 服务器地址"
+    },
+    {
+      "name": "login_flow_unsupported",
+      "value": "该服务器未提供浏览器登录，请改用应用密码登录"
+    },
+    {
+      "name": "login_info_incomplete",
+      "value": "服务器返回的登录信息不完整，请重试"
+    },
+    {
+      "name": "login_network_failed",
+      "value": "无法连接服务器，请检查网络和服务器地址"
+    },
+    {
+      "name": "login_poll_incomplete",
+      "value": "授权尚未完成，请先在浏览器中完成登录"
+    },
+    {
+      "name": "login_credentials_incomplete",
+      "value": "服务器返回的登录信息不完整，请重试"
+    },
+    {
+      "name": "login_poll_network",
+      "value": "等待授权时网络中断，请重新登录"
+    },
+    {
+      "name": "login_title",
+      "value": "连接到 Nextcloud 服务器"
+    },
+    {
+      "name": "login_busy",
+      "value": "请稍候…"
+    },
+    {
+      "name": "login_browser_button",
+      "value": "通过浏览器登录"
+    },
+    {
+      "name": "login_show_manual",
+      "value": "使用应用密码登录"
+    },
+    {
+      "name": "login_hide_manual",
+      "value": "收起应用密码登录"
+    },
+    {
+      "name": "login_user_placeholder",
+      "value": "登录名或邮箱"
+    },
+    {
+      "name": "login_app_password",
+      "value": "应用密码"
+    },
+    {
+      "name": "login_app_password_hint",
+      "value": "应用密码不是账号密码。请在 Nextcloud 网页端「设置 → 安全」中生成应用密码后填入。"
+    },
+    {
+      "name": "login_submit",
+      "value": "登录"
+    },
+    {
+      "name": "login_add_account",
+      "value": "添加新账号"
+    },
+    {
+      "name": "login_connecting",
+      "value": "正在连接服务器…"
+    },
+    {
+      "name": "login_waiting",
+      "value": "等待浏览器授权"
+    },
+    {
+      "name": "login_browser_open_failed",
+      "value": "未能打开浏览器，请检查系统默认浏览器"
+    },
+    {
+      "name": "login_poll_timeout",
+      "value": "授权等待超时，请重新发起登录"
+    },
+    {
+      "name": "login_reading_account",
+      "value": "正在读取账号信息…"
+    },
+    {
+      "name": "login_fill_all",
+      "value": "请填写服务器地址、登录名和应用密码"
+    },
+    {
+      "name": "login_verifying",
+      "value": "正在验证应用密码…"
+    },
+    {
+      "name": "login_account_unreadable",
+      "value": "无法读取账号信息，请检查登录名与应用密码"
+    },
+    {
+      "name": "login_browser_opened",
+      "value": "已在浏览器打开授权页面"
+    },
+    {
+      "name": "login_browser_return",
+      "value": "完成登录并授权后会自动返回"
+    },
+    {
+      "name": "login_cancel_wait",
+      "value": "取消等待"
+    },
+    {
+      "name": "backup_account_unavailable",
+      "value": "当前账号不可用，请先登录"
+    },
+    {
+      "name": "backup_photos_permission",
+      "value": "未授权访问照片和视频，请在系统设置中授权"
+    },
+    {
+      "name": "backup_contacts_permission",
+      "value": "未授权访问联系人，请在系统设置中授权"
+    },
+    {
+      "name": "backup_enable_photo_or_video",
+      "value": "请至少开启照片或视频备份"
+    },
+    {
+      "name": "backup_content_none_hint",
+      "value": "未选择照片或视频，将不会备份"
+    },
+    {
+      "name": "backup_need_folder",
+      "value": "请先添加备份文件夹"
+    },
+    {
+      "name": "backup_folder_unauthorized",
+      "value": "备份文件夹授权已失效，请移除后重新添加"
+    },
+    {
+      "name": "backup_failed_photos",
+      "value": "媒体库备份失败，请重试"
+    },
+    {
+      "name": "backup_failed_files",
+      "value": "文件备份失败，请重试"
+    },
+    {
+      "name": "backup_failed_contacts",
+      "value": "联系人备份失败，请重试"
+    },
+    {
+      "name": "backup_scan_failed",
+      "value": "扫描文件夹失败，请重试"
+    },
+    {
+      "name": "backup_read_contacts_failed",
+      "value": "读取联系人失败，请检查权限后重试"
+    },
+    {
+      "name": "backup_remote_path_unknown",
+      "value": "无法确定云端路径，请重试"
+    },
+    {
+      "name": "backup_remote_dir_failed",
+      "value": "云端文件夹创建失败，请稍后重试"
+    },
+    {
+      "name": "backup_upload_failed",
+      "value": "上传失败，请稍后重试"
+    },
+    {
+      "name": "backup_failure_title",
+      "value": "备份失败详情"
+    },
+    {
+      "name": "backup_failure_retry_backup",
+      "value": "重试备份"
+    },
+    {
+      "name": "backup_failure_view_reason",
+      "value": "查看原因"
+    },
+    {
+      "name": "backup_failure_retry_item",
+      "value": "重试"
+    },
+    {
+      "name": "backup_failure_reverify_item",
+      "value": "重新校验"
+    },
+    {
+      "name": "backup_status_reverifying",
+      "value": "正在校验云端内容…"
+    },
+    {
+      "name": "backup_verify_degraded_toast",
+      "value": "有 %d 项仅完成大小校验（服务器未提供校验和）"
+    },
+    {
+      "name": "backup_failure_ignore",
+      "value": "忽略"
+    },
+    {
+      "name": "backup_failure_ignore_done",
+      "value": "已忽略此项，后续不再尝试"
+    },
+    {
+      "name": "backup_failure_retry_all",
+      "value": "全部重试"
+    },
+    {
+      "name": "backup_failure_attempts",
+      "value": "已尝试 %d 次"
+    },
+    {
+      "name": "backup_failure_more_items",
+      "value": "仅显示前 %d 项"
+    },
+    {
+      "name": "backup_failure_media_fallback",
+      "value": "媒体"
+    },
+    {
+      "name": "backup_retry_still_failed",
+      "value": "重试完成，仍有 %d 项失败，已展开失败原因"
+    },
+    {
+      "name": "backup_retry_item_done",
+      "value": "该项已重新备份完成"
+    },
+    {
+      "name": "backup_retry_item_failed",
+      "value": "该项仍失败，请查看原因"
+    },
+    {
+      "name": "backup_reason_unknown_title",
+      "value": "备份失败"
+    },
+    {
+      "name": "backup_reason_unknown_suggestion",
+      "value": "可重试；若持续失败，请检查网络、账号登录状态与目标目录权限"
+    },
+    {
+      "name": "backup_reason_auth_title",
+      "value": "登录状态已失效"
+    },
+    {
+      "name": "backup_reason_auth_suggestion",
+      "value": "请返回账号设置重新登录后再重试"
+    },
+    {
+      "name": "backup_reason_forbidden_title",
+      "value": "无写入权限"
+    },
+    {
+      "name": "backup_reason_forbidden_suggestion",
+      "value": "请确认目标目录未设置为只读，并检查服务器是否限制写入"
+    },
+    {
+      "name": "backup_reason_permission_title",
+      "value": "无法访问媒体"
+    },
+    {
+      "name": "backup_reason_permission_suggestion",
+      "value": "请在系统设置中授权本应用访问照片和视频"
+    },
+    {
+      "name": "backup_reason_network_title",
+      "value": "网络连接失败"
+    },
+    {
+      "name": "backup_reason_network_suggestion",
+      "value": "请检查网络后重试，或关闭“仅 Wi-Fi”后重试"
+    },
+    {
+      "name": "backup_reason_timeout_title",
+      "value": "网络超时"
+    },
+    {
+      "name": "backup_reason_timeout_suggestion",
+      "value": "网络较慢或服务器响应超时，请稍后重试"
+    },
+    {
+      "name": "backup_reason_server_title",
+      "value": "服务器处理失败"
+    },
+    {
+      "name": "backup_reason_server_suggestion",
+      "value": "服务器暂时异常，请稍后重试"
+    },
+    {
+      "name": "backup_reason_storage_title",
+      "value": "云端空间不足"
+    },
+    {
+      "name": "backup_reason_storage_suggestion",
+      "value": "请释放云端空间后重试"
+    },
+    {
+      "name": "backup_reason_conflict_title",
+      "value": "云端文件冲突"
+    },
+    {
+      "name": "backup_reason_conflict_suggestion",
+      "value": "云端存在同名文件或状态冲突，请稍后重试"
+    },
+    {
+      "name": "backup_reason_rate_title",
+      "value": "请求过于频繁"
+    },
+    {
+      "name": "backup_reason_rate_suggestion",
+      "value": "服务器请求过多，请稍后再试"
+    },
+    {
+      "name": "backup_reason_changed_title",
+      "value": "文件在备份期间发生变化"
+    },
+    {
+      "name": "backup_reason_changed_suggestion",
+      "value": "文件仍在写入（例如正在拍摄、录制、下载或同步）。请等待完成后点“重试”；若持续变化，可点“忽略”跳过该文件，或移除包含它的备份源。"
+    },
+    {
+      "name": "backup_reason_verify_title",
+      "value": "上传校验失败"
+    },
+    {
+      "name": "backup_reason_verify_suggestion",
+      "value": "文件可能未完整上传，或服务器校验未通过。请稍后重试；若持续失败，请检查云端空间与服务器状态。"
+    },
+    {
+      "name": "backup_reason_verify_unavailable_title",
+      "value": "无法确认上传结果"
+    },
+    {
+      "name": "backup_reason_verify_unavailable_suggestion",
+      "value": "云端暂时无法确认大小或校验和，请稍后重试（无需删除文件）。"
+    },
+    {
+      "name": "backup_reason_verify_mismatch_title",
+      "value": "上传内容校验不一致"
+    },
+    {
+      "name": "backup_reason_verify_mismatch_suggestion",
+      "value": "将自动重传一次；若仍失败，请检查网络稳定性与服务器存储。"
+    },
+    {
+      "name": "backup_reason_verify_size_title",
+      "value": "上传大小校验不一致"
+    },
+    {
+      "name": "backup_reason_verify_size_suggestion",
+      "value": "重传后云端大小仍不一致，请稍后重试；若持续失败，请检查服务器存储或配额。"
+    },
+    {
+      "name": "backup_reverify_passed",
+      "value": "重新校验通过，已清除失败记录"
+    },
+    {
+      "name": "backup_reverify_failed",
+      "value": "重新校验未通过"
+    },
+    {
+      "name": "backup_reverify_no_file",
+      "value": "暂无可重新校验的备份文件"
+    },
+    {
+      "name": "backup_reverify_content_changed",
+      "value": "联系人已变化，请重新备份"
+    },
+    {
+      "name": "backup_reason_verify_unsupported_title",
+      "value": "服务器不支持强校验"
+    },
+    {
+      "name": "backup_reason_verify_unsupported_suggestion",
+      "value": "已降级为大小校验；如需内容校验，请在服务器启用校验和功能。"
+    },
+    {
+      "name": "backup_reason_remote_title",
+      "value": "云端文件夹暂时不可用"
+    },
+    {
+      "name": "backup_reason_remote_suggestion",
+      "value": "请稍后重试；若持续失败，请检查目标目录是否存在并具有写入权限"
+    },
+    {
+      "name": "error_share_no_permission",
+      "value": "共享失败，请确认是否具有共享权限"
+    },
+    {
+      "name": "error_favorite_busy",
+      "value": "收藏状态正在更新，请稍后再试"
+    },
+    {
+      "name": "dialog_delete_album_title",
+      "value": "删除相册"
+    },
+    {
+      "name": "dialog_delete_album_message",
+      "value": "确定删除相册“%s”吗？只删除相册集合，不会删除照片原文件。"
+    },
+    {
+      "name": "dialog_remove_photo_title",
+      "value": "从相册移除"
+    },
+    {
+      "name": "dialog_remove_photo_message",
+      "value": "确定从相册“%s”中移除这个项目吗？原文件不会被删除。"
+    },
+    {
+      "name": "dialog_remove_photos_title",
+      "value": "移除所选照片"
+    },
+    {
+      "name": "dialog_delete_albums_title",
+      "value": "删除所选相册"
+    },
+    {
+      "name": "dialog_delete_media_title",
+      "value": "删除媒体"
+    },
+    {
+      "name": "dialog_delete_media_item_message",
+      "value": "确定要删除“%s”吗？删除后可在一段时间内从云端回收站恢复。"
+    },
+    {
+      "name": "dialog_permanent_delete_title",
+      "value": "永久删除"
+    },
+    {
+      "name": "dialog_permanent_delete_message",
+      "value": "“%s”将被永久删除，无法恢复。"
+    },
+    {
+      "name": "dialog_delete_file_title",
+      "value": "删除"
+    },
+    {
+      "name": "dialog_delete_folder_message",
+      "value": "确定要删除文件夹“%s”吗？删除后将移入云端回收站。"
+    },
+    {
+      "name": "dialog_delete_file_message",
+      "value": "确定要删除“%s”吗？删除后将移入云端回收站。"
+    },
+    {
+      "name": "dialog_delete_batch_title",
+      "value": "删除所选项目"
+    },
+    {
+      "name": "dialog_reset_fingerprint_title",
+      "value": "重置内容指纹"
+    },
+    {
+      "name": "dialog_reset_fingerprint_message",
+      "value": "下次备份会忽略上次指纹并重新上传联系人卡片（vCard），不会删除云端历史文件。"
+    },
+    {
+      "name": "dialog_remove_source_title",
+      "value": "移除备份文件夹"
+    },
+    {
+      "name": "dialog_remove_source_message",
+      "value": "将停止备份“%s”并撤销该文件夹的访问授权。云端已上传文件不会删除。"
+    },
+    {
+      "name": "dialog_clear_history_title",
+      "value": "清除增量记录"
+    },
+    {
+      "name": "dialog_clear_history_files_message",
+      "value": "将清除本地文件上传记录，不会删除云端文件。\n下次备份会重新核对云端：内容一致的跳过，云端缺失的补传，同名但内容不同的另存为冲突副本，不覆盖云端原文件。"
+    },
+    {
+      "name": "dialog_clear_history_media_message",
+      "value": "将清除本地媒体上传记录，不会删除云端文件。\n下次备份会重新核对云端：内容一致的跳过，云端缺失的补传，同名但内容不同的另存为冲突副本，不覆盖云端原文件。"
+    },
+    {
+      "name": "dialog_clear_cache_title",
+      "value": "一键清理缓存"
+    },
+    {
+      "name": "dialog_clear_cache_message",
+      "value": "将清理预览、头像、相册与动态索引、转码、下载临时文件与媒体索引；播放进度与传输断点会保留。"
+    },
+    {
+      "name": "dialog_cancel_share_title",
+      "value": "取消共享"
+    },
+    {
+      "name": "dialog_cancel_share_message",
+      "value": "确定要取消与“%s”的共享吗？对方将无法再访问该内容。"
+    },
+    {
+      "name": "dialog_delete_link_title",
+      "value": "删除链接"
+    },
+    {
+      "name": "dialog_delete_link_message",
+      "value": "确定要删除该共享链接吗？删除后链接将立即失效，已获得链接的人将无法访问。"
+    },
+    {
+      "name": "cache_clear_preview_title",
+      "value": "清理预览缓存"
+    },
+    {
+      "name": "cache_clear_preview_message",
+      "value": "清理缩略图与预览图缓存，再次浏览时重新生成。"
+    },
+    {
+      "name": "cache_clear_avatar_title",
+      "value": "清理头像缓存"
+    },
+    {
+      "name": "cache_clear_avatar_message",
+      "value": "清理本机头像图片，再次进入时重新下载。"
+    },
+    {
+      "name": "cache_clear_media_index_title",
+      "value": "清理相册与动态索引"
+    },
+    {
+      "name": "cache_clear_media_index_message",
+      "value": "清理相册与动态的本地索引，首次打开时会重新同步，可能短暂变慢。"
+    },
+    {
+      "name": "cache_clear_transcode_title",
+      "value": "清理转码缓存"
+    },
+    {
+      "name": "cache_clear_transcode_message",
+      "value": "清理音频与视频转码文件；正在播放的转码会中断。"
+    },
+    {
+      "name": "cache_clear_download_title",
+      "value": "清理下载临时文件"
+    },
+    {
+      "name": "cache_clear_download_message",
+      "value": "清理未完成的下载临时文件；正在下载的任务需要重新开始。"
+    },
+    {
+      "name": "cache_clear_index_title",
+      "value": "清理媒体与文件索引"
+    },
+    {
+      "name": "cache_clear_index_message",
+      "value": "清理该账号在文件与媒体索引数据库中的数据，首次浏览时重新加载。"
+    },
+    {
+      "name": "cache_clear_generic_title",
+      "value": "清理缓存"
+    },
+    {
+      "name": "cache_clear_generic_message",
+      "value": "清理该账号的本地缓存，不影响云端文件。"
+    },
+    {
+      "name": "common_reset",
+      "value": "重置"
+    },
+    {
+      "name": "action_cancel_share",
+      "value": "取消共享"
+    },
+    {
+      "name": "action_delete_link",
+      "value": "删除链接"
+    },
+    {
+      "name": "toast_account_switched",
+      "value": "已切换账号"
+    },
+    {
+      "name": "toast_logged_out",
+      "value": "已退出登录"
+    },
+    {
+      "name": "toast_account_removed",
+      "value": "已移除账号"
+    },
+    {
+      "name": "toast_albums_deleted",
+      "value": "已删除 %d 个相册"
+    },
+    {
+      "name": "toast_albums_deleted_partial",
+      "value": "已删除 %d 个相册，%d 个失败"
+    },
+    {
+      "name": "toast_media_deleted",
+      "value": "已删除 %d 项媒体"
+    },
+    {
+      "name": "toast_media_deleted_partial",
+      "value": "已删除 %d 项媒体，%d 项失败"
+    },
+    {
+      "name": "error_state_title",
+      "value": "加载失败"
+    },
+    {
+      "name": "common_more_actions",
+      "value": "更多操作"
+    },
+    {
+      "name": "common_folder",
+      "value": "文件夹"
+    },
+    {
+      "name": "common_deleted",
+      "value": "已删除"
+    },
+    {
+      "name": "common_updating_favorite",
+      "value": "正在更新收藏…"
+    },
+    {
+      "name": "common_favorited",
+      "value": "已收藏"
+    },
+    {
+      "name": "label_original_location",
+      "value": "原位置：%s"
+    },
+    {
+      "name": "action_download",
+      "value": "下载"
+    },
+    {
+      "name": "action_favorite",
+      "value": "收藏"
+    },
+    {
+      "name": "action_unfavorite",
+      "value": "取消收藏"
+    },
+    {
+      "name": "action_rename",
+      "value": "重命名"
+    },
+    {
+      "name": "loading_activity",
+      "value": "正在读取动态…"
+    },
+    {
+      "name": "loading_shares",
+      "value": "正在读取共享…"
+    },
+    {
+      "name": "loading_albums",
+      "value": "正在加载相册…"
+    },
+    {
+      "name": "loading_photos",
+      "value": "正在加载照片…"
+    },
+    {
+      "name": "loading_media",
+      "value": "正在加载媒体…"
+    },
+    {
+      "name": "loading_date_range",
+      "value": "正在加载日期范围…"
+    },
+    {
+      "name": "loading_earlier_media",
+      "value": "正在加载更早的媒体…"
+    },
+    {
+      "name": "loading_cloud_dir",
+      "value": "正在读取云端目录…"
+    },
+    {
+      "name": "loading_generic",
+      "value": "正在加载…"
+    },
+    {
+      "name": "loading_users",
+      "value": "正在加载用户…"
+    },
+    {
+      "name": "loading_more_media",
+      "value": "正在加载更多媒体…"
+    },
+    {
+      "name": "empty_search_activity",
+      "value": "没有匹配的动态"
+    },
+    {
+      "name": "empty_activity",
+      "value": "还没有动态"
+    },
+    {
+      "name": "empty_activity_hint",
+      "value": "文件动态会出现在这里"
+    },
+    {
+      "name": "empty_search_hint",
+      "value": "试试其他关键词"
+    },
+    {
+      "name": "empty_search_albums",
+      "value": "没有匹配的相册"
+    },
+    {
+      "name": "empty_albums",
+      "value": "还没有相册"
+    },
+    {
+      "name": "empty_albums_hint",
+      "value": "创建相册，把照片整理到一起"
+    },
+    {
+      "name": "action_new_album",
+      "value": "新建相册"
+    },
+    {
+      "name": "empty_album_photos",
+      "value": "相册里还没有照片"
+    },
+    {
+      "name": "empty_album_photos_filtered",
+      "value": "没有符合条件的照片"
+    },
+    {
+      "name": "empty_album_photos_hint",
+      "value": "上传照片后，会显示在这里"
+    },
+    {
+      "name": "empty_album_photos_filtered_hint",
+      "value": "调整所属用户或媒体类型筛选条件"
+    },
+    {
+      "name": "action_add_photos",
+      "value": "添加照片"
+    },
+    {
+      "name": "action_clear_filter",
+      "value": "清除筛选"
+    },
+    {
+      "name": "empty_search_files",
+      "value": "没有匹配的项目"
+    },
+    {
+      "name": "empty_trash",
+      "value": "回收站是空的"
+    },
+    {
+      "name": "empty_trash_hint",
+      "value": "删除的文件会保留在这里"
+    },
+    {
+      "name": "empty_favorites",
+      "value": "还没有收藏项目"
+    },
+    {
+      "name": "empty_files",
+      "value": "还没有文件"
+    },
+    {
+      "name": "empty_favorites_hint",
+      "value": "点击收藏后，会出现在这里"
+    },
+    {
+      "name": "empty_files_hint",
+      "value": "上传文件后，会显示在这里"
+    },
+    {
+      "name": "action_new_folder",
+      "value": "新建文件夹"
+    },
+    {
+      "name": "empty_filter_title",
+      "value": "没有符合筛选条件的项目"
+    },
+    {
+      "name": "empty_filter_hint",
+      "value": "尝试调整筛选条件，或清除筛选查看全部"
+    },
+    {
+      "name": "action_clear_filters",
+      "value": "清除筛选"
+    },
+    {
+      "name": "empty_not_logged_in",
+      "value": "尚未登录"
+    },
+    {
+      "name": "empty_not_logged_in_hint",
+      "value": "登录 Nextcloud 账号后即可浏览文件、相册与动态"
+    },
+    {
+      "name": "action_login_nextcloud",
+      "value": "登录 Nextcloud"
+    },
+    {
+      "name": "empty_search_settings",
+      "value": "没有匹配的设置"
+    },
+    {
+      "name": "empty_search_shares",
+      "value": "没有匹配的共享"
+    },
+    {
+      "name": "empty_shares",
+      "value": "暂无共享"
+    },
+    {
+      "name": "empty_shares_received_hint",
+      "value": "其他用户共享给你的项目会出现在这里"
+    },
+    {
+      "name": "empty_shares_hint",
+      "value": "在文件详情中即可创建共享"
+    },
+    {
+      "name": "empty_add_media",
+      "value": "没有可添加的媒体"
+    },
+    {
+      "name": "empty_add_media_loaded_hint",
+      "value": "当前已加载范围内没有匹配的媒体"
+    },
+    {
+      "name": "empty_add_media_filter_hint",
+      "value": "试试调整筛选条件"
+    },
+    {
+      "name": "empty_add_media_empty",
+      "value": "该账号没有媒体"
+    },
+    {
+      "name": "action_load_more",
+      "value": "加载更多"
+    },
+    {
+      "name": "empty_other_albums",
+      "value": "没有其他相册"
+    },
+    {
+      "name": "empty_albums_pick_hint",
+      "value": "新建一个相册来整理照片"
+    },
+    {
+      "name": "empty_search_media_title",
+      "value": "正在搜索媒体"
+    },
+    {
+      "name": "empty_search_media_hint",
+      "value": "正在从服务器获取图片和视频"
+    },
+    {
+      "name": "empty_media",
+      "value": "还没有媒体"
+    },
+    {
+      "name": "empty_media_hint",
+      "value": "上传照片或视频后，会显示在这里"
+    },
+    {
+      "name": "empty_media_images",
+      "value": "没有图片"
+    },
+    {
+      "name": "empty_media_videos",
+      "value": "没有视频"
+    },
+    {
+      "name": "empty_media_date",
+      "value": "此日期范围内没有媒体"
+    },
+    {
+      "name": "perm_biometric_denied",
+      "value": "未获得生物识别权限，请前往系统设置授权"
+    },
+    {
+      "name": "perm_biometric_denied_short",
+      "value": "未获得生物识别权限"
+    },
+    {
+      "name": "perm_biometric_unavailable",
+      "value": "未启用可用的生物识别，请使用密码"
+    },
+    {
+      "name": "perm_biometric_failed",
+      "value": "生物识别未通过，请输入密码"
+    },
+    {
+      "name": "lock_enter_pin",
+      "value": "输入 6 位密码解锁"
+    },
+    {
+      "name": "lock_pin_wrong",
+      "value": "密码不正确，请重试"
+    },
+    {
+      "name": "lock_pin_placeholder",
+      "value": "6 位数字密码"
+    },
+    {
+      "name": "action_unlock",
+      "value": "解锁"
+    },
+    {
+      "name": "lock_verifying",
+      "value": "正在验证…"
+    },
+    {
+      "name": "lock_use_fingerprint",
+      "value": "使用指纹解锁"
+    },
+    {
+      "name": "lock_use_face",
+      "value": "使用人脸解锁"
+    },
+    {
+      "name": "lock_privacy_hint",
+      "value": "应用锁仅保护本机访问，不会改变你的 Nextcloud 账号密码。"
+    },
+    {
+      "name": "backup_running_photos",
+      "value": "媒体库备份正在进行"
+    },
+    {
+      "name": "backup_running_files",
+      "value": "文件备份正在进行"
+    },
+    {
+      "name": "backup_running_contacts",
+      "value": "联系人备份正在进行"
+    },
+    {
+      "name": "backup_stop_other",
+      "value": "请先停止 %s 的备份"
+    },
+    {
+      "name": "backup_no_retryable",
+      "value": "没有可重试的失败项"
+    },
+    {
+      "name": "backup_photos_at_least_one",
+      "value": "照片和视频至少保留一项"
+    },
+    {
+      "name": "backup_stopped_photos",
+      "value": "媒体库备份已停止"
+    },
+    {
+      "name": "backup_stopped_files",
+      "value": "文件夹备份已停止"
+    },
+    {
+      "name": "backup_stopped_contacts",
+      "value": "联系人备份已停止"
+    },
+    {
+      "name": "backup_stopping_now",
+      "value": "正在停止备份，请稍候…"
+    },
+    {
+      "name": "backup_save_failed",
+      "value": "保存设置失败，请重试"
+    },
+    {
+      "name": "backup_auto_enabled",
+      "value": "自动检查已开启"
+    },
+    {
+      "name": "backup_history_cleared",
+      "value": "增量记录已清除"
+    },
+    {
+      "name": "backup_photos_done",
+      "value": "备份完成：已上传 %d，未变化 %d，失败 %d"
+    },
+    {
+      "name": "backup_since_date",
+      "value": "起始日期：%s"
+    },
+    {
+      "name": "backup_not_checked",
+      "value": "尚未检查备份"
+    },
+    {
+      "name": "backup_last_check",
+      "value": "上次检查：%s"
+    },
+    {
+      "name": "backup_all_dates",
+      "value": "全部日期"
+    },
+    {
+      "name": "backup_since_from",
+      "value": "自 %s 起"
+    },
+    {
+      "name": "backup_start_label",
+      "value": "起始：%s"
+    },
+    {
+      "name": "backup_pick_start",
+      "value": "点击选择起始日期"
+    },
+    {
+      "name": "backup_other_account",
+      "value": "其他账号"
+    },
+    {
+      "name": "backup_last_stopped",
+      "value": "上次备份：已处理 %d/%d（已停止）"
+    },
+    {
+      "name": "backup_stopping",
+      "value": "正在停止备份…"
+    },
+    {
+      "name": "backup_running_media",
+      "value": "正在备份媒体库"
+    },
+    {
+      "name": "backup_running_for",
+      "value": "正在为 %s 备份"
+    },
+    {
+      "name": "backup_media_title",
+      "value": "媒体库备份"
+    },
+    {
+      "name": "backup_background_running",
+      "value": "后台任务运行中，可切到其他应用"
+    },
+    {
+      "name": "backup_foreground_only",
+      "value": "当前仅前台运行"
+    },
+    {
+      "name": "backup_other_account_hint",
+      "value": "该账号备份停止后才能为当前账号备份"
+    },
+    {
+      "name": "perm_photos_rationale",
+      "value": "需要访问本机照片和视频才能备份媒体库。"
+    },
+    {
+      "name": "action_grant_photos",
+      "value": "授权访问照片和视频"
+    },
+    {
+      "name": "backup_uploaded",
+      "value": "已上传 %d"
+    },
+    {
+      "name": "backup_skipped",
+      "value": "未变化 %d"
+    },
+    {
+      "name": "backup_failed_count",
+      "value": "失败 %d"
+    },
+    {
+      "name": "backup_recorded_media",
+      "value": "已记录媒体"
+    },
+    {
+      "name": "backup_date_range",
+      "value": "备份时间范围"
+    },
+    {
+      "name": "backup_retry_failed",
+      "value": "重试失败项"
+    },
+    {
+      "name": "backup_stop",
+      "value": "停止备份"
+    },
+    {
+      "name": "backup_stop_account",
+      "value": "停止 %s 的备份"
+    },
+    {
+      "name": "backup_running_progress",
+      "value": "%s 正在备份：已处理 %d/%d"
+    },
+    {
+      "name": "backup_failed_items",
+      "value": "上次有 %d 项未成功"
+    },
+    {
+      "name": "backup_select_folder_hint",
+      "value": "未选择文件夹：请在系统选择器中进入目标目录后点“选择”"
+    },
+    {
+      "name": "backup_folder_added",
+      "value": "已添加备份文件夹：%s"
+    },
+    {
+      "name": "backup_folder_removed",
+      "value": "已移除备份文件夹"
+    },
+    {
+      "name": "backup_files_done",
+      "value": "备份完成：已上传 %d，未变化 %d，失败 %d"
+    },
+    {
+      "name": "backup_files_progress",
+      "value": "已处理 %d/%d"
+    },
+    {
+      "name": "backup_scanned",
+      "value": "已扫描 %d"
+    },
+    {
+      "name": "backup_scanning",
+      "value": "正在扫描…"
+    },
+    {
+      "name": "backup_percent",
+      "value": "%d"
+    },
+    {
+      "name": "backup_stop_other_files_hint",
+      "value": "停止该账号的备份后，才能为当前账号备份文件夹。"
+    },
+    {
+      "name": "backup_recent_scan_count",
+      "value": "最近一次扫描的文件数"
+    },
+    {
+      "name": "backup_history_count_files",
+      "value": "已记录 %d 个文件"
+    },
+    {
+      "name": "backup_unauthorized",
+      "value": "授权失效"
+    },
+    {
+      "name": "backup_unauthorized_hint",
+      "value": "授权失效，请移除后重新添加"
+    },
+    {
+      "name": "backup_source_readable",
+      "value": "系统授权文件夹 · 可读取"
+    },
+    {
+      "name": "backup_folder_title",
+      "value": "文件夹备份"
+    },
+    {
+      "name": "backup_not_added",
+      "value": "尚未添加备份文件夹"
+    },
+    {
+      "name": "backup_add_folder_hint",
+      "value": "通过系统文件选择器添加文件夹并授权后，才能备份其中的文件。"
+    },
+    {
+      "name": "backup_adding",
+      "value": "正在添加…"
+    },
+    {
+      "name": "backup_add_folder",
+      "value": "添加备份文件夹"
+    },
+    {
+      "name": "backup_section_content",
+      "value": "备份内容"
+    },
+    {
+      "name": "backup_section_auto",
+      "value": "自动检查"
+    },
+    {
+      "name": "backup_section_location",
+      "value": "备份位置"
+    },
+    {
+      "name": "backup_section_options",
+      "value": "选项"
+    },
+    {
+      "name": "backup_option_wifi",
+      "value": "仅 Wi-Fi 下备份"
+    },
+    {
+      "name": "backup_option_wifi_hint",
+      "value": "使用蜂窝网络时暂停，回到 Wi-Fi 后继续"
+    },
+    {
+      "name": "backup_option_hidden",
+      "value": "包含隐藏文件"
+    },
+    {
+      "name": "backup_option_hidden_hint",
+      "value": "备份名称以“.”开头的文件和文件夹"
+    },
+    {
+      "name": "backup_section_records",
+      "value": "增量记录"
+    },
+    {
+      "name": "backup_section_help",
+      "value": "说明"
+    },
+    {
+      "name": "backup_help_button",
+      "value": "帮助"
+    },
+    {
+      "name": "backup_file_records",
+      "value": "文件记录"
+    },
+    {
+      "name": "backup_auto_check",
+      "value": "自动检查备份"
+    },
+    {
+      "name": "backup_select_root",
+      "value": "选择备份目录"
+    },
+    {
+      "name": "backup_contact_no_change",
+      "value": "联系人没有变化，已跳过上传"
+    },
+    {
+      "name": "backup_contacts_done",
+      "value": "已备份 %d 位联系人"
+    },
+    {
+      "name": "backup_fingerprint_reset",
+      "value": "内容指纹已重置"
+    },
+    {
+      "name": "perm_contacts_rationale",
+      "value": "需要访问本机联系人才能导出联系人卡片（vCard）备份。"
+    },
+    {
+      "name": "action_grant_contacts",
+      "value": "授权访问联系人"
+    },
+    {
+      "name": "backup_contacts_read",
+      "value": "已读取 %d 位联系人"
+    },
+    {
+      "name": "backup_running_contacts_for",
+      "value": "%s 正在备份联系人"
+    },
+    {
+      "name": "backup_stop_other_contacts_hint",
+      "value": "停止该账号的备份后，才能为当前账号备份联系人。"
+    },
+    {
+      "name": "backup_files_title",
+      "value": "文件备份"
+    },
+    {
+      "name": "backup_none",
+      "value": "无"
+    },
+    {
+      "name": "backup_contact_count",
+      "value": "联系人数量"
+    },
+    {
+      "name": "backup_contact_title",
+      "value": "联系人备份"
+    },
+    {
+      "name": "backup_contact_action_subtitle",
+      "value": "立即生成联系人备份文件；联系人没变就跳过"
+    },
+    {
+      "name": "backup_contact_force_subtitle",
+      "value": "这次不比较内容，重新生成并上传联系人备份文件"
+    },
+    {
+      "name": "backup_fingerprint",
+      "value": "内容指纹"
+    },
+    {
+      "name": "backup_fingerprint_hint",
+      "value": "按整份联系人卡片内容判断是否变化"
+    },
+    {
+      "name": "backup_root_folder",
+      "value": "账号根目录"
+    },
+    {
+      "name": "backup_running_files_for",
+      "value": "%s 正在备份：已处理 %d/%d"
+    },
+    {
+      "name": "action_backup_now",
+      "value": "立即备份"
+    },
+    {
+      "name": "backup_action_subtitle",
+      "value": "立即检查一次，只上传新增或修改的文件"
+    },
+    {
+      "name": "backup_force_subtitle",
+      "value": "这次忽略上传记录，重新上传并覆盖云端同名文件"
+    },
+    {
+      "name": "backup_select_folder_title",
+      "value": "选择文件夹"
+    },
+    {
+      "name": "backup_whole_account",
+      "value": "整个账号"
+    },
+    {
+      "name": "time_just_now",
+      "value": "刚刚"
+    },
+    {
+      "name": "time_minutes_ago",
+      "value": "%d 分钟前"
+    },
+    {
+      "name": "time_hours_ago",
+      "value": "%d 小时前"
+    },
+    {
+      "name": "time_days_ago",
+      "value": "%d 天前"
+    },
+    {
+      "name": "backup_auto_subtitle",
+      "value": "打开应用或切回应用时，自动检查并上传新增项目"
+    },
+    {
+      "name": "common_list_separator",
+      "value": "、"
+    },
+    {
+      "name": "common_selected",
+      "value": "%s，已选中"
+    },
+    {
+      "name": "common_follow_system",
+      "value": "跟随系统"
+    },
+    {
+      "name": "settings_language",
+      "value": "语言偏好"
+    },
+    {
+      "name": "settings_language_hint",
+      "value": "选择应用语言"
+    },
+    {
+      "name": "language_follow_system_hint",
+      "value": "随系统语言自动切换"
+    },
+    {
+      "name": "language_chinese",
+      "value": "简体中文"
+    },
+    {
+      "name": "language_chinese_hint",
+      "value": "以简体中文显示界面"
+    },
+    {
+      "name": "language_english",
+      "value": "English"
+    },
+    {
+      "name": "language_english_hint",
+      "value": "以英文显示界面"
+    },
+    {
+      "name": "date_all",
+      "value": "全部日期"
+    },
+    {
+      "name": "date_since",
+      "value": "自 %s 起"
+    },
+    {
+      "name": "date_until",
+      "value": "截至 %s"
+    },
+    {
+      "name": "date_range",
+      "value": "%s – %s"
+    },
+    {
+      "name": "option_theme_title",
+      "value": "主题模式"
+    },
+    {
+      "name": "option_theme_subtitle",
+      "value": "选择浅色、深色或跟随系统，切换后立即生效"
+    },
+    {
+      "name": "option_theme_system_hint",
+      "value": "随系统深浅色自动切换"
+    },
+    {
+      "name": "option_theme_light",
+      "value": "浅色"
+    },
+    {
+      "name": "option_theme_light_hint",
+      "value": "明亮背景"
+    },
+    {
+      "name": "option_theme_dark",
+      "value": "深色"
+    },
+    {
+      "name": "option_theme_dark_hint",
+      "value": "低光环境更舒适"
+    },
+    {
+      "name": "option_awake_title",
+      "value": "屏幕常亮"
+    },
+    {
+      "name": "option_awake_subtitle",
+      "value": "选择跟随系统、始终常亮，或仅在充电时保持常亮"
+    },
+    {
+      "name": "option_awake_system_hint",
+      "value": "由系统决定熄屏时间"
+    },
+    {
+      "name": "option_awake_on",
+      "value": "始终常亮"
+    },
+    {
+      "name": "option_awake_on_hint",
+      "value": "应用在前台时保持常亮"
+    },
+    {
+      "name": "option_awake_charging",
+      "value": "充电时常亮"
+    },
+    {
+      "name": "option_awake_charging_hint",
+      "value": "仅在连接充电器时保持常亮"
+    },
+    {
+      "name": "error_credentials",
+      "value": "登录名或应用密码不正确"
+    },
+    {
+      "name": "tab_files",
+      "value": "文件"
+    },
+    {
+      "name": "tab_favorites",
+      "value": "收藏"
+    },
+    {
+      "name": "tab_media",
+      "value": "媒体"
+    },
+    {
+      "name": "tab_albums",
+      "value": "相册"
+    },
+    {
+      "name": "tab_activity",
+      "value": "动态"
+    },
+    {
+      "name": "tab_settings",
+      "value": "设置"
+    },
+    {
+      "name": "tab_favorites_desc",
+      "value": "收藏的项目"
+    },
+    {
+      "name": "tab_media_desc",
+      "value": "图片与视频"
+    },
+    {
+      "name": "tab_albums_desc",
+      "value": "Nextcloud 服务器相册"
+    },
+    {
+      "name": "tab_activity_desc",
+      "value": "服务器动态"
+    },
+    {
+      "name": "nav_fixed_hint",
+      "value": "文件与设置固定显示，其他页面可按需开启"
+    },
+    {
+      "name": "nav_title",
+      "value": "导航栏"
+    },
+    {
+      "name": "nav_tabs_only",
+      "value": "仅文件与设置"
+    },
+    {
+      "name": "common_selected_state",
+      "value": "已选中"
+    },
+    {
+      "name": "action_select_all",
+      "value": "全选"
+    },
+    {
+      "name": "action_deselect_all",
+      "value": "取消全选"
+    },
+    {
+      "name": "action_exit_selection",
+      "value": "退出多选"
+    },
+    {
+      "name": "action_selection_actions",
+      "value": "多选操作"
+    },
+    {
+      "name": "action_select_mode",
+      "value": "多选"
+    },
+    {
+      "name": "common_unselected",
+      "value": "未选择"
+    },
+    {
+      "name": "common_unlimited",
+      "value": "不限"
+    },
+    {
+      "name": "media_type_all",
+      "value": "不限"
+    },
+    {
+      "name": "media_type_images",
+      "value": "仅图片"
+    },
+    {
+      "name": "media_type_videos",
+      "value": "仅视频"
+    },
+    {
+      "name": "file_type_images",
+      "value": "图片"
+    },
+    {
+      "name": "file_type_videos",
+      "value": "视频"
+    },
+    {
+      "name": "file_type_archives",
+      "value": "压缩包"
+    },
+    {
+      "name": "file_type_other",
+      "value": "其他"
+    },
+    {
+      "name": "file_type_all",
+      "value": "不限"
+    },
+    {
+      "name": "file_type_selected_count",
+      "value": "已选 %d 类"
+    },
+    {
+      "name": "owner_mine",
+      "value": "仅自己"
+    },
+    {
+      "name": "owner_all",
+      "value": "所有用户"
+    },
+    {
+      "name": "owner_any",
+      "value": "不限"
+    },
+    {
+      "name": "owner_current_tag",
+      "value": "（本账号）"
+    },
+    {
+      "name": "label_directory_scope",
+      "value": "目录范围"
+    },
+    {
+      "name": "label_root",
+      "value": "根目录"
+    },
+    {
+      "name": "label_trash",
+      "value": "回收站"
+    },
+    {
+      "name": "label_favorites",
+      "value": "收藏"
+    },
+    {
+      "name": "label_files",
+      "value": "文件"
+    },
+    {
+      "name": "label_my_files",
+      "value": "我的"
+    },
+    {
+      "name": "label_all_files",
+      "value": "全部"
+    },
+    {
+      "name": "header_selected_count",
+      "value": "已选择 %d 项"
+    },
+    {
+      "name": "header_syncing",
+      "value": "正在同步…"
+    },
+    {
+      "name": "search_searching_server",
+      "value": "正在搜索服务器…"
+    },
+    {
+      "name": "search_this_folder",
+      "value": "本文件夹"
+    },
+    {
+      "name": "search_server_files",
+      "value": "服务器文件"
+    },
+    {
+      "name": "search_no_files",
+      "value": "没有找到匹配的文件"
+    },
+    {
+      "name": "search_try_other",
+      "value": "试试其他关键词"
+    },
+    {
+      "name": "search_files_placeholder",
+      "value": "搜索文件与文件夹"
+    },
+    {
+      "name": "activity_title",
+      "value": "动态"
+    },
+    {
+      "name": "activity_loading",
+      "value": "正在读取动态…"
+    },
+    {
+      "name": "activity_empty",
+      "value": "还没有动态"
+    },
+    {
+      "name": "activity_loading_short",
+      "value": "读取中…"
+    },
+    {
+      "name": "activity_date",
+      "value": "动态日期"
+    },
+    {
+      "name": "activity_type_sheet_title",
+      "value": "动态类型"
+    },
+    {
+      "name": "activity_type_favorite",
+      "value": "收藏"
+    },
+    {
+      "name": "activity_type_file_change",
+      "value": "文件更改"
+    },
+    {
+      "name": "activity_type_share",
+      "value": "文件共享"
+    },
+    {
+      "name": "activity_type_other",
+      "value": "其他"
+    },
+    {
+      "name": "activity_filtered_empty",
+      "value": "没有符合条件的动态"
+    },
+    {
+      "name": "activity_filtered_empty_hint",
+      "value": "试试调整筛选条件"
+    },
+    {
+      "name": "a11y_parent_folder",
+      "value": "选择上级目录"
+    },
+    {
+      "name": "a11y_more",
+      "value": "更多"
+    },
+    {
+      "name": "a11y_new",
+      "value": "新建"
+    },
+    {
+      "name": "a11y_search",
+      "value": "搜索"
+    },
+    {
+      "name": "action_restore",
+      "value": "还原"
+    },
+    {
+      "name": "action_add_favorite",
+      "value": "添加收藏"
+    },
+    {
+      "name": "action_share",
+      "value": "共享"
+    },
+    {
+      "name": "action_upload",
+      "value": "上传"
+    },
+    {
+      "name": "action_move",
+      "value": "移动"
+    },
+    {
+      "name": "action_copy",
+      "value": "复制"
+    },
+    {
+      "name": "menu_browse",
+      "value": "浏览"
+    },
+    {
+      "name": "menu_view",
+      "value": "视图"
+    },
+    {
+      "name": "menu_sort",
+      "value": "排序"
+    },
+    {
+      "name": "menu_other",
+      "value": "其他"
+    },
+    {
+      "name": "menu_collaboration",
+      "value": "协作"
+    },
+    {
+      "name": "filter_owner",
+      "value": "所属用户"
+    },
+    {
+      "name": "filter_folder_scope",
+      "value": "目录范围"
+    },
+    {
+      "name": "filter_modified",
+      "value": "修改日期"
+    },
+    {
+      "name": "filter_file_type",
+      "value": "项目类型"
+    },
+    {
+      "name": "view_list",
+      "value": "列表模式"
+    },
+    {
+      "name": "view_grid",
+      "value": "网格模式"
+    },
+    {
+      "name": "sort_name",
+      "value": "项目名称"
+    },
+    {
+      "name": "sort_size",
+      "value": "项目大小"
+    },
+    {
+      "name": "sort_date",
+      "value": "修改日期"
+    },
+    {
+      "name": "option_folders_first",
+      "value": "目录置顶"
+    },
+    {
+      "name": "option_favorites_first",
+      "value": "收藏置顶"
+    },
+    {
+      "name": "option_show_hidden",
+      "value": "显示隐藏文件"
+    },
+    {
+      "name": "transfer_hint_same",
+      "value": "当前目录与源目录相同"
+    },
+    {
+      "name": "transfer_hint_child",
+      "value": "不能选择自身或子目录"
+    },
+    {
+      "name": "select_user",
+      "value": "选择用户"
+    },
+    {
+      "name": "label_type",
+      "value": "类型"
+    },
+    {
+      "name": "label_owner",
+      "value": "所属用户"
+    },
+    {
+      "name": "label_location",
+      "value": "位置"
+    },
+    {
+      "name": "label_size",
+      "value": "大小"
+    },
+    {
+      "name": "label_share",
+      "value": "共享"
+    },
+    {
+      "name": "value_file",
+      "value": "文件"
+    },
+    {
+      "name": "value_folder",
+      "value": "文件夹"
+    },
+    {
+      "name": "value_loading",
+      "value": "读取中…"
+    },
+    {
+      "name": "value_not_shared",
+      "value": "未共享"
+    },
+    {
+      "name": "value_unknown",
+      "value": "未知"
+    },
+    {
+      "name": "value_shared",
+      "value": "已共享"
+    },
+    {
+      "name": "share_inner",
+      "value": "内部共享 %d"
+    },
+    {
+      "name": "share_outer",
+      "value": "链接 %d"
+    },
+    {
+      "name": "share_users",
+      "value": "用户共享"
+    },
+    {
+      "name": "share_groups",
+      "value": "群组共享"
+    },
+    {
+      "name": "share_public_link",
+      "value": "公开链接"
+    },
+    {
+      "name": "share_email",
+      "value": "邮件共享"
+    },
+    {
+      "name": "share_federated",
+      "value": "联邦共享"
+    },
+    {
+      "name": "share_rooms",
+      "value": "房间共享"
+    },
+    {
+      "name": "dialog_conflict_title",
+      "value": "目标位置已有同名项目"
+    },
+    {
+      "name": "dialog_conflict_message",
+      "value": "请选择处理方式"
+    },
+    {
+      "name": "action_auto_rename",
+      "value": "自动重命名"
+    },
+    {
+      "name": "action_overwrite",
+      "value": "覆盖文件"
+    },
+    {
+      "name": "action_cancel_action",
+      "value": "取消操作"
+    },
+    {
+      "name": "picker_choose_destination",
+      "value": "选择目标位置"
+    },
+    {
+      "name": "loading_folder",
+      "value": "正在读取文件夹…"
+    },
+    {
+      "name": "picker_no_subfolders",
+      "value": "该目录下没有子文件夹"
+    },
+    {
+      "name": "upload_finished",
+      "value": "上传完成：成功 %d，失败 %d"
+    },
+    {
+      "name": "upload_cancelled_account",
+      "value": "账号已切换，上传已取消"
+    },
+    {
+      "name": "upload_only_folders",
+      "value": "上传完成：仅创建了空文件夹"
+    },
+    {
+      "name": "transfer_moved_partial",
+      "value": "移动完成：成功 %d，失败 %d"
+    },
+    {
+      "name": "transfer_copied_partial",
+      "value": "复制完成：成功 %d，失败 %d"
+    },
+    {
+      "name": "favorite_batch_partial",
+      "value": "更新完成：成功 %d，失败 %d"
+    },
+    {
+      "name": "toast_favorite_added",
+      "value": "已收藏"
+    },
+    {
+      "name": "toast_favorite_removed",
+      "value": "已取消收藏"
+    },
+    {
+      "name": "label_activity",
+      "value": "动态"
+    },
+    {
+      "name": "toast_created",
+      "value": "已创建 %s"
+    },
+    {
+      "name": "error_dup_check",
+      "value": "无法检查文件名是否重复，请检查网络后重试"
+    },
+    {
+      "name": "toast_capability_type",
+      "value": "该服务器不支持新建此类文件"
+    },
+    {
+      "name": "toast_capability_ext",
+      "value": "该服务器不支持新建 %s 文件"
+    },
+    {
+      "name": "toast_capability_text",
+      "value": "该服务器不支持新建文本文件"
+    },
+    {
+      "name": "toast_folder_summary_exists",
+      "value": "文件夹说明已存在"
+    },
+    {
+      "name": "toast_folder_summary_created",
+      "value": "已创建文件夹说明"
+    },
+    {
+      "name": "error_search_unavailable",
+      "value": "搜索服务不可用，请稍后重试"
+    },
+    {
+      "name": "error_search",
+      "value": "搜索失败"
+    },
+    {
+      "name": "toast_slide_same_folder",
+      "value": "仅同文件夹图片可左右滑动"
+    },
+    {
+      "name": "toast_restored_to",
+      "value": "已还原到 %s"
+    },
+    {
+      "name": "toast_restored",
+      "value": "已还原"
+    },
+    {
+      "name": "toast_target_same",
+      "value": "目标路径与当前一致"
+    },
+    {
+      "name": "toast_folder_no_overwrite",
+      "value": "文件夹不支持覆盖，请使用自动重命名"
+    },
+    {
+      "name": "toast_already_in_dir",
+      "value": "已在该目录中"
+    },
+    {
+      "name": "toast_moved",
+      "value": "已移动"
+    },
+    {
+      "name": "toast_moved_renamed",
+      "value": "目标已存在，已自动重命名后移动"
+    },
+    {
+      "name": "toast_delete_partial",
+      "value": "删除完成：成功 %d，失败 %d"
+    },
+    {
+      "name": "toast_empty_selection",
+      "value": "未选择任何项目"
+    },
+    {
+      "name": "label_scanning",
+      "value": "正在扫描…"
+    },
+    {
+      "name": "label_creating_dirs",
+      "value": "正在创建文件夹…"
+    },
+    {
+      "name": "label_uploaded_progress",
+      "value": "%d/%d · 已上传"
+    },
+    {
+      "name": "label_choose_save",
+      "value": "选择保存位置…"
+    },
+    {
+      "name": "toast_saved_local",
+      "value": "已保存到本地"
+    },
+    {
+      "name": "toast_download_cancelled",
+      "value": "已取消下载"
+    },
+    {
+      "name": "toast_upload_cancelled",
+      "value": "已取消上传"
+    },
+    {
+      "name": "label_cancelling",
+      "value": "正在取消…"
+    },
+    {
+      "name": "toast_copied",
+      "value": "已复制"
+    },
+    {
+      "name": "toast_deleted",
+      "value": "已删除"
+    },
+    {
+      "name": "toast_preview_server_unavailable",
+      "value": "在线文档服务器不可用，已使用本机预览"
+    },
+    {
+      "name": "toast_preview_protocol",
+      "value": "在线文档服务器与 Nextcloud 协议不一致，已使用本机预览"
+    },
+    {
+      "name": "toast_preview_format",
+      "value": "在线文档暂不支持该格式，已使用本机预览"
+    },
+    {
+      "name": "toast_preview_unsupported",
+      "value": "当前不支持预览"
+    },
+    {
+      "name": "toast_preview_failed_local",
+      "value": "在线文档加载失败，已切换本机预览"
+    },
+    {
+      "name": "toast_enter_folder_name",
+      "value": "请输入文件夹名称"
+    },
+    {
+      "name": "toast_folder_created",
+      "value": "文件夹已创建"
+    },
+    {
+      "name": "toast_name_exists",
+      "value": "同名文件或文件夹已存在"
+    },
+    {
+      "name": "toast_renamed",
+      "value": "已重命名"
+    },
+    {
+      "name": "value_deleted_project",
+      "value": "已删除项目"
+    },
+    {
+      "name": "action_upload_local",
+      "value": "上传本地文件"
+    },
+    {
+      "name": "action_upload_folder",
+      "value": "上传文件夹"
+    },
+    {
+      "name": "upload_scan_skipped",
+      "value": "已跳过 %d 个无法读取的项目"
+    },
+    {
+      "name": "upload_scan_limit",
+      "value": "文件夹过大，无法一次上传"
+    },
+    {
+      "name": "action_new_text",
+      "value": "新建文本文件"
+    },
+    {
+      "name": "action_new_docx",
+      "value": "新建 DOCX 文档"
+    },
+    {
+      "name": "action_new_xlsx",
+      "value": "新建 XLSX 表格"
+    },
+    {
+      "name": "action_new_pptx",
+      "value": "新建 PPTX 演示文稿"
+    },
+    {
+      "name": "menu_path",
+      "value": "路径"
+    },
+    {
+      "name": "activity_folder_none",
+      "value": "该文件夹还没有动态记录"
+    },
+    {
+      "name": "activity_file_none",
+      "value": "该文件还没有动态记录"
+    },
+    {
+      "name": "label_source_item",
+      "value": "源项目：%s"
+    },
+    {
+      "name": "action_move_here",
+      "value": "移动到此"
+    },
+    {
+      "name": "action_copy_here",
+      "value": "复制到此"
+    },
+    {
+      "name": "dialog_move_selected_title",
+      "value": "移动所选项目"
+    },
+    {
+      "name": "dialog_copy_selected_title",
+      "value": "复制所选项目"
+    },
+    {
+      "name": "placeholder_folder_name",
+      "value": "输入文件夹名称"
+    },
+    {
+      "name": "placeholder_new_name",
+      "value": "输入新名称"
+    },
+    {
+      "name": "action_create",
+      "value": "创建"
+    },
+    {
+      "name": "common_save",
+      "value": "保存"
+    },
+    {
+      "name": "media_label",
+      "value": "媒体"
+    },
+    {
+      "name": "media_filter_date",
+      "value": "拍摄日期"
+    },
+    {
+      "name": "media_filter_type",
+      "value": "媒体类型"
+    },
+    {
+      "name": "view_waterfall",
+      "value": "瀑布模式"
+    },
+    {
+      "name": "sort_media_name",
+      "value": "媒体名称"
+    },
+    {
+      "name": "sort_media_size",
+      "value": "媒体大小"
+    },
+    {
+      "name": "media_scope_personal",
+      "value": "个人文件"
+    },
+    {
+      "name": "media_scope_all",
+      "value": "全部文件"
+    },
+    {
+      "name": "media_toast_latest",
+      "value": "已是最新"
+    },
+    {
+      "name": "media_toast_refresh_failed",
+      "value": "刷新失败"
+    },
+    {
+      "name": "media_toast_search_degraded",
+      "value": "服务器搜索失败，仅显示本地结果"
+    },
+    {
+      "name": "media_working_renaming",
+      "value": "正在重命名…"
+    },
+    {
+      "name": "media_toast_name_exists",
+      "value": "同名文件已存在"
+    },
+    {
+      "name": "media_working_deleting",
+      "value": "正在删除…"
+    },
+    {
+      "name": "media_toast_video_failed",
+      "value": "视频加载失败"
+    },
+    {
+      "name": "media_loaded_images",
+      "value": "已加载 %d 张图片"
+    },
+    {
+      "name": "media_loaded_videos",
+      "value": "已加载 %d 个视频"
+    },
+    {
+      "name": "media_loaded_both",
+      "value": "已加载 %d 张图片 · %d 个视频"
+    },
+    {
+      "name": "media_working_moving",
+      "value": "正在移动 %d/%d"
+    },
+    {
+      "name": "media_working_copying",
+      "value": "正在复制 %d/%d"
+    },
+    {
+      "name": "media_working_adding",
+      "value": "正在添加 %d/%d"
+    },
+    {
+      "name": "media_moved_partial",
+      "value": "已移动 %d 项，%d 项失败"
+    },
+    {
+      "name": "media_copied_partial",
+      "value": "已复制 %d 项，%d 项失败"
+    },
+    {
+      "name": "media_album_created",
+      "value": "相册已创建"
+    },
+    {
+      "name": "media_added_new",
+      "value": "新增 %d"
+    },
+    {
+      "name": "media_added_exists",
+      "value": "已存在 %d"
+    },
+    {
+      "name": "media_added_to_album",
+      "value": "已加入相册“%s”：%s"
+    },
+    {
+      "name": "media_added_to_album_simple",
+      "value": "已加入相册“%s”"
+    },
+    {
+      "name": "media_activity_none",
+      "value": "该媒体还没有动态记录"
+    },
+    {
+      "name": "media_searching_for",
+      "value": "正在搜索“%s”…"
+    },
+    {
+      "name": "media_found_count",
+      "value": "找到 %d 项"
+    },
+    {
+      "name": "search_media_placeholder",
+      "value": "搜索媒体"
+    },
+    {
+      "name": "media_rename_title",
+      "value": "重命名媒体"
+    },
+    {
+      "name": "date_start",
+      "value": "开始日期"
+    },
+    {
+      "name": "date_end",
+      "value": "结束日期"
+    },
+    {
+      "name": "date_any",
+      "value": "不限"
+    },
+    {
+      "name": "action_move_to",
+      "value": "移动到"
+    },
+    {
+      "name": "action_copy_to",
+      "value": "复制到"
+    },
+    {
+      "name": "album_label",
+      "value": "相册"
+    },
+    {
+      "name": "album_create",
+      "value": "新建相册"
+    },
+    {
+      "name": "album_name_empty",
+      "value": "相册名称不能为空"
+    },
+    {
+      "name": "album_name_short",
+      "value": "相册名称至少 3 个字符"
+    },
+    {
+      "name": "album_name_long",
+      "value": "相册名称最多 30 个字符"
+    },
+    {
+      "name": "album_name_chars",
+      "value": "相册名称不能包含 / 或 \\"
+    },
+    {
+      "name": "album_renamed",
+      "value": "相册已重命名"
+    },
+    {
+      "name": "album_deleted",
+      "value": "相册已删除"
+    },
+    {
+      "name": "album_removed",
+      "value": "已从相册移除"
+    },
+    {
+      "name": "album_shared_badge",
+      "value": "共享"
+    },
+    {
+      "name": "album_shared_with_me",
+      "value": "与我共享"
+    },
+    {
+      "name": "album_collaborators_title",
+      "value": "协作者"
+    },
+    {
+      "name": "album_owner_label",
+      "value": "所属用户"
+    },
+    {
+      "name": "album_collaborator_readonly",
+      "value": "只读"
+    },
+    {
+      "name": "album_collaborator_can_edit",
+      "value": "可编辑"
+    },
+    {
+      "name": "album_add_collaborator",
+      "value": "添加协作者"
+    },
+    {
+      "name": "album_remove_collaborator",
+      "value": "移除协作者"
+    },
+    {
+      "name": "album_remove_collaborator_message",
+      "value": "确定移除协作者 %s 吗？"
+    },
+    {
+      "name": "album_share_unsupported",
+      "value": "当前服务器不支持在应用内管理共享，请在网页端操作"
+    },
+    {
+      "name": "album_media_other_owner",
+      "value": "他人"
+    },
+    {
+      "name": "album_add_non_self_hint",
+      "value": "其中 %d 项媒体由他人拥有"
+    },
+    {
+      "name": "album_add_fallback_copied",
+      "value": "已将 %d 项另存为副本"
+    },
+    {
+      "name": "album_collaborator_search_placeholder",
+      "value": "搜索用户或群组"
+    },
+    {
+      "name": "album_no_collaborators",
+      "value": "尚未添加协作者"
+    },
+    {
+      "name": "album_share_action",
+      "value": "共享相册"
+    },
+    {
+      "name": "album_share_failed",
+      "value": "共享操作失败，请重试"
+    },
+    {
+      "name": "album_share_permission_denied",
+      "value": "无权限管理此相册共享"
+    },
+    {
+      "name": "album_collaborator_added",
+      "value": "已添加协作者"
+    },
+    {
+      "name": "album_collaborator_removed",
+      "value": "已移除协作者"
+    },
+    {
+      "name": "album_added_n",
+      "value": "已添加 %d 项"
+    },
+    {
+      "name": "album_existed_n",
+      "value": "%d 项已存在"
+    },
+    {
+      "name": "album_failed_n",
+      "value": "%d 项失败"
+    },
+    {
+      "name": "album_nothing_to_add",
+      "value": "没有可添加的项目"
+    },
+    {
+      "name": "album_no_change",
+      "value": "没有变更"
+    },
+    {
+      "name": "album_moved_n",
+      "value": "已移动 %d 项"
+    },
+    {
+      "name": "album_remove_failed_n",
+      "value": "%d 项移除失败"
+    },
+    {
+      "name": "album_add_failed_n",
+      "value": "%d 项添加失败"
+    },
+    {
+      "name": "album_working_remove",
+      "value": "正在移除 %d/%d"
+    },
+    {
+      "name": "album_working_delete",
+      "value": "正在删除 %d/%d"
+    },
+    {
+      "name": "album_removed_partial",
+      "value": "已移除 %d 项，%d 项失败"
+    },
+    {
+      "name": "album_removed_done",
+      "value": "已移除 %d 项"
+    },
+    {
+      "name": "album_sort_name",
+      "value": "相册名称"
+    },
+    {
+      "name": "album_move_to",
+      "value": "移动到相册"
+    },
+    {
+      "name": "album_add_to",
+      "value": "添加到相册"
+    },
+    {
+      "name": "album_remove_from",
+      "value": "移除"
+    },
+    {
+      "name": "album_search",
+      "value": "搜索相册"
+    },
+    {
+      "name": "album_add_photos",
+      "value": "添加照片"
+    },
+    {
+      "name": "album_owner_missing",
+      "value": "相册照片未包含所属用户信息"
+    },
+    {
+      "name": "error_load_albums",
+      "value": "读取相册照片失败"
+    },
+    {
+      "name": "album_name_placeholder",
+      "value": "输入相册名称"
+    },
+    {
+      "name": "album_rename_title",
+      "value": "重命名相册"
+    },
+    {
+      "name": "settings_title",
+      "value": "设置"
+    },
+    {
+      "name": "settings_subtitle",
+      "value": "账号、备份与应用设置"
+    },
+    {
+      "name": "settings_search",
+      "value": "搜索设置"
+    },
+    {
+      "name": "settings_accounts",
+      "value": "账号设置"
+    },
+    {
+      "name": "settings_backup",
+      "value": "备份设置"
+    },
+    {
+      "name": "settings_app",
+      "value": "应用设置"
+    },
+    {
+      "name": "settings_scope_account",
+      "value": "随账号"
+    },
+    {
+      "name": "settings_scope_device",
+      "value": "仅本机"
+    },
+    {
+      "name": "settings_guest_hint",
+      "value": "当前为游客模式，登录后即可浏览文件、相册与动态"
+    },
+    {
+      "name": "settings_saved_accounts",
+      "value": "可切换账号"
+    },
+    {
+      "name": "settings_saved_accounts_hint",
+      "value": "管理已退出登录账号"
+    },
+    {
+      "name": "settings_add_account",
+      "value": "添加新账号"
+    },
+    {
+      "name": "settings_add_account_sub",
+      "value": "登录新的 Nextcloud 账号"
+    },
+    {
+      "name": "settings_photo_backup",
+      "value": "媒体库备份"
+    },
+    {
+      "name": "settings_photo_backup_sub",
+      "value": "备份本机照片与视频"
+    },
+    {
+      "name": "settings_contact_backup",
+      "value": "联系人备份"
+    },
+    {
+      "name": "settings_contact_backup_sub",
+      "value": "备份本机联系人"
+    },
+    {
+      "name": "settings_file_backup",
+      "value": "文件夹备份"
+    },
+    {
+      "name": "settings_file_backup_sub",
+      "value": "备份本机指定文件夹"
+    },
+    {
+      "name": "settings_theme",
+      "value": "主题模式"
+    },
+    {
+      "name": "settings_theme_sub",
+      "value": "浅色、深色或跟随系统"
+    },
+    {
+      "name": "settings_awake",
+      "value": "屏幕常亮"
+    },
+    {
+      "name": "settings_awake_sub",
+      "value": "由系统熄屏、始终常亮或充电时常亮"
+    },
+    {
+      "name": "settings_diagnostics",
+      "value": "诊断"
+    },
+    {
+      "name": "settings_diagnostics_sub",
+      "value": "查看相关诊断日志"
+    },
+    {
+      "name": "settings_about",
+      "value": "关于"
+    },
+    {
+      "name": "settings_about_sub",
+      "value": "查看开源许可等"
+    },
+    {
+      "name": "settings_nav",
+      "value": "导航栏"
+    },
+    {
+      "name": "settings_need_login",
+      "value": "需要登录"
+    },
+    {
+      "name": "settings_current",
+      "value": "当前"
+    },
+    {
+      "name": "settings_signed_out",
+      "value": "已退出登录"
+    },
+    {
+      "name": "settings_quota_unlimited",
+      "value": "无限"
+    },
+    {
+      "name": "settings_quota_unavailable",
+      "value": "不可用"
+    },
+    {
+      "name": "settings_quota_usage",
+      "value": "已使用 %s · 总空间 %s"
+    },
+    {
+      "name": "settings_storage",
+      "value": "存储空间"
+    },
+    {
+      "name": "settings_used",
+      "value": "已使用"
+    },
+    {
+      "name": "settings_total",
+      "value": "总空间"
+    },
+    {
+      "name": "settings_cache",
+      "value": "缓存管理"
+    },
+    {
+      "name": "settings_current_account",
+      "value": "当前账号"
+    },
+    {
+      "name": "settings_logged_in",
+      "value": "已登录 · %s"
+    },
+    {
+      "name": "settings_signed_out_id",
+      "value": "已退出登录 · %s"
+    },
+    {
+      "name": "settings_username",
+      "value": "登录名：%s"
+    },
+    {
+      "name": "settings_userid",
+      "value": "用户 ID：%s"
+    },
+    {
+      "name": "settings_server",
+      "value": "服务器：%s"
+    },
+    {
+      "name": "settings_session_expired",
+      "value": "登录已失效，请重新登录"
+    },
+    {
+      "name": "settings_set_current",
+      "value": "设为当前"
+    },
+    {
+      "name": "settings_set_current_sub",
+      "value": "切换后文件、收藏、媒体、相册与动态均显示该账号的内容"
+    },
+    {
+      "name": "settings_trash",
+      "value": "回收站"
+    },
+    {
+      "name": "settings_trash_sub",
+      "value": "已删除文件，可还原或永久删除"
+    },
+    {
+      "name": "settings_relogin",
+      "value": "重新登录"
+    },
+    {
+      "name": "settings_relogin_sub",
+      "value": "应用密码已失效，请重新登录以恢复访问"
+    },
+    {
+      "name": "settings_signout",
+      "value": "退出登录"
+    },
+    {
+      "name": "settings_signout_sub",
+      "value": "仅退出当前登录状态，账号仍保留在可切换账号中"
+    },
+    {
+      "name": "settings_remove_account",
+      "value": "移除账号"
+    },
+    {
+      "name": "settings_remove_sub",
+      "value": "删除应用密码、本地缓存与备份记录"
+    },
+    {
+      "name": "settings_remove_title",
+      "value": "移除账号"
+    },
+    {
+      "name": "settings_remove_message",
+      "value": "将移除该账号，并删除其应用密码、本地缓存与备份设置与记录；已上传到云端的文件不会删除。"
+    },
+    {
+      "name": "settings_switch_title",
+      "value": "设为当前"
+    },
+    {
+      "name": "settings_switch_message",
+      "value": "切换后文件、收藏、媒体、相册与动态将显示该账号的内容，当前浏览状态会重置，云端文件不受影响。"
+    },
+    {
+      "name": "settings_signout_title",
+      "value": "退出登录"
+    },
+    {
+      "name": "settings_signout_message",
+      "value": "仅退出当前登录状态，账号仍保留在可切换账号中。"
+    },
+    {
+      "name": "settings_hint_remove",
+      "value": "\n当前有账号正在备份，移除前会先停止备份并等待上传收尾。"
+    },
+    {
+      "name": "settings_hint_switch",
+      "value": "\n当前有账号正在备份，切换前会先停止备份并等待上传收尾，未完成部分下次备份会继续。"
+    },
+    {
+      "name": "settings_hint_signout",
+      "value": "\n当前有账号正在备份，退出前会先停止备份并等待上传收尾。"
+    },
+    {
+      "name": "action_remove",
+      "value": "移除"
+    },
+    {
+      "name": "action_switch",
+      "value": "切换"
+    },
+    {
+      "name": "action_signout",
+      "value": "退出"
+    },
+    {
+      "name": "settings_kw_accounts",
+      "value": "账号 账号设置 当前账号 可切换账号 可切换的账号 已退出账号 已退出的账号 保存账号 已退出 添加新账号 添加账号 存储 空间 配额 切换账号 缓存 回收站 退出登录 移除账号"
+    },
+    {
+      "name": "settings_kw_guest",
+      "value": "游客"
+    },
+    {
+      "name": "settings_kw_saved",
+      "value": "可切换账号 可切换的账号 已退出账号 已退出的账号 保存账号 已退出 切换账号 账号"
+    },
+    {
+      "name": "settings_kw_add",
+      "value": "添加新账号 添加账号"
+    },
+    {
+      "name": "settings_kw_nav",
+      "value": "导航栏 页签栏 显示页面 页面 收藏 媒体 相册 动态"
+    },
+    {
+      "name": "settings_kw_backup",
+      "value": "备份 备份设置 媒体库备份 联系人备份 文件夹备份 文件备份 联系人 通讯录 文件 文件夹 目录 vcf 照片 视频 自动上传"
+    },
+    {
+      "name": "settings_kw_app",
+      "value": "应用 本机 隐私 安全 应用锁 外观 显示 颜色模式 屏幕常亮 语言 导航栏 页签栏 诊断 关于"
+    },
+    {
+      "name": "settings_kw_privacy",
+      "value": "隐私 安全 应用锁 密码 生物识别 遮罩"
+    },
+    {
+      "name": "settings_kw_appearance",
+      "value": "外观 颜色模式 深色 浅色 跟随系统 主题"
+    },
+    {
+      "name": "settings_kw_language",
+      "value": "语言 语言偏好 language preference english 中文 简体"
+    },
+    {
+      "name": "settings_kw_awake",
+      "value": "显示 屏幕常亮 常亮 熄屏"
+    },
+    {
+      "name": "settings_kw_diagnostics",
+      "value": "诊断 运行 媒体 播放 日志"
+    },
+    {
+      "name": "settings_kw_about",
+      "value": "关于 版本 隐私 许可 致谢 商标"
+    },
+    {
+      "name": "toast_cleared",
+      "value": "已清除"
+    },
+    {
+      "name": "toast_clear_failed",
+      "value": "清除失败，请重试"
+    },
+    {
+      "name": "toast_cache_cleared",
+      "value": "缓存已清理"
+    },
+    {
+      "name": "toast_clean_failed",
+      "value": "清理失败，请重试"
+    },
+    {
+      "name": "action_clear",
+      "value": "清除"
+    },
+    {
+      "name": "cache_calculating",
+      "value": "计算中…"
+    },
+    {
+      "name": "cache_clearable",
+      "value": "可清理缓存 %s"
+    },
+    {
+      "name": "cache_previews",
+      "value": "预览与缩略图"
+    },
+    {
+      "name": "cache_avatars",
+      "value": "头像"
+    },
+    {
+      "name": "cache_album_index",
+      "value": "相册与动态索引"
+    },
+    {
+      "name": "cache_transcode",
+      "value": "音频、视频转码"
+    },
+    {
+      "name": "cache_downloads",
+      "value": "下载临时文件"
+    },
+    {
+      "name": "cache_file_index",
+      "value": "媒体与文件索引"
+    },
+    {
+      "name": "cache_db_excluded",
+      "value": "数据库体积未计入统计"
+    },
+    {
+      "name": "cache_cleaning",
+      "value": "清理中…"
+    },
+    {
+      "name": "cache_clear_all",
+      "value": "一键清理缓存"
+    },
+    {
+      "name": "app_lock_title",
+      "value": "应用锁"
+    },
+    {
+      "name": "app_lock_unlock_title",
+      "value": "解锁 %s"
+    },
+    {
+      "name": "lock_forgot_pin",
+      "value": "忘记密码？"
+    },
+    {
+      "name": "lock_reset_title",
+      "value": "重置应用锁"
+    },
+    {
+      "name": "lock_reset_message",
+      "value": "通过指纹或人脸验证后即可重置应用锁，之后可在设置中重新设置密码。"
+    },
+    {
+      "name": "lock_reset_unavailable",
+      "value": "未开启生物识别时无法安全重置应用锁。请在系统设置中清除本应用数据后重新设置。"
+    },
+    {
+      "name": "lock_reset_done",
+      "value": "应用锁已关闭，可在设置中重新设置密码。"
+    },
+    {
+      "name": "app_lock_enable",
+      "value": "开启应用锁"
+    },
+    {
+      "name": "app_lock_sub",
+      "value": "密码、指纹或人脸"
+    },
+    {
+      "name": "app_lock_on",
+      "value": "已开启"
+    },
+    {
+      "name": "app_lock_off",
+      "value": "已关闭"
+    },
+    {
+      "name": "biometric_fingerprint",
+      "value": "指纹"
+    },
+    {
+      "name": "biometric_face",
+      "value": "人脸"
+    },
+    {
+      "name": "app_lock_verify",
+      "value": "验证%s"
+    },
+    {
+      "name": "app_lock_verify_cancelled",
+      "value": "已取消%s验证"
+    },
+    {
+      "name": "app_lock_verify_failed",
+      "value": "%s验证未通过"
+    },
+    {
+      "name": "app_lock_enter_current_pin",
+      "value": "请输入当前 6 位密码"
+    },
+    {
+      "name": "app_lock_pin_wrong",
+      "value": "当前密码不正确"
+    },
+    {
+      "name": "app_lock_disabled",
+      "value": "应用锁已关闭"
+    },
+    {
+      "name": "app_lock_enter_new_pin",
+      "value": "请输入并确认 6 位数字密码"
+    },
+    {
+      "name": "app_lock_pin_mismatch",
+      "value": "两次输入的密码不一致"
+    },
+    {
+      "name": "app_lock_enter_current_pin_short",
+      "value": "请输入当前密码"
+    },
+    {
+      "name": "app_lock_updated",
+      "value": "密码已更新"
+    },
+    {
+      "name": "app_lock_enable_failed",
+      "value": "开启失败，请重新设置密码"
+    },
+    {
+      "name": "app_lock_enabled",
+      "value": "应用锁已开启"
+    },
+    {
+      "name": "app_lock_pin_placeholder",
+      "value": "6 位数字密码"
+    },
+    {
+      "name": "app_lock_set_pin",
+      "value": "设置应用锁密码"
+    },
+    {
+      "name": "app_lock_change_pin",
+      "value": "修改密码"
+    },
+    {
+      "name": "app_lock_disable",
+      "value": "关闭应用锁"
+    },
+    {
+      "name": "app_lock_disable_hint",
+      "value": "输入当前 6 位密码以关闭应用锁。"
+    },
+    {
+      "name": "app_lock_set_hint",
+      "value": "应用锁使用 6 位数字密码，请妥善保管。"
+    },
+    {
+      "name": "app_lock_current_pin",
+      "value": "当前密码"
+    },
+    {
+      "name": "app_lock_pin",
+      "value": "密码"
+    },
+    {
+      "name": "app_lock_new_pin",
+      "value": "新密码"
+    },
+    {
+      "name": "app_lock_confirm_pin",
+      "value": "确认密码"
+    },
+    {
+      "name": "app_lock_settings_hint",
+      "value": "开启应用锁后可修改密码并配置以下选项"
+    },
+    {
+      "name": "app_lock_change_sub",
+      "value": "验证当前密码后设置新密码"
+    },
+    {
+      "name": "app_lock_change_disabled_sub",
+      "value": "开启应用锁后可修改"
+    },
+    {
+      "name": "app_lock_fingerprint",
+      "value": "指纹解锁"
+    },
+    {
+      "name": "app_lock_fingerprint_sub",
+      "value": "使用系统指纹快速解锁"
+    },
+    {
+      "name": "app_lock_face",
+      "value": "人脸解锁"
+    },
+    {
+      "name": "app_lock_face_sub",
+      "value": "使用系统人脸快速解锁"
+    },
+    {
+      "name": "app_lock_launch",
+      "value": "启动锁定"
+    },
+    {
+      "name": "app_lock_launch_sub",
+      "value": "关闭后冷启动直接进入，但切到后台仍会锁定"
+    },
+    {
+      "name": "app_lock_mask",
+      "value": "隐私遮罩"
+    },
+    {
+      "name": "app_lock_mask_sub",
+      "value": "进入后台后隐藏任务切换器中的内容预览"
+    },
+    {
+      "name": "share_title",
+      "value": "共享"
+    },
+    {
+      "name": "share_select_recipient",
+      "value": "请选择共享对象"
+    },
+    {
+      "name": "share_batch_sharing",
+      "value": "正在批量共享…"
+    },
+    {
+      "name": "share_sharing",
+      "value": "正在共享…"
+    },
+    {
+      "name": "share_failed",
+      "value": "共享失败"
+    },
+    {
+      "name": "share_skipped",
+      "value": "已跳过 %d 个已存在项"
+    },
+    {
+      "name": "share_failed_count",
+      "value": "失败 %d 项"
+    },
+    {
+      "name": "share_batch_links",
+      "value": "正在批量创建链接…"
+    },
+    {
+      "name": "share_creating_link",
+      "value": "正在创建链接…"
+    },
+    {
+      "name": "share_copied_note",
+      "value": "已复制"
+    },
+    {
+      "name": "share_copy_failed_note",
+      "value": "复制失败，请手动复制"
+    },
+    {
+      "name": "share_links_created",
+      "value": "已创建 %d 个链接"
+    },
+    {
+      "name": "share_links_created_partial",
+      "value": "已创建 %d 个链接，%d 个失败"
+    },
+    {
+      "name": "share_link_created",
+      "value": "链接已创建"
+    },
+    {
+      "name": "share_link_create_failed",
+      "value": "创建链接失败"
+    },
+    {
+      "name": "share_edit_permissions",
+      "value": "修改权限"
+    },
+    {
+      "name": "share_view_only",
+      "value": "仅查看"
+    },
+    {
+      "name": "share_can_edit",
+      "value": "可编辑"
+    },
+    {
+      "name": "share_custom",
+      "value": "自定义…"
+    },
+    {
+      "name": "share_updating_perm",
+      "value": "正在更新权限…"
+    },
+    {
+      "name": "share_permissions_updated",
+      "value": "权限已更新"
+    },
+    {
+      "name": "share_cancelling",
+      "value": "正在取消共享…"
+    },
+    {
+      "name": "share_removed",
+      "value": "已取消共享"
+    },
+    {
+      "name": "share_deleting_link",
+      "value": "正在删除链接…"
+    },
+    {
+      "name": "share_link_deleted",
+      "value": "链接已删除"
+    },
+    {
+      "name": "share_copy_failed",
+      "value": "复制失败"
+    },
+    {
+      "name": "share_link_copied",
+      "value": "链接已复制"
+    },
+    {
+      "name": "share_link_copy_failed_retry",
+      "value": "链接复制失败，请重试"
+    },
+    {
+      "name": "share_group",
+      "value": "群组"
+    },
+    {
+      "name": "share_user",
+      "value": "用户"
+    },
+    {
+      "name": "share_search_placeholder",
+      "value": "搜索用户或群组"
+    },
+    {
+      "name": "share_searching",
+      "value": "正在搜索…"
+    },
+    {
+      "name": "share_no_match",
+      "value": "未找到匹配的用户或群组"
+    },
+    {
+      "name": "share_no_recipients",
+      "value": "未能获取用户或群组"
+    },
+    {
+      "name": "share_read",
+      "value": "读取"
+    },
+    {
+      "name": "share_create_perm",
+      "value": "创建"
+    },
+    {
+      "name": "share_edit_perm",
+      "value": "编辑"
+    },
+    {
+      "name": "share_share_perm",
+      "value": "共享"
+    },
+    {
+      "name": "share_delete_perm",
+      "value": "删除"
+    },
+    {
+      "name": "share_expire",
+      "value": "过期日期"
+    },
+    {
+      "name": "share_not_set",
+      "value": "未设置"
+    },
+    {
+      "name": "share_create_share",
+      "value": "创建共享"
+    },
+    {
+      "name": "share_internal",
+      "value": "内部共享"
+    },
+    {
+      "name": "share_shared_with",
+      "value": "已共享给"
+    },
+    {
+      "name": "share_loading_shares",
+      "value": "正在读取共享…"
+    },
+    {
+      "name": "share_no_internal",
+      "value": "尚未创建内部共享"
+    },
+    {
+      "name": "share_group_suffix",
+      "value": " · 群组"
+    },
+    {
+      "name": "share_save_perm",
+      "value": "保存权限"
+    },
+    {
+      "name": "share_external",
+      "value": "外部共享"
+    },
+    {
+      "name": "share_link_name_placeholder",
+      "value": "链接名称（可选）"
+    },
+    {
+      "name": "share_create_link",
+      "value": "创建链接"
+    },
+    {
+      "name": "share_existing_links",
+      "value": "已有链接"
+    },
+    {
+      "name": "share_no_links",
+      "value": "尚未创建共享链接"
+    },
+    {
+      "name": "share_no_items",
+      "value": "没有可共享的项目"
+    },
+    {
+      "name": "preview_loading",
+      "value": "正在加载…"
+    },
+    {
+      "name": "preview_loading_progress",
+      "value": "正在加载 %d"
+    },
+    {
+      "name": "preview_no_source",
+      "value": "没有可用的播放地址"
+    },
+    {
+      "name": "preview_transcode_failed",
+      "value": "无法转码，可下载后播放"
+    },
+    {
+      "name": "preview_play",
+      "value": "播放"
+    },
+    {
+      "name": "preview_cannot_play",
+      "value": "无法播放此文件"
+    },
+    {
+      "name": "preview_stalled",
+      "value": "播放卡住，请重试"
+    },
+    {
+      "name": "preview_cannot_open",
+      "value": "无法打开该媒体"
+    },
+    {
+      "name": "preview_session_expired",
+      "value": "登录状态已失效，请重新登录"
+    },
+    {
+      "name": "preview_network_failed",
+      "value": "网络加载失败，可下载后播放"
+    },
+    {
+      "name": "preview_transcode_still_failed",
+      "value": "转码后仍无法播放，可下载后播放"
+    },
+    {
+      "name": "preview_transcoding",
+      "value": "正在转码…"
+    },
+    {
+      "name": "preview_downloading_media",
+      "value": "正在下载媒体…"
+    },
+    {
+      "name": "preview_download_failed",
+      "value": "下载失败，请检查网络"
+    },
+    {
+      "name": "preview_buffering",
+      "value": "正在缓冲…"
+    },
+    {
+      "name": "preview_pause",
+      "value": "暂停"
+    },
+    {
+      "name": "preview_seek_hint",
+      "value": "播放进度，拖动可调整位置"
+    },
+    {
+      "name": "preview_speed",
+      "value": "倍速"
+    },
+    {
+      "name": "preview_cannot_play_video",
+      "value": "无法播放此视频"
+    },
+    {
+      "name": "preview_download_to_play",
+      "value": "下载后播放"
+    },
+    {
+      "name": "preview_audio_failed",
+      "value": "音频加载失败"
+    },
+    {
+      "name": "preview_back",
+      "value": "返回"
+    },
+    {
+      "name": "preview_rotate",
+      "value": "旋转 90°"
+    },
+    {
+      "name": "preview_toolbar_handle",
+      "value": "工具栏拖动柄：拖动可移动，点击可切换工具栏"
+    },
+    {
+      "name": "preview_cannot_download",
+      "value": "无法下载该文件"
+    },
+    {
+      "name": "preview_downloading_progress",
+      "value": "正在下载 %d"
+    },
+    {
+      "name": "preview_doc_truncated",
+      "value": "\n\n…（文件较大，仅显示前 20 万个字符）"
+    },
+    {
+      "name": "preview_doc_read_failed",
+      "value": "无法读取文件或识别其编码"
+    },
+    {
+      "name": "preview_doc_loading",
+      "value": "正在加载文档… %d"
+    },
+    {
+      "name": "preview_doc_failed",
+      "value": "文档加载失败"
+    },
+    {
+      "name": "preview_image_failed",
+      "value": "无法加载预览"
+    },
+    {
+      "name": "owner_other",
+      "value": "其他用户"
+    },
+    {
+      "name": "action_done",
+      "value": "完成"
+    },
+    {
+      "name": "file_user_none",
+      "value": "未选择用户"
+    },
+    {
+      "name": "file_user_summary",
+      "value": "%s 等 %d 个用户"
+    },
+    {
+      "name": "user_search_placeholder",
+      "value": "搜索登录名或显示名称"
+    },
+    {
+      "name": "no_matching_users",
+      "value": "没有匹配的用户"
+    },
+    {
+      "name": "user_search_hint",
+      "value": "输入登录名搜索用户"
+    },
+    {
+      "name": "action_clear_all",
+      "value": "清空"
+    },
+    {
+      "name": "folder_select_this",
+      "value": "选择此文件夹"
+    },
+    {
+      "name": "folder_read_only",
+      "value": "只读"
+    },
+    {
+      "name": "permission_action_denied",
+      "value": "没有权限执行该操作"
+    },
+    {
+      "name": "folder_no_write_permission",
+      "value": "当前文件夹不支持上传或新建（权限不足）"
+    },
+    {
+      "name": "folder_use_current",
+      "value": "使用此目录"
+    },
+    {
+      "name": "folder_use_default",
+      "value": "默认文件夹“%s”"
+    },
+    {
+      "name": "folder_use_whole_scope",
+      "value": "使用整个范围"
+    },
+    {
+      "name": "folder_all_dirs",
+      "value": "全部目录"
+    },
+    {
+      "name": "folder_current_scope",
+      "value": "当前范围"
+    },
+    {
+      "name": "folder_merge_hint",
+      "value": "勾选多个文件夹可合并浏览；不勾选表示整个范围"
+    },
+    {
+      "name": "album_validation",
+      "value": "相册名称需 3–30 个字符，且不能包含 / 或 \\"
+    },
+    {
+      "name": "action_add_to_album",
+      "value": "添加到相册"
+    },
+    {
+      "name": "file_type_sheet_title",
+      "value": "项目类型"
+    },
+    {
+      "name": "media_type_sheet_title",
+      "value": "媒体类型"
+    },
+    {
+      "name": "backup_not_completed",
+      "value": "尚未完成备份"
+    },
+    {
+      "name": "backup_last_completed",
+      "value": "上次完成：%s"
+    },
+    {
+      "name": "backup_last_interrupted",
+      "value": "上次备份于 %s 中断（已停止）"
+    },
+    {
+      "name": "backup_contacts_running",
+      "value": "正在备份联系人"
+    },
+    {
+      "name": "backup_for_account",
+      "value": "正在为 %s 备份"
+    },
+    {
+      "name": "backup_auto_on",
+      "value": "自动检查已开启"
+    },
+    {
+      "name": "backup_other_running_hint",
+      "value": "该账号备份停止后才能为当前账号备份"
+    },
+    {
+      "name": "backup_stopping_short",
+      "value": "正在停止…"
+    },
+    {
+      "name": "backup_stop_for_account",
+      "value": "停止 %s 的备份"
+    },
+    {
+      "name": "backup_stop_first",
+      "value": "请先停止 %s 的备份"
+    },
+    {
+      "name": "backup_folder_running",
+      "value": "正在备份文件夹"
+    },
+    {
+      "name": "backup_last_processed",
+      "value": "上次备份：已处理 %d/%d（已停止）"
+    },
+    {
+      "name": "backup_last_checked",
+      "value": "上次检查：%s"
+    },
+    {
+      "name": "backup_background_active",
+      "value": "后台任务运行中，可切到其他应用"
+    },
+    {
+      "name": "backup_add_source_hint",
+      "value": "请先添加备份文件夹，再开始备份"
+    },
+    {
+      "name": "backup_photo_subtitle",
+      "value": "立即检查照片和视频，只上传新增或修改的项目"
+    },
+    {
+      "name": "backup_auto_check_row",
+      "value": "自动检查备份"
+    },
+    {
+      "name": "backup_content",
+      "value": "备份内容"
+    },
+    {
+      "name": "backup_photos",
+      "value": "照片"
+    },
+    {
+      "name": "backup_photos_sub",
+      "value": "上传本机照片"
+    },
+    {
+      "name": "backup_videos",
+      "value": "视频"
+    },
+    {
+      "name": "backup_videos_sub",
+      "value": "上传本机视频，大文件使用分块续传"
+    },
+    {
+      "name": "backup_time_range",
+      "value": "备份时间范围"
+    },
+    {
+      "name": "backup_all_dates_desc",
+      "value": "不限制起始日期"
+    },
+    {
+      "name": "backup_specific_date",
+      "value": "指定日期"
+    },
+    {
+      "name": "backup_location",
+      "value": "备份位置"
+    },
+    {
+      "name": "backup_options",
+      "value": "选项"
+    },
+    {
+      "name": "backup_wifi_only",
+      "value": "仅 Wi-Fi 下备份"
+    },
+    {
+      "name": "backup_wifi_only_sub",
+      "value": "使用蜂窝网络时暂停，回到 Wi-Fi 后继续"
+    },
+    {
+      "name": "backup_incremental",
+      "value": "增量记录"
+    },
+    {
+      "name": "backup_media_records",
+      "value": "媒体记录"
+    },
+    {
+      "name": "backup_help",
+      "value": "说明"
+    },
+    {
+      "name": "backup_choose_dir",
+      "value": "选择备份目录"
+    },
+    {
+      "name": "backup_account_root",
+      "value": "账号根目录"
+    },
+    {
+      "name": "backup_stop_other_hint",
+      "value": "停止该账号的备份后，才能为当前账号备份媒体库。"
+    },
+    {
+      "name": "backup_status_contact_running",
+      "value": "联系人备份正在进行"
+    },
+    {
+      "name": "backup_status_other_contact",
+      "value": "另一个账号正在进行联系人备份"
+    },
+    {
+      "name": "backup_status_reading_contacts",
+      "value": "正在读取联系人…"
+    },
+    {
+      "name": "backup_status_no_contacts",
+      "value": "没有可备份的联系人"
+    },
+    {
+      "name": "backup_status_generating_vcard",
+      "value": "正在生成 vCard…"
+    },
+    {
+      "name": "backup_status_contacts_unchanged",
+      "value": "联系人没有变化，已跳过"
+    },
+    {
+      "name": "backup_status_completed",
+      "value": "备份完成"
+    },
+    {
+      "name": "backup_status_stopped",
+      "value": "备份已停止"
+    },
+    {
+      "name": "backup_status_paused_wifi",
+      "value": "已暂停，正在等待 Wi-Fi 连接…"
+    },
+    {
+      "name": "backup_status_wifi_retry",
+      "value": "当前不是 Wi-Fi 网络，自动备份将在下次检查时重试"
+    },
+    {
+      "name": "backup_status_wifi_required",
+      "value": "已开启仅 Wi-Fi，请连接 Wi-Fi 或关闭该选项后再试"
+    },
+    {
+      "name": "backup_status_files_running",
+      "value": "文件备份正在进行"
+    },
+    {
+      "name": "backup_status_other_files",
+      "value": "另一个账号正在进行文件备份"
+    },
+    {
+      "name": "backup_status_checking_folders",
+      "value": "正在检查备份文件夹…"
+    },
+    {
+      "name": "backup_status_scanning_files",
+      "value": "正在扫描文件…"
+    },
+    {
+      "name": "backup_status_no_retry_items",
+      "value": "没有可重试的失败项"
+    },
+    {
+      "name": "backup_status_no_files",
+      "value": "没有可备份的文件"
+    },
+    {
+      "name": "backup_status_photo_running",
+      "value": "媒体库备份已在运行"
+    },
+    {
+      "name": "backup_status_other_photo",
+      "value": "另一个账号正在备份媒体库"
+    },
+    {
+      "name": "backup_status_scanning_media",
+      "value": "正在扫描媒体库…"
+    },
+    {
+      "name": "backup_status_no_media",
+      "value": "没有可备份的照片或视频"
+    },
+    {
+      "name": "account_exists_updated",
+      "value": "该账号已存在，已更新登录信息"
+    },
+    {
+      "name": "account_save_failed",
+      "value": "账号保存失败，请重新登录"
+    },
+    {
+      "name": "backup_stopping_for_account",
+      "value": "正在停止 %s 的备份，未完成部分下次继续"
+    },
+    {
+      "name": "backup_account_label",
+      "value": "该账号"
+    },
+    {
+      "name": "backup_stopping_ellipsis",
+      "value": "正在停止备份…"
+    },
+    {
+      "name": "backup_cleanup_skipped",
+      "value": "%s 仍在收尾，将跳过其备份记录清理"
+    },
+    {
+      "name": "settings_remove_blocked_backup",
+      "value": "%s 的备份仍在停止中，请等待停止后再移除账号"
+    },
+    {
+      "name": "share_link_default",
+      "value": "共享链接"
+    },
+    {
+      "name": "share_link_shares",
+      "value": "链接共享"
+    },
+    {
+      "name": "share_group_shares",
+      "value": "群组共享"
+    },
+    {
+      "name": "share_user_shares",
+      "value": "用户共享"
+    },
+    {
+      "name": "share_search_content",
+      "value": "搜索共享内容"
+    },
+    {
+      "name": "share_with_me",
+      "value": "与我共享的项目"
+    },
+    {
+      "name": "share_by_me",
+      "value": "我共享的项目"
+    },
+    {
+      "name": "share_scope_by_me",
+      "value": "我共享的"
+    },
+    {
+      "name": "share_scope_with_me",
+      "value": "与我共享"
+    },
+    {
+      "name": "activity_trash",
+      "value": "文件已在回收站"
+    },
+    {
+      "name": "activity_cannot_locate",
+      "value": "无法定位文件"
+    },
+    {
+      "name": "activity_folder_in_files",
+      "value": "文件夹请到文件页打开"
+    },
+    {
+      "name": "activity_preview_unsupported",
+      "value": "暂不支持预览此类型文件"
+    },
+    {
+      "name": "activity_preview_failed",
+      "value": "预览失败"
+    },
+    {
+      "name": "activity_search",
+      "value": "搜索动态"
+    },
+    {
+      "name": "activity_no_more",
+      "value": "没有更多动态"
+    },
+    {
+      "name": "activity_search_placeholder",
+      "value": "搜索动态内容"
+    },
+    {
+      "name": "more_no_saved_accounts",
+      "value": "没有已退出的账号"
+    },
+    {
+      "name": "backup_subfolder_title",
+      "value": "按拍摄日期创建子目录"
+    },
+    {
+      "name": "backup_subfolder_sub",
+      "value": "按拍摄日期分层归档"
+    },
+    {
+      "name": "backup_by_year",
+      "value": "按年"
+    },
+    {
+      "name": "backup_by_month",
+      "value": "按年月"
+    },
+    {
+      "name": "backup_by_day",
+      "value": "按年月日"
+    },
+    {
+      "name": "a11y_updating_favorite",
+      "value": "正在更新收藏"
+    },
+    {
+      "name": "backup_incremental_title",
+      "value": "增量与冲突"
+    },
+    {
+      "name": "file_help_cleanup_title",
+      "value": "目录变更与清理"
+    },
+    {
+      "name": "file_help_content_1",
+      "value": "仅备份通过系统选择器授权过的文件夹，可添加多个源。"
+    },
+    {
+      "name": "file_help_content_2",
+      "value": "云端路径为“目标目录/源文件夹名/相对路径”。"
+    },
+    {
+      "name": "file_help_content_3",
+      "value": "不同源同名时自动使用“名称 (2)”区分。"
+    },
+    {
+      "name": "file_help_content_4",
+      "value": "是否备份隐藏文件由「包含隐藏文件」开关决定。"
+    },
+    {
+      "name": "file_help_auto_1",
+      "value": "打开应用或回到前台时检查，按「自动检查间隔」限制检查频率。"
+    },
+    {
+      "name": "file_help_auto_2",
+      "value": "应用在后台时不会发起新的检查；备份过程中依赖系统数据传输长时任务。"
+    },
+    {
+      "name": "file_help_auto_3",
+      "value": "停止备份只结束本次任务，自动检查开启时下次启动或回前台会继续。"
+    },
+    {
+      "name": "file_help_auto_4",
+      "value": "开启「仅 Wi-Fi 下备份」时，蜂窝网络会暂停，恢复 Wi-Fi 后继续。"
+    },
+    {
+      "name": "file_help_incremental_1",
+      "value": "按源文件夹、相对路径、云端路径、大小与修改时间判断是否已上传，未变化跳过。"
+    },
+    {
+      "name": "file_help_incremental_2",
+      "value": "云端对应文件缺失时会自动补传。"
+    },
+    {
+      "name": "file_help_incremental_3",
+      "value": "云端同名但内容不同时，另存为“名称 (冲突 N)”，保留云端原文件。"
+    },
+    {
+      "name": "file_help_incremental_4",
+      "value": "无法确认云端状态时会另存冲突副本，不会覆盖原文件。"
+    },
+    {
+      "name": "file_help_incremental_5",
+      "value": "本地修改会更新该项目上次记录的云端文件（含冲突副本）。"
+    },
+    {
+      "name": "file_help_incremental_6",
+      "value": "本地删除不会删除云端文件；本地改名或移动会按新路径上传，旧文件保留。"
+    },
+    {
+      "name": "file_help_incremental_7",
+      "value": "「本次强制重新上传」仅对下一次生效，会覆盖对应云端文件。"
+    },
+    {
+      "name": "file_help_cleanup_1",
+      "value": "更改目标目录后，下次备份会重新上传到新目录；旧目录中的文件不会自动删除。"
+    },
+    {
+      "name": "file_help_cleanup_2",
+      "value": "移除备份源不会删除云端已上传文件。"
+    },
+    {
+      "name": "file_help_cleanup_3",
+      "value": "清除增量记录只删除本地记录，不会删除云端文件；下次备份会重新核对云端并按上述规则处理。"
+    },
+    {
+      "name": "photo_help_content_1",
+      "value": "备份本机媒体库中的照片和视频，可分别关闭；照片和视频至少保留一项。"
+    },
+    {
+      "name": "photo_help_content_2",
+      "value": "「备份时间范围」按拍摄日期判断；没有拍摄日期时使用修改日期。"
+    },
+    {
+      "name": "photo_help_content_3",
+      "value": "可开启「按拍摄日期创建子目录」：按年 2026/、按年月 2026/11/、按年月日 2026/11/28/。"
+    },
+    {
+      "name": "photo_help_content_4",
+      "value": "没有拍摄或修改时间的媒体会归入 unknown/ 目录，避免每次运行落到不同目录。"
+    },
+    {
+      "name": "photo_help_auto_1",
+      "value": "打开应用或回到前台时检查，按「自动检查间隔」限制检查频率。"
+    },
+    {
+      "name": "photo_help_auto_2",
+      "value": "应用在后台时不会发起新的检查；备份过程中切到后台依赖系统长时任务继续。"
+    },
+    {
+      "name": "photo_help_auto_3",
+      "value": "停止备份只结束本次任务，不关闭自动检查。"
+    },
+    {
+      "name": "photo_help_auto_4",
+      "value": "开启「仅 Wi-Fi 下备份」时，蜂窝网络会暂停，恢复 Wi-Fi 后继续。"
+    },
+    {
+      "name": "photo_help_incremental_1",
+      "value": "按媒体 URI、文件大小与修改时间判断是否变化，未变化跳过。"
+    },
+    {
+      "name": "photo_help_incremental_2",
+      "value": "云端对应文件缺失时会自动补传。"
+    },
+    {
+      "name": "photo_help_incremental_3",
+      "value": "云端同名但内容不同时，另存为“名称 (冲突 N)”，保留云端原文件。"
+    },
+    {
+      "name": "photo_help_incremental_4",
+      "value": "无法确认云端状态时会另存冲突副本，不会覆盖原文件。"
+    },
+    {
+      "name": "photo_help_incremental_5",
+      "value": "本地删除不会删除云端文件；本地改名或移动会按新路径上传，旧文件保留。"
+    },
+    {
+      "name": "photo_help_incremental_6",
+      "value": "「本次强制重新上传」仅对下一次生效，会覆盖对应云端文件。"
+    },
+    {
+      "name": "photo_help_cleanup_title",
+      "value": "记录与清理"
+    },
+    {
+      "name": "photo_help_cleanup_1",
+      "value": "增量记录保存已上传媒体的 URI、云端路径、大小与修改时间。"
+    },
+    {
+      "name": "photo_help_cleanup_2",
+      "value": "清除增量记录只删除本地记录，不会删除云端文件；下次备份会重新核对云端并按上述规则处理。"
+    },
+    {
+      "name": "contact_help_content_1",
+      "value": "将本机联系人生成一个 vCard 3.0 汇总文件。"
+    },
+    {
+      "name": "contact_help_content_2",
+      "value": "包含姓名、昵称、电话、邮箱、地址、组织与职位、备注、网址与生日；不包含联系人头像。"
+    },
+    {
+      "name": "contact_help_content_3",
+      "value": "内容变化时会生成新的 contacts_时间戳.vcf。"
+    },
+    {
+      "name": "contact_help_auto_1",
+      "value": "打开应用或回到前台时检查，按「自动检查间隔」限制检查频率。"
+    },
+    {
+      "name": "contact_help_auto_2",
+      "value": "应用在后台时不会发起新的检查；备份过程中依赖系统数据传输长时任务。"
+    },
+    {
+      "name": "contact_help_auto_3",
+      "value": "停止备份只结束本次任务，不关闭自动检查。"
+    },
+    {
+      "name": "contact_help_auto_4",
+      "value": "开启「仅 Wi-Fi 下备份」时，蜂窝网络会暂停，恢复 Wi-Fi 后继续。"
+    },
+    {
+      "name": "contact_help_fingerprint_title",
+      "value": "增量与冲突"
+    },
+    {
+      "name": "contact_help_fingerprint_1",
+      "value": "按整份 vCard 的内容指纹判断，未变化则跳过。"
+    },
+    {
+      "name": "contact_help_fingerprint_2",
+      "value": "云端上一份 vCard 被删除时，会自动重新生成并上传。"
+    },
+    {
+      "name": "contact_help_fingerprint_3",
+      "value": "始终生成新文件，不覆盖云端旧 vCard；重名时追加序号。"
+    },
+    {
+      "name": "contact_help_fingerprint_4",
+      "value": "重置内容指纹后，下次备份会忽略指纹重新生成并上传一份。"
+    },
+    {
+      "name": "contact_help_cleanup_title",
+      "value": "清理与安全"
+    },
+    {
+      "name": "contact_help_cleanup_1",
+      "value": "旧 vCard 不会自动清理，需要时请在 Nextcloud 中手动删除。"
+    },
+    {
+      "name": "contact_help_cleanup_2",
+      "value": "备份文件包含敏感联系人信息，请确保 Nextcloud 账号与目标目录的访问权限设置得当。"
+    },
+    {
+      "name": "about_title",
+      "value": "关于"
+    },
+    {
+      "name": "about_subtitle",
+      "value": "Nextcloud 第三方客户端"
+    },
+    {
+      "name": "about_licenses_title",
+      "value": "开源许可"
+    },
+    {
+      "name": "about_licenses_sub",
+      "value": "第三方组件与许可证"
+    },
+    {
+      "name": "licenses_title",
+      "value": "开源许可"
+    },
+    {
+      "name": "licenses_note_ffmpeg",
+      "value": "媒体解码与转码；构建时已关闭 GPL 组件"
+    },
+    {
+      "name": "licenses_note_libvpx",
+      "value": "VP8、VP9 编解码"
+    },
+    {
+      "name": "licenses_note_openh264",
+      "value": "H.264 解码"
+    },
+    {
+      "name": "licenses_note_libaom",
+      "value": "AV1 编解码"
+    },
+    {
+      "name": "licenses_note_lame",
+      "value": "MP3 编码"
+    },
+    {
+      "name": "licenses_note_libogg",
+      "value": "Ogg 容器解析"
+    },
+    {
+      "name": "licenses_note_libvorbis",
+      "value": "Vorbis 音频编解码"
+    },
+    {
+      "name": "licenses_note_kvazaar",
+      "value": "HEVC 编码"
+    },
+    {
+      "name": "licenses_note_other",
+      "value": "如 OpenSSL、Opus、dav1d 等"
+    },
+    {
+      "name": "licenses_other_name",
+      "value": "其他构建依赖"
+    },
+    {
+      "name": "licenses_other_license",
+      "value": "按各自许可证"
+    },
+    {
+      "name": "licenses_source_title",
+      "value": "源码与许可说明"
+    },
+    {
+      "name": "licenses_source_body",
+      "value": "本应用静态链接上述开源组件。依据 LGPL 等许可证要求，如需对应组件源码或可重新链接的目标文件，可通过 contact@example.com 与我们联系获取。\n各组件的著作权与许可归其各自作者所有，具体条款以组件发布方提供的许可证文本为准。"
+    },
+    {
+      "name": "licenses_trademark_title",
+      "value": "商标"
+    },
+    {
+      "name": "licenses_trademark_body",
+      "value": "Nextcloud 名称与图标商标归 Nextcloud GmbH 所有。本应用是独立的 HarmonyOS 第三方客户端，与 Nextcloud GmbH 无隶属关系。"
+    },
+    {
+      "name": "legal_doc_privacy_title",
+      "value": "隐私政策"
+    },
+    {
+      "name": "legal_doc_agreement_title",
+      "value": "用户协议"
+    },
+    {
+      "name": "legal_doc_loading",
+      "value": "加载中…"
+    },
+    {
+      "name": "legal_doc_empty",
+      "value": "协议内容尚未配置，请稍后再试。"
+    },
+    {
+      "name": "legal_doc_version_fmt",
+      "value": "版本：%s"
+    },
+    {
+      "name": "legal_doc_effective_fmt",
+      "value": "生效日期：%s"
+    },
+    {
+      "name": "diag_title",
+      "value": "诊断"
+    },
+    {
+      "name": "diag_permission_title",
+      "value": "权限诊断"
+    },
+    {
+      "name": "diag_permission_recent",
+      "value": "最近项目权限"
+    },
+    {
+      "name": "diag_permission_none",
+      "value": "暂无权限快照"
+    },
+    {
+      "name": "diag_share_api",
+      "value": "共享 API"
+    },
+    {
+      "name": "diag_share_resharing",
+      "value": "再次共享"
+    },
+    {
+      "name": "diag_share_public",
+      "value": "公开链接共享"
+    },
+    {
+      "name": "diag_share_group",
+      "value": "群组共享"
+    },
+    {
+      "name": "diag_share_email",
+      "value": "邮件共享"
+    },
+    {
+      "name": "common_yes",
+      "value": "是"
+    },
+    {
+      "name": "common_no",
+      "value": "否"
+    },
+    {
+      "name": "diag_engine",
+      "value": "兼容引擎"
+    },
+    {
+      "name": "diag_ffmpeg_version",
+      "value": "FFmpeg 版本"
+    },
+    {
+      "name": "diag_copy_desc",
+      "value": "复制最近媒体诊断日志（播放引擎、容器、编解码器、播放路径与失败状态）"
+    },
+    {
+      "name": "diag_copied",
+      "value": "诊断已复制"
+    },
+    {
+      "name": "diag_written_log",
+      "value": "诊断已写入日志"
+    },
+    {
+      "name": "diag_media_title",
+      "value": "媒体播放诊断"
+    },
+    {
+      "name": "diag_capability_title",
+      "value": "媒体播放能力"
+    },
+    {
+      "name": "diag_capability_sub",
+      "value": "AVCodec 解码与编码能力"
+    },
+    {
+      "name": "action_view",
+      "value": "查看"
+    },
+    {
+      "name": "cap_title",
+      "value": "媒体播放能力"
+    },
+    {
+      "name": "action_refresh",
+      "value": "刷新"
+    },
+    {
+      "name": "action_copy_all",
+      "value": "复制全部"
+    },
+    {
+      "name": "cap_loading",
+      "value": "正在读取本机编解码能力…"
+    },
+    {
+      "name": "error_load_short",
+      "value": "读取失败"
+    },
+    {
+      "name": "cap_hardware",
+      "value": "硬件"
+    },
+    {
+      "name": "cap_software",
+      "value": "软件"
+    },
+    {
+      "name": "cap_no_detail",
+      "value": "无更多能力信息"
+    },
+    {
+      "name": "cap_no_codec",
+      "value": "未检测到"
+    },
+    {
+      "name": "cap_video_decode",
+      "value": "视频解码"
+    },
+    {
+      "name": "cap_video_encode",
+      "value": "视频编码"
+    },
+    {
+      "name": "cap_audio_decode",
+      "value": "音频解码"
+    },
+    {
+      "name": "cap_audio_encode",
+      "value": "音频编码"
+    },
+    {
+      "name": "cap_note",
+      "value": "说明：系统未提供容器格式的枚举接口，实际播放支持由 AVPlayer 或 FFmpeg 对具体文件的探测结果决定。"
+    },
+    {
+      "name": "cap_copied",
+      "value": "媒体播放能力已复制"
+    },
+    {
+      "name": "cap_copy_failed",
+      "value": "复制失败"
+    },
+    {
+      "name": "backup_target_folder",
+      "value": "目标目录"
+    },
+    {
+      "name": "backup_interval",
+      "value": "自动检查间隔"
+    },
+    {
+      "name": "backup_interval_desc",
+      "value": "两次自动检查的最短间隔；应用在后台时不会运行"
+    },
+    {
+      "name": "backup_force_reupload",
+      "value": "本次强制重新上传"
+    },
+    {
+      "name": "backup_running_short",
+      "value": "正在备份…"
+    },
+    {
+      "name": "scope_use_this",
+      "value": "使用此范围"
+    },
+    {
+      "name": "scope_view_selected",
+      "value": "查看"
+    },
+    {
+      "name": "scope_selected_title",
+      "value": "已选目录"
+    },
+    {
+      "name": "scope_names_more",
+      "value": "%s 等 %d 个文件夹"
+    },
+    {
+      "name": "a11y_back",
+      "value": "返回上一级"
+    },
+    {
+      "name": "a11y_video",
+      "value": "视频"
+    },
+    {
+      "name": "transfer_stage_preparing_upload",
+      "value": "正在准备上传…"
+    },
+    {
+      "name": "transfer_stage_verifying_upload",
+      "value": "正在校验并上传…"
+    },
+    {
+      "name": "transfer_stage_merging",
+      "value": "正在合并分块…"
+    },
+    {
+      "name": "transfer_stage_verifying",
+      "value": "正在校验…"
+    },
+    {
+      "name": "transfer_stage_downloading",
+      "value": "正在下载 %d/%d · %s"
+    },
+    {
+      "name": "transfer_stage_downloading_single",
+      "value": "正在下载 · %s"
+    },
+    {
+      "name": "transfer_stage_packaging_single",
+      "value": "正在打包 · %s"
+    },
+    {
+      "name": "transfer_stage_packaging_batch",
+      "value": "正在打包 %d/%d · %s"
+    },
+    {
+      "name": "transfer_stage_saving",
+      "value": "正在保存…"
+    },
+    {
+      "name": "transfer_stage_saving_batch",
+      "value": "正在保存 %d/%d…"
+    },
+    {
+      "name": "error_cannot_open_save_location",
+      "value": "无法打开保存位置"
+    },
+    {
+      "name": "perm_biometric_cancelled",
+      "value": "生物识别已取消"
+    },
+    {
+      "name": "perm_biometric_locked",
+      "value": "请使用应用锁密码"
+    },
+    {
+      "name": "perm_biometric_timeout",
+      "value": "生物识别超时，请重试"
+    },
+    {
+      "name": "perm_biometric_busy",
+      "value": "系统验证繁忙，请稍后再试"
+    },
+    {
+      "name": "file_untitled",
+      "value": "未命名"
+    },
+    {
+      "name": "backup_background_unavailable",
+      "value": "后台任务不可用，备份仅在前台运行"
+    },
+    {
+      "name": "backup_background_cancelled",
+      "value": "系统已取消后台任务，返回应用后会继续"
+    },
+    {
+      "name": "media_live_badge",
+      "value": "实况"
+    },
+    {
+      "name": "diag_engine_disabled",
+      "value": "桩模块（未启用）"
+    },
+    {
+      "name": "diag_value_disabled",
+      "value": "未启用"
+    },
+    {
+      "name": "backup_notification_title",
+      "value": "正在备份"
+    },
+    {
+      "name": "backup_background_cancelled_no_progress",
+      "value": "系统因后台任务长时间无进度更新已停止，返回应用后会继续"
+    },
+    {
+      "name": "backup_background_cancelled_low_speed",
+      "value": "系统因后台传输速率过低已停止，返回应用后会继续"
+    },
+    {
+      "name": "backup_background_suspended",
+      "value": "系统暂时冻结了后台任务，返回应用后会继续"
+    },
+    {
+      "name": "error_folder_download_failed",
+      "value": "文件夹下载失败，请重试"
+    },
+    {
+      "name": "date_any_range",
+      "value": "不限"
+    },
+    {
+      "name": "date_preset_today",
+      "value": "今日"
+    },
+    {
+      "name": "date_preset_last7",
+      "value": "过去 7 天"
+    },
+    {
+      "name": "date_preset_last30",
+      "value": "过去 30 天"
+    },
+    {
+      "name": "date_preset_this_year",
+      "value": "今年"
+    },
+    {
+      "name": "date_preset_last_year",
+      "value": "去年"
+    },
+    {
+      "name": "date_preset_custom",
+      "value": "自定义"
+    },
+    {
+      "name": "file_type_audio",
+      "value": "音频"
+    },
+    {
+      "name": "file_type_documents",
+      "value": "文档"
+    },
+    {
+      "name": "file_type_sheets",
+      "value": "表格"
+    },
+    {
+      "name": "file_type_slides",
+      "value": "演示文稿"
+    },
+    {
+      "name": "file_type_pdf",
+      "value": "PDF"
+    },
+    {
+      "name": "file_type_folders",
+      "value": "文件夹"
+    },
+    {
+      "name": "file_type_text",
+      "value": "文本"
+    },
+    {
+      "name": "file_type_code",
+      "value": "代码"
+    },
+    {
+      "name": "facet_refreshing",
+      "value": "正在刷新可选项目…"
+    },
+    {
+      "name": "facet_incomplete",
+      "value": "可选项目可能不完整"
+    },
+    {
+      "name": "preview_cellular_buffer_limited",
+      "value": "当前为蜂窝网络，已限制预加载以节省流量"
+    },
+    {
+      "name": "preview_bandwidth_low",
+      "value": "网络速度低于视频码率，播放可能卡顿；不会自动降低画质"
+    },
+    {
+      "name": "preview_decode_bottleneck",
+      "value": "设备解码速度低于播放速度，视频可能卡顿"
+    },
+    {
+      "name": "preview_cellular_transcode_blocked",
+      "value": "蜂窝网络下不自动转码大文件，请连接 Wi-Fi 或下载后播放"
+    },
+    {
+      "name": "diag_force_progressive",
+      "value": "强制边下载边转码（测试）"
+    },
+    {
+      "name": "preview_resume_seek_before_start",
+      "value": "该位置之前尚未转码，需从头转码后才能跳转"
+    },
+    {
+      "name": "settings_account_hint",
+      "value": "管理账号登录、缓存和回收站"
+    },
+    {
+      "name": "login_add_account_hint",
+      "value": "通过浏览器或使用应用密码登录新账号"
+    },
+    {
+      "name": "backup_contact_hint",
+      "value": "备份本机联系人为 vCard"
+    },
+    {
+      "name": "backup_photo_hint",
+      "value": "备份本机照片与视频至服务器"
+    },
+    {
+      "name": "backup_file_hint",
+      "value": "备份本机指定文件夹至服务器"
+    },
+    {
+      "name": "app_lock_hint",
+      "value": "使用密码、指纹或人脸保护应用"
+    }
+  ]
+}

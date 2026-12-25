@@ -1,0 +1,73 @@
+# 依赖与 IDE
+/node_modules
+/oh_modules
+/.idea
+/.deveco
+/.hvigor
+/.cache
+/.tmp
+/tmp
+/.appanalyzer
+.cxx
+/.clangd
+/.clang-format
+/.clang-tidy
+**/.test
+/local.properties
+
+# 构建产物（精确路径）
+/build
+/entry/build
+/entry/src/main/cpp/build
+/entry/.preview
+
+# 原生依赖与预编译产物（由脚本生成，不入库）
+/entry/src/main/cpp/third_party
+/entry/src/main/cpp/prebuilt
+/entry/src/main/cpp/libs
+/entry/src/main/cpp/include
+/ffmpeg8-ohos-universal-8.1.2.zip
+*.a
+*.so
+*.so.*
+*.dylib
+*.lib
+
+# 签名与证书（严禁入库）
+/.sign
+/signature
+/Certs
+*.p12
+*.cer
+*.p7b
+*.csr
+*.keystore
+*.jks
+
+# 报告、日志与历史快照
+/dfx-reports
+/InstallationLog.txt
+
+# 打包与安装产物
+*.hap
+*.hsp
+*.app
+*.har
+
+# 通用构建产物兜底（新增模块/配置时生效）
+**/build/
+**/.preview/
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+*.iml
+*.log
+*.dmp
+
+# 杂项
+*.bak
+*.orig
+
+# 应用内法务正文（开发者本地编辑，不入库）
+/entry/src/main/resources/rawfile/legal/

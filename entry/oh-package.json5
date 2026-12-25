@@ -1,0 +1,12 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "HarmonyOS application module",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "libffmpegbridge.so": "file:./src/main/cpp/types/libffmpegbridge"
+  }
+}
+

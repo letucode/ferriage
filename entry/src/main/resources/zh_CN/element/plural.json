@@ -1,0 +1,130 @@
+{
+  "plural": [
+    {
+      "name": "owner_user_count",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d 个用户"
+        }
+      ]
+    },
+    {
+      "name": "selected_users",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "已选 %d 个用户"
+        }
+      ]
+    },
+    {
+      "name": "folder_count",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d 个目录"
+        }
+      ]
+    },
+    {
+      "name": "header_item_count",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d 个项目"
+        }
+      ]
+    },
+    {
+      "name": "header_deleted_count",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d 个已删除项目"
+        }
+      ]
+    },
+    {
+      "name": "activity_item_count",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d 条"
+        }
+      ]
+    },
+    {
+      "name": "backup_count_items",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d 个"
+        }
+      ]
+    },
+    {
+      "name": "backup_count_people",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d 位"
+        }
+      ]
+    },
+    {
+      "name": "backup_minutes",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d 分钟"
+        }
+      ]
+    },
+    {
+      "name": "share_items_count",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d 个项目"
+        }
+      ]
+    },
+    { "name": "album_photo_count", "value": [ { "quantity": "other", "value": "%d 张照片" } ] },
+    { "name": "album_video_count", "value": [ { "quantity": "other", "value": "%d 个视频" } ] },
+    { "name": "album_items_count", "value": [ { "quantity": "other", "value": "%d 项媒体" } ] },
+    { "name": "album_count", "value": [ { "quantity": "other", "value": "%d 个相册" } ] },
+    { "name": "activity_count", "value": [ { "quantity": "other", "value": "已加载 %d 条动态" } ] },
+    { "name": "share_with_count", "value": [ { "quantity": "other", "value": "将同一对象共享给 %d 个项目" } ] },
+    { "name": "share_create_links_for", "value": [ { "quantity": "other", "value": "为 %d 个项目创建链接" } ] },
+    { "name": "select_users_n", "value": [ { "quantity": "other", "value": "选择 %d 个用户" } ] },
+    { "name": "album_selected_media", "value": [ { "quantity": "other", "value": "已选择 %d 项媒体" } ] },
+    { "name": "backup_unauthorized_sources", "value": [ { "quantity": "other", "value": "%d 个备份文件夹授权已失效，请移除后重新添加" } ] },
+    { "name": "backup_scan_failed_items", "value": [ { "quantity": "other", "value": "上次扫描有 %d 项读取失败，请检查文件访问权限" } ] },
+    { "name": "folder_select_n", "value": [ { "quantity": "other", "value": "选择 %d 个文件夹" } ] },
+    { "name": "folder_selected_n", "value": [ { "quantity": "other", "value": "已选 %d 个目录" } ] },
+    { "name": "dialog_remove_photos_message", "value": [ { "quantity": "other", "value": "确定从相册中移除选中的 %d 项照片吗？不会删除云端原文件。" } ] },
+    { "name": "dialog_delete_albums_message", "value": [ { "quantity": "other", "value": "确定删除选中的 %d 个相册吗？不会删除照片原文件。" } ] },
+    { "name": "dialog_delete_media_message", "value": [ { "quantity": "other", "value": "确定要删除选中的 %d 项媒体吗？删除后可在一段时间内从云端回收站恢复。" } ] },
+    { "name": "dialog_delete_batch_message", "value": [ { "quantity": "other", "value": "确定要删除选中的 %d 个项目吗？删除后将移入云端回收站。" } ] },
+    { "name": "upload_done_files", "value": [ { "quantity": "other", "value": "上传完成：%d 个文件" } ] },
+    { "name": "uploaded_files", "value": [ { "quantity": "other", "value": "已上传 %d 个文件" } ] },
+    { "name": "upload_renamed", "value": [ { "quantity": "other", "value": "%d 个同名文件已自动改名" } ] },
+    { "name": "transfer_moved_done", "value": [ { "quantity": "other", "value": "已移动 %d 项" } ] },
+    { "name": "transfer_copied_done", "value": [ { "quantity": "other", "value": "已复制 %d 项" } ] },
+    { "name": "toast_deleted_count", "value": [ { "quantity": "other", "value": "已删除 %d 项" } ] },
+    { "name": "toast_saved_count", "value": [ { "quantity": "other", "value": "已保存 %d 项" } ] },
+    { "name": "toast_cancelled_saved", "value": [ { "quantity": "other", "value": "已取消，已保存 %d 项" } ] },
+    { "name": "media_toast_found", "value": [ { "quantity": "other", "value": "发现 %d 个新媒体" } ] },
+    { "name": "media_moved_done", "value": [ { "quantity": "other", "value": "已移动 %d 项媒体" } ] },
+    { "name": "media_copied_done", "value": [ { "quantity": "other", "value": "已复制 %d 项媒体" } ] },
+    { "name": "media_downloaded", "value": [ { "quantity": "other", "value": "已下载 %d 项" } ] },
+    { "name": "media_updating_items", "value": [ { "quantity": "other", "value": "正在更新 %d 项…" } ] },
+    { "name": "share_success", "value": [ { "quantity": "other", "value": "已共享 %d 个项目" } ] },
+    { "name": "backup_recorded_count", "value": [ { "quantity": "other", "value": "已记录 %d 项媒体" } ] },
+    { "name": "backup_status_completed_with_errors", "value": [ { "quantity": "other", "value": "备份完成（%d 项读取失败）" } ] },
+    { "name": "lock_wait_retry", "value": [ { "quantity": "other", "value": "请等待 %d 秒后重试" } ] },
+    { "name": "lock_too_many_attempts", "value": [ { "quantity": "other", "value": "连续输错次数过多，请等待 %d 秒" } ] },
+    { "name": "lock_failed_count", "value": [ { "quantity": "other", "value": "已连续输错 %d 次" } ] }
+  ]
+}

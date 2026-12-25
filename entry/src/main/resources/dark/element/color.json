@@ -1,0 +1,144 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#0082C9"
+    },
+    {
+      "name": "page_bg",
+      "value": "#0B0F14"
+    },
+    {
+      "name": "surface",
+      "value": "#151A21"
+    },
+    {
+      "name": "surface_alt",
+      "value": "#1A2028"
+    },
+    {
+      "name": "sheet_bg",
+      "value": "#141A22"
+    },
+    {
+      "name": "surface_card",
+      "value": "#151A21"
+    },
+    {
+      "name": "glass",
+      "value": "#14FFFFFF"
+    },
+    {
+      "name": "glass_strong",
+      "value": "#1FFFFFFF"
+    },
+    {
+      "name": "glass_faint",
+      "value": "#0DFFFFFF"
+    },
+    {
+      "name": "stroke",
+      "value": "#1FFFFFFF"
+    },
+    {
+      "name": "stroke_soft",
+      "value": "#1AFFFFFF"
+    },
+    {
+      "name": "text_primary",
+      "value": "#F2F5F8"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#A8B3C2"
+    },
+    {
+      "name": "text_tertiary",
+      "value": "#6F7C8D"
+    },
+    {
+      "name": "accent",
+      "value": "#38B6EB"
+    },
+    {
+      "name": "accent_deep",
+      "value": "#1E9AD0"
+    },
+    {
+      "name": "accent_light",
+      "value": "#7BD4F5"
+    },
+    {
+      "name": "accent_soft",
+      "value": "#2E38B6EB"
+    },
+    {
+      "name": "accent_faint",
+      "value": "#1A38B6EB"
+    },
+    {
+      "name": "danger",
+      "value": "#FF6B66"
+    },
+    {
+      "name": "success",
+      "value": "#4BD39A"
+    },
+    {
+      "name": "warning",
+      "value": "#F5B85B"
+    },
+    {
+      "name": "input_bg",
+      "value": "#14FFFFFF"
+    },
+    {
+      "name": "overlay",
+      "value": "#9E000000"
+    },
+    {
+      "name": "tab_bar_start",
+      "value": "#D1141A22"
+    },
+    {
+      "name": "tab_bar_mid",
+      "value": "#DB141A22"
+    },
+    {
+      "name": "tab_bar_end",
+      "value": "#CC141A22"
+    },
+    {
+      "name": "tab_bar_border",
+      "value": "#1FFFFFFF"
+    },
+    {
+      "name": "shadow",
+      "value": "#73000000"
+    },
+    {
+      "name": "preview_bg",
+      "value": "#0B0F14"
+    },
+    {
+      "name": "preview_scrim_start",
+      "value": "#B3000000"
+    },
+    {
+      "name": "preview_scrim_end",
+      "value": "#00000000"
+    },
+    {
+      "name": "preview_control_bg",
+      "value": "#E6151A21"
+    },
+    {
+      "name": "preview_control_border",
+      "value": "#1FFFFFFF"
+    },
+    {
+      "name": "preview_track",
+      "value": "#33FFFFFF"
+    }
+  ]
+}

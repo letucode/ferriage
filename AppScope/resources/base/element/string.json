@@ -1,0 +1,12 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "Ferriage"
+    },
+    {
+      "name": "app_description",
+      "value": "Ferriage: a third-party HarmonyOS client for your self-hosted Nextcloud server"
+    }
+  ]
+}

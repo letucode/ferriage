@@ -1,0 +1,7 @@
+{
+  "name": "libffmpegbridge.so",
+  "version": "1.0.0",
+  "description": "FFmpeg native bridge for media compatibility",
+  "license": "LGPL-2.1-or-later",
+  "types": "./index.d.ts"
+}

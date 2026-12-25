@@ -1,0 +1,137 @@
+name: repo-guard
+
+# 本工作流只做仓库级守卫检查，不构建 HarmonyOS 应用。
+# 真实构建依赖 DevEco Studio / HarmonyOS SDK / NDK / BiSheng，需在本地执行 devecocli build。
+# 如未来需要 CI 构建，应接入带上述工具链的自托管 Runner。
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  hygiene:
+    name: 仓库卫生检查
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 禁止提交签名与本地配置
+        run: |
+          set -euo pipefail
+          bad=$(git ls-files | grep -Ei '(^|/)(\.sign|signature)/|(^|/)local\.properties$|\.(p12|cer|p7b|csr|keystore|jks|pem|key)$|(^|/)\.env(\.|$)' || true)
+          if [ -n "$bad" ]; then
+            echo "::error::检测到禁止入库的敏感文件："
+            echo "$bad"
+            exit 1
+          fi
+          echo "未发现敏感文件。"
+
+      - name: 检查大文件（> 2 MiB）
+        run: |
+          set -euo pipefail
+          fail=0
+          while IFS= read -r -d '' f; do
+            [ -f "$f" ] || continue
+            size=$(stat -c %s "$f")
+            if [ "$size" -gt 2097152 ]; then
+              echo "::error file=$f::文件超过 2 MiB（$size bytes），请改用 Git LFS 或外部分发。"
+              fail=1
+            fi
+          done < <(git ls-files -z)
+          exit "$fail"
+
+      - name: 检查行尾（源码与脚本应为 LF）
+        run: |
+          set -euo pipefail
+          bad=$(git ls-files --eol -- '*.ets' '*.ts' '*.js' '*.json' '*.json5' '*.sh' '*.cpp' '*.h' | awk '$2 ~ /^w\/(crlf|mixed)$/')
+          if [ -n "$bad" ]; then
+            echo "::error::以下文件行尾不是 LF："
+            echo "$bad"
+            exit 1
+          fi
+          echo "行尾检查通过。"
+
+  pr-title:
+    name: PR 标题符合提交规范
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: 校验 PR 标题
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          set -euo pipefail
+          echo "PR 标题：$TITLE"
+          if ! printf '%s' "$TITLE" | grep -Eq '^(feat|fix|refactor|perf|docs|test|build|ci|chore|revert)(\([a-z0-9./-]+\))?!?: .{1,72}$'; then
+            echo "::error::PR 标题需符合 Conventional Commits，例如 feat(files): support batch rename"
+            exit 1
+          fi
+
+  commit-message:
+    name: 提交信息符合 Conventional Commits
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 校验本次推送新增提交
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          if [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+            echo "初始推送，跳过提交信息校验。"
+            exit 0
+          fi
+
+          invalid=$(git log --format='%s' "$BEFORE..$AFTER" \
+            | grep -Ev '^(feat|fix|refactor|perf|docs|test|build|ci|chore|revert)(\([a-z0-9./-]+\))?!?: .{1,72}$|^Merge ' || true)
+
+          if [ -n "$invalid" ]; then
+            echo "::error::以下提交信息不符合 Conventional Commits："
+            printf '%s\n' "$invalid"
+            echo "格式：<type>(<scope>): <subject>，type 取 feat|fix|refactor|perf|docs|test|build|ci|chore|revert"
+            exit 1
+          fi
+          echo "提交信息检查通过。"
+
+  tag-version:
+    name: tag 与版本号、变更日志一致
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 校验 tag / versionName / versionCode
+        run: |
+          set -euo pipefail
+          tag="${GITHUB_REF_NAME#v}"
+          if ! printf '%s' "$tag" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$'; then
+            echo "::error::tag 必须形如 v1.2.3，当前为 $GITHUB_REF_NAME"
+            exit 1
+          fi
+
+          ver=$(sed -n 's/.*"versionName"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p' AppScope/app.json5 | head -n 1)
+          code=$(sed -n 's/.*"versionCode"[[:space:]]*:[[:space:]]*\([0-9]*\).*/\1/p' AppScope/app.json5 | head -n 1)
+
+          if [ "$tag" != "$ver" ]; then
+            echo "::error::tag($tag) 与 versionName($ver) 不一致"
+            exit 1
+          fi
+
+          IFS='.' read -r major minor patch <<< "$tag"
+          expected=$((10#$major * 1000000 + 10#$minor * 1000 + 10#$patch))
+          if [ "$code" != "$expected" ]; then
+            echo "::error::versionCode($code) 与规则不一致，应为 $expected"
+            exit 1
+          fi
+
+          echo "版本一致性检查通过：$tag / $code"

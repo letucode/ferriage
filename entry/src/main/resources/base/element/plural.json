@@ -1,0 +1,272 @@
+{
+  "plural": [
+    {
+      "name": "owner_user_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d user"
+        },
+        {
+          "quantity": "other",
+          "value": "%d users"
+        }
+      ]
+    },
+    {
+      "name": "selected_users",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d user selected"
+        },
+        {
+          "quantity": "other",
+          "value": "%d users selected"
+        }
+      ]
+    },
+    {
+      "name": "folder_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d folder"
+        },
+        {
+          "quantity": "other",
+          "value": "%d folders"
+        }
+      ]
+    },
+    {
+      "name": "header_item_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d item"
+        },
+        {
+          "quantity": "other",
+          "value": "%d items"
+        }
+      ]
+    },
+    {
+      "name": "header_deleted_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d deleted item"
+        },
+        {
+          "quantity": "other",
+          "value": "%d deleted items"
+        }
+      ]
+    },
+    {
+      "name": "activity_item_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d entry"
+        },
+        {
+          "quantity": "other",
+          "value": "%d entries"
+        }
+      ]
+    },
+    {
+      "name": "backup_count_items",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d item"
+        },
+        {
+          "quantity": "other",
+          "value": "%d items"
+        }
+      ]
+    },
+    {
+      "name": "backup_count_people",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d person"
+        },
+        {
+          "quantity": "other",
+          "value": "%d people"
+        }
+      ]
+    },
+    {
+      "name": "backup_minutes",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d minute"
+        },
+        {
+          "quantity": "other",
+          "value": "%d minutes"
+        }
+      ]
+    },
+    {
+      "name": "share_items_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d item"
+        },
+        {
+          "quantity": "other",
+          "value": "%d items"
+        }
+      ]
+    },
+    {
+      "name": "album_photo_count",
+      "value": [
+        { "quantity": "one", "value": "%d photo" },
+        { "quantity": "other", "value": "%d photos" }
+      ]
+    },
+    {
+      "name": "album_video_count",
+      "value": [
+        { "quantity": "one", "value": "%d video" },
+        { "quantity": "other", "value": "%d videos" }
+      ]
+    },
+    {
+      "name": "album_items_count",
+      "value": [
+        { "quantity": "one", "value": "%d media item" },
+        { "quantity": "other", "value": "%d media items" }
+      ]
+    },
+    {
+      "name": "album_count",
+      "value": [
+        { "quantity": "one", "value": "%d album" },
+        { "quantity": "other", "value": "%d albums" }
+      ]
+    },
+    {
+      "name": "activity_count",
+      "value": [
+        { "quantity": "one", "value": "Loaded %d activity" },
+        { "quantity": "other", "value": "Loaded %d activities" }
+      ]
+    },
+    {
+      "name": "share_with_count",
+      "value": [
+        { "quantity": "one", "value": "Share the same items with %d item" },
+        { "quantity": "other", "value": "Share the same items with %d items" }
+      ]
+    },
+    {
+      "name": "share_create_links_for",
+      "value": [
+        { "quantity": "one", "value": "Create links for %d item" },
+        { "quantity": "other", "value": "Create links for %d items" }
+      ]
+    },
+    {
+      "name": "select_users_n",
+      "value": [
+        { "quantity": "one", "value": "Select %d user" },
+        { "quantity": "other", "value": "Select %d users" }
+      ]
+    },
+    {
+      "name": "album_selected_media",
+      "value": [
+        { "quantity": "one", "value": "%d media item selected" },
+        { "quantity": "other", "value": "%d media items selected" }
+      ]
+    },
+    {
+      "name": "backup_unauthorized_sources",
+      "value": [
+        { "quantity": "one", "value": "%d backup folder needs authorization again. Remove and add it again." },
+        { "quantity": "other", "value": "%d backup folders need authorization again. Remove and add them again." }
+      ]
+    },
+    {
+      "name": "backup_scan_failed_items",
+      "value": [
+        { "quantity": "one", "value": "%d item couldn't be read in the last scan. Check file access permissions." },
+        { "quantity": "other", "value": "%d items couldn't be read in the last scan. Check file access permissions." }
+      ]
+    },
+    {
+      "name": "folder_select_n",
+      "value": [
+        { "quantity": "one", "value": "Select %d folder" },
+        { "quantity": "other", "value": "Select %d folders" }
+      ]
+    },
+    {
+      "name": "folder_selected_n",
+      "value": [
+        { "quantity": "one", "value": "%d folder selected" },
+        { "quantity": "other", "value": "%d folders selected" }
+      ]
+    },
+    {
+      "name": "dialog_remove_photos_message",
+      "value": [
+        { "quantity": "one", "value": "Remove the %d selected photo from the album? Original files on the cloud are not deleted." },
+        { "quantity": "other", "value": "Remove the %d selected photos from the album? Original files on the cloud are not deleted." }
+      ]
+    },
+    {
+      "name": "dialog_delete_albums_message",
+      "value": [
+        { "quantity": "one", "value": "Delete the %d selected album? Original photos in them are not deleted." },
+        { "quantity": "other", "value": "Delete the %d selected albums? Original photos in them are not deleted." }
+      ]
+    },
+    {
+      "name": "dialog_delete_media_message",
+      "value": [
+        { "quantity": "one", "value": "Delete the %d selected media item? It can be restored from the cloud trash for a while." },
+        { "quantity": "other", "value": "Delete the %d selected media items? They can be restored from the cloud trash for a while." }
+      ]
+    },
+    {
+      "name": "dialog_delete_batch_message",
+      "value": [
+        { "quantity": "one", "value": "Delete the %d selected item? It will be moved to the cloud trash." },
+        { "quantity": "other", "value": "Delete the %d selected items? They will be moved to the cloud trash." }
+      ]
+    },
+    { "name": "upload_done_files", "value": [ { "quantity": "one", "value": "Upload complete: %d file" }, { "quantity": "other", "value": "Upload complete: %d files" } ] },
+    { "name": "uploaded_files", "value": [ { "quantity": "one", "value": "Uploaded: %d file" }, { "quantity": "other", "value": "Uploaded: %d files" } ] },
+    { "name": "upload_renamed", "value": [ { "quantity": "one", "value": "%d same-name file was renamed automatically" }, { "quantity": "other", "value": "%d same-name files were renamed automatically" } ] },
+    { "name": "transfer_moved_done", "value": [ { "quantity": "one", "value": "Moved: %d item" }, { "quantity": "other", "value": "Moved: %d items" } ] },
+    { "name": "transfer_copied_done", "value": [ { "quantity": "one", "value": "Copied: %d item" }, { "quantity": "other", "value": "Copied: %d items" } ] },
+    { "name": "toast_deleted_count", "value": [ { "quantity": "one", "value": "Deleted: %d item" }, { "quantity": "other", "value": "Deleted: %d items" } ] },
+    { "name": "toast_saved_count", "value": [ { "quantity": "one", "value": "Saved: %d item" }, { "quantity": "other", "value": "Saved: %d items" } ] },
+    { "name": "toast_cancelled_saved", "value": [ { "quantity": "one", "value": "Cancelled. Saved: %d item" }, { "quantity": "other", "value": "Cancelled. Saved: %d items" } ] },
+    { "name": "media_toast_found", "value": [ { "quantity": "one", "value": "Found %d new item" }, { "quantity": "other", "value": "Found %d new items" } ] },
+    { "name": "media_moved_done", "value": [ { "quantity": "one", "value": "Moved: %d media item" }, { "quantity": "other", "value": "Moved: %d media items" } ] },
+    { "name": "media_copied_done", "value": [ { "quantity": "one", "value": "Copied: %d media item" }, { "quantity": "other", "value": "Copied: %d media items" } ] },
+    { "name": "media_downloaded", "value": [ { "quantity": "one", "value": "Downloaded: %d item" }, { "quantity": "other", "value": "Downloaded: %d items" } ] },
+    { "name": "media_updating_items", "value": [ { "quantity": "one", "value": "Updating %d item…" }, { "quantity": "other", "value": "Updating %d items…" } ] },
+    { "name": "share_success", "value": [ { "quantity": "one", "value": "Shared: %d item" }, { "quantity": "other", "value": "Shared: %d items" } ] },
+    { "name": "backup_recorded_count", "value": [ { "quantity": "one", "value": "Recorded: %d media item" }, { "quantity": "other", "value": "Recorded: %d media items" } ] },
+    { "name": "backup_status_completed_with_errors", "value": [ { "quantity": "one", "value": "Backup complete (%d item couldn't be read)" }, { "quantity": "other", "value": "Backup complete (%d items couldn't be read)" } ] },
+    { "name": "lock_wait_retry", "value": [ { "quantity": "one", "value": "Wait %d second and try again" }, { "quantity": "other", "value": "Wait %d seconds and try again" } ] },
+    { "name": "lock_too_many_attempts", "value": [ { "quantity": "one", "value": "Too many failed attempts. Wait %d second." }, { "quantity": "other", "value": "Too many failed attempts. Wait %d seconds." } ] },
+    { "name": "lock_failed_count", "value": [ { "quantity": "one", "value": "Failed %d time in a row" }, { "quantity": "other", "value": "Failed %d times in a row" } ] }
+  ]
+}

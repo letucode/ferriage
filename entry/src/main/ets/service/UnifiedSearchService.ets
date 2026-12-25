@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Nextcloud 统一搜索服务。
  * 通过 OCS Search v2 调用 Files provider，返回文件条目与分页游标。
  */

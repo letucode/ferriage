@@ -1,4 +1,4 @@
-﻿/**
+/**
  * 账号凭据安全存储。
  * 应用密码只写入 Asset Store，不进入 Preferences 明文。
  * alias 采用 128-bit 双哈希命名空间，并在条目中保存 accountId 用于读取校验，

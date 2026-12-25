@@ -1,4 +1,4 @@
-﻿/**
+/**
  * HTTP 请求服务。
  * 基于 RemoteCommunicationKit（rcp）实现任意 HTTP 方法（含 WebDAV 的 PROPFIND/PROPPATCH/MOVE 等），
  * 统一处理 Basic 认证、DAV/OCS/JSON 请求头与二进制下载。

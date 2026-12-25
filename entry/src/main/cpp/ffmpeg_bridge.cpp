@@ -1,4 +1,4 @@
-﻿// FFmpeg 原生桥：探测 + 转封装/转码。
+// FFmpeg 原生桥：探测 + 转封装/转码。
 // 仅在 include/ 下存在 FFmpeg 头文件时参与编译（见 CMakeLists.txt）。
 
 #include "ffmpeg_api.h"

@@ -1,5 +1,10 @@
-﻿/**
- * 鍏变韩鏈湴濯掍綋娴佹湇鍔°€? * 鍦?127.0.0.1 涓婂悓鏃舵彁渚涗袱绫绘簮锛? *  - proxy锛氳浆鍙戝甫閴存潈鐨?WebDAV Range 璇锋眰锛堝湪绾跨洿杩烇級锛? *  - file 锛氳鍙栨湰鍦版枃浠讹紙鍚浆鐮佷腑浠嶅湪澧為暱鐨勬枃浠讹級銆? * 杩涚▼鍐呭彧缁戝畾涓€娆＄鍙ｏ紝渚?Video / AVPlayer / FFmpeg 鍏卞悓璇诲彇銆? */
+/**
+ * 共享本地媒体流服务。
+ * 在 127.0.0.1 上同时提供两类源：
+ *  - proxy：转发带鉴权的 WebDAV Range 请求（在线直连）；
+ *  - file ：读取本地文件（含转码中仍在增长的文件）。
+ * 进程内只绑定一次端口，供 Video / AVPlayer / FFmpeg 共同读取。
+ */
 
 import { fileIo } from '@kit.CoreFileKit';
 import { socket } from '@kit.NetworkKit';
@@ -10,14 +15,14 @@ import { AdaptiveRangePolicy } from './AdaptiveRangePolicy';
 import { HttpBinaryResult, HttpService } from './HttpService';
 import { MediaDiagnostics } from './MediaDiagnostics';
 
-/** 鍐呭瓨婊氬姩棰勫彇绐楀彛锛堜粎 proxy 浣跨敤锛?*/
+/** 内存滚动预取窗口（仅 proxy 使用） */
 class ProxyWindow {
-  /** data[0] 瀵瑰簲鐨勭粷瀵瑰亸绉伙紱-1 琛ㄧず绌?*/
+  /** data[0] 对应的绝对偏移；-1 表示空 */
   start: number = -1;
   data: ArrayBuffer = new ArrayBuffer(0);
 }
 
-/** 宸叉敞鍐岀殑娴佹簮 */
+/** 已注册的流源 */
 export interface StreamEntry {
   token: string;
   /** 'proxy' | 'file' */
@@ -30,28 +35,28 @@ export interface StreamEntry {
   growing: boolean;
   done: boolean;
   failed: boolean;
-  /** 鍐呭瓨棰勫彇绐楀彛 */
+  /** 内存预取窗口 */
   window: ProxyWindow;
-  /** 鍔ㄦ€佺獥鍙ｅぇ灏忥紙2MB鈥?6MB锛?*/
+  /** 动态窗口大小（2MB–16MB） */
   windowSize: number;
-  /** 涓婃鍙戦€佸埌鐨勭粷瀵瑰亸绉伙紝鐢ㄤ簬鍒ゆ柇鈥滆繛缁画鎾€?*/
+  /** 上次发送到的绝对偏移，用于判断“连续续播” */
   lastServedEnd: number;
-  /** 鏄惁姝ｅ湪濉厖绐楀彛锛坧er-token 涓茶閿侊級 */
+  /** 是否正在填充窗口（per-token 串行锁） */
   fillBusy: boolean;
-  /** 绛夊緟濉厖瀹屾垚鐨勫洖璋?*/
+  /** 等待填充完成的回调 */
   fillWaiters: (() => void)[];
-  /** 鏄惁宸查噴鏀?*/
+  /** 是否已释放 */
   released: boolean;
-  /** 涓婃绐楀彛濉厖浣跨敤鐨勫苟琛岃繛鎺ユ暟 */
+  /** 上次窗口填充使用的并行连接数 */
   lastFillConnections: number;
-  /** 涓婃绐楀彛濉厖鑰楁椂锛坢s锛?*/
+  /** 上次窗口填充耗时（ms） */
   lastFillElapsedMs: number;
-  /** 涓婃濉厖鍒嗘瀛楄妭鏁?*/
+  /** 上次填充分段字节数 */
   lastFillBytes: number;
-  /** 璇?token 鍏变韩鐨?rcp 浼氳瘽姹?*/
+  /** 该 token 共享的 rcp 会话池 */
   sessions: rcp.Session[];
   sessionIndex: number;
-  /** 1MB 鍧楃紦瀛?*/
+  /** 1MB 块缓存 */
   blockCache: Map<number, ArrayBuffer>;
   blockOrder: number[];
   cacheBytes: number;
@@ -117,7 +122,7 @@ export interface StreamTuning {
   maxConcurrentRanges: number;
 }
 
-/** 绐楀彛璇婃柇蹇収锛堣嚜妫€浣跨敤锛?*/
+/** 窗口诊断快照（自检使用） */
 export interface StreamDiag {
   windowSize: number;
   windowBytes: number;
@@ -126,20 +131,20 @@ export interface StreamDiag {
   bytesPerSec: number;
 }
 
-/** 娉ㄥ唽缁撴灉 */
+/** 注册结果 */
 export interface StreamSource {
   url: string;
   token: string;
 }
 
-/** 瑙ｆ瀽鍚庣殑 Range */
+/** 解析后的 Range */
 interface StreamRange {
   start: number;
   end: number;
   hasRange: boolean;
 }
 
-/** 涓€娆￠鍙栫粨鏋?*/
+/** 一次预取结果 */
 interface ProxyRangeResult {
   start: number;
   end: number;
@@ -149,7 +154,7 @@ interface ProxyRangeResult {
   elapsedMs: number;
 }
 
-/** 鍏变韩娴佹湇鍔?*/
+/** 共享流服务 */
 export class MediaStreamServer {
   private static instance: MediaStreamServer = new MediaStreamServer();
   private static readonly CHUNK: number = 1024 * 1024;
@@ -157,12 +162,12 @@ export class MediaStreamServer {
   private static readonly RANGE_CHUNK: number = 2 * 1024 * 1024;
   private static readonly WAIT_TIMEOUT: number = 20000;
   private static readonly WINDOW_MIN: number = 2 * 1024 * 1024;
-  /** 棣栧寘灏忕獥锛氶甯у墠鍏堝彇灏忕獥鍙ｄ互灏藉揩鍑虹敾闈紝鍙戦€佸悗澧炶嚦 WINDOW_MIN */
+  /** 首包小窗：首帧前先取小窗口以尽快出画面，发送后增至 WINDOW_MIN */
   private static readonly FIRST_WINDOW: number = 512 * 1024;
   private static readonly WINDOW_MAX: number = 16 * 1024 * 1024;
   private static readonly WINDOW_GROW: number = 2;
   private static readonly GLOBAL_WINDOW_LIMIT: number = 32 * 1024 * 1024;
-  /** 浠ｇ悊鍧楃紦瀛橈細1MB 鍧楋紝姣?token 16MB */
+  /** 代理块缓存：1MB 块，每 token 16MB */
   private static readonly BLOCK_BYTES: number = 1024 * 1024;
   private static readonly CACHE_LIMIT_BYTES: number = 16 * 1024 * 1024;
   private static readonly DEFAULT_READ_AHEAD: number = 8 * 1024 * 1024;
@@ -173,15 +178,15 @@ export class MediaStreamServer {
   private starting: Promise<number> | null = null;
   private entries: Map<string, StreamEntry> = new Map();
   private counter: number = 0;
-  /** 璺?token 绐楀彛鍐呭瓨鎬诲瓧鑺?*/
+  /** 各 token 窗口内存总字节 */
   private liveWindowBytes: number = 0;
 
-  /** 鍗曚緥 */
+  /** 单例 */
   static shared(): MediaStreamServer {
     return MediaStreamServer.instance;
   }
 
-  /** 褰撳墠绔彛锛? 琛ㄧず鏈惎鍔級 */
+  /** 当前端口（0 表示未启动） */
   currentPort(): number {
     return this.port;
   }
@@ -192,7 +197,7 @@ export class MediaStreamServer {
     return entry === undefined ? 0 : entry.cacheHits;
   }
 
-  /** 绐楀彛璇婃柇蹇収锛堣嚜妫€浣跨敤锛?*/
+  /** 窗口诊断快照（自检使用） */
   /** 结束 probe 干扰，开始统计 AVPlayer 请求 */
   resetDeliveryStats(token: string): void {
     const entry: StreamEntry | undefined = this.entries.get(token);
@@ -249,7 +254,7 @@ export class MediaStreamServer {
     };
   }
 
-  /** 娉ㄥ唽 WebDAV 鐩磋繛浠ｇ悊婧愶紱mimeTypeOverride 闈炵┖鏃跺己鍒朵娇鐢紙濡?application/pdf锛?*/
+  /** 注册 WebDAV 直连代理源；mimeTypeOverride 非空时强制使用（如 application/pdf） */
   async registerProxy(account: CloudAccount, file: CloudFile,
     sourceUrl: string = '', mimeTypeOverride: string = ''): Promise<StreamSource> {
     const port: number = await this.ensureStarted();
@@ -317,7 +322,7 @@ export class MediaStreamServer {
     return { url: `http://127.0.0.1:${port}/${token}`, token: token };
   }
 
-  /** 娉ㄥ唽鏈湴鏂囦欢婧愶紱growing 琛ㄧず鏂囦欢鍙兘浠嶅湪鍐欏叆 */
+  /** 注册本地文件源；growing 表示文件可能仍在写入 */
   async registerFile(path: string, mimeType: string, fileSize: number,
     growing: boolean): Promise<StreamSource> {
     const port: number = await this.ensureStarted();
@@ -384,7 +389,7 @@ export class MediaStreamServer {
     return { url: `http://127.0.0.1:${port}/${token}`, token: token };
   }
 
-  /** 鏍囪澧為暱鏂囦欢宸插畬鎴?*/
+  /** 标记增长文件已完成 */
   markComplete(token: string): void {
     const entry: StreamEntry | undefined = this.entries.get(token);
     if (entry === undefined) {
@@ -395,7 +400,7 @@ export class MediaStreamServer {
     entry.fileSize = this.statSize(entry.path);
   }
 
-  /** 鏍囪澧為暱鏂囦欢澶辫触 */
+  /** 标记增长文件失败 */
   markFailed(token: string): void {
     const entry: StreamEntry | undefined = this.entries.get(token);
     if (entry === undefined) {
@@ -405,7 +410,7 @@ export class MediaStreamServer {
     entry.done = true;
   }
 
-  /** 閲婃斁涓€涓簮 */
+  /** 释放一个源 */
   release(token: string): void {
     if (token.length === 0) {
       return;
@@ -432,7 +437,7 @@ export class MediaStreamServer {
     this.entries.delete(token);
   }
 
-  /** 纭繚鐩戝惉宸插惎鍔?*/
+  /** 确保监听已启动 */
   private async ensureStarted(): Promise<number> {
     if (this.port > 0) {
       return this.port;
@@ -449,7 +454,7 @@ export class MediaStreamServer {
     }
   }
 
-  /** 鎵弿鍙敤绔彛 */
+  /** 扫描可用端口 */
   private async listen(): Promise<number> {
     for (let port = 18095; port <= 18165; port++) {
       const ok: boolean = await this.tryListen(port);
@@ -461,17 +466,17 @@ export class MediaStreamServer {
     return 0;
   }
 
-  /** 灏濊瘯鐩戝惉鎸囧畾绔彛 */
+  /** 尝试监听指定端口 */
   private async tryListen(port: number): Promise<boolean> {
     const server: socket.TCPSocketServer = socket.constructTCPSocketServerInstance();
     try {
       await server.listen({ address: '127.0.0.1', port: port, family: 1 });
     } catch (error) {
-      // 绔彛琚崰鐢細鍏抽棴鏈鍒涘缓鐨勫疄渚嬶紝閬垮厤閫愪釜绔彛灏濊瘯鏃舵硠婕?
+      // 端口被占用：关闭本次创建的实例，避免逐个端口尝试时泄漏
       try {
         server.close();
       } catch (closeError) {
-        // 瀹炰緥鏈繘鍏ョ洃鍚€佹椂鍏抽棴鍙兘鎶涢敊锛屽拷鐣?
+        // 实例未进入监听态时关闭可能抛错，忽略
       }
       return false;
     }
@@ -483,14 +488,14 @@ export class MediaStreamServer {
           this.forgetConnection(connection);
         });
       } catch (error) {
-        // 閮ㄥ垎鐗堟湰涓嶆敮鎸?close 浜嬩欢锛岃繛鎺ュ洖鏀朵緷璧栧叧闂矾寰?
+        // 部分版本不支持 close 事件，连接回收依赖关闭路径
       }
       this.attach(connection);
     });
     return true;
   }
 
-  /** 浠庢椿鍔ㄨ繛鎺ュ垪琛ㄧЩ闄ゅ凡鍏抽棴鐨勮繛鎺ワ紙骞傜瓑锛?*/
+  /** 从活动连接列表移除已关闭的连接（幂等） */
   private forgetConnection(connection: socket.TCPSocketConnection): void {
     const index: number = this.connections.indexOf(connection);
     if (index >= 0) {
@@ -498,7 +503,7 @@ export class MediaStreamServer {
     }
   }
 
-  /** 璇诲彇绱Н鐨勮姹傚ご锛堟敮鎸?keep-alive 椤哄簭澶氳姹傦級 */
+  /** 读取累积的请求头（支持 keep-alive 顺序多请求） */
   private attach(connection: socket.TCPSocketConnection): void {
     let buffer: ArrayBuffer = new ArrayBuffer(0);
     let queue: Promise<void> = Promise.resolve();
@@ -521,7 +526,7 @@ export class MediaStreamServer {
     });
   }
 
-  /** 澶勭悊涓€娆¤姹?*/
+  /** 处理一次请求 */
   private async handleRequest(connection: socket.TCPSocketConnection,
     request: string): Promise<void> {
     const firstLineEnd: number = request.indexOf('\r\n');
@@ -562,7 +567,7 @@ export class MediaStreamServer {
     }
   }
 
-  /** 浠ｇ悊 WebDAV 婧愶細鍐呭瓨婊氬姩绐楀彛鍒囩墖锛? 杩炴帴骞惰棰勫彇 */
+  /** 代理 WebDAV 源：内存滚动窗口切片，多连接并行预取 */
   private async serveProxy(connection: socket.TCPSocketConnection, entry: StreamEntry,
     rangeHeader: string): Promise<void> {
     const total: number = entry.fileSize;
@@ -651,7 +656,7 @@ export class MediaStreamServer {
     entry.acceptPlayerStats = false;
   }
 
-  /** 璁剧疆浠ｇ悊璇诲墠瀛楄妭鏁帮紙椤甸潰鎸夌爜鐜囪绠楋級 */
+  /** 设置代理读前字节数（页面按码率计算） */
   setReadAhead(token: string, bytes: number): void {
     const entry: StreamEntry | undefined = this.entries.get(token);
     if (entry === undefined || entry.kind !== 'proxy') {
@@ -662,7 +667,7 @@ export class MediaStreamServer {
     entry.readAheadBytes = Math.max(min, Math.min(max, bytes));
   }
 
-  /** 澶?MP4/MOV 寮傛棰勫彇灏鹃儴 2MB锛堥潪 faststart 鐨?moov锛?*/
+  /** 对 MP4/MOV 异步预取尾部 2MB（非 faststart 的 moov） */
   warmTail(token: string): void {
     const entry: StreamEntry | undefined = this.entries.get(token);
     if (entry === undefined || entry.kind !== 'proxy' || entry.fileSize <= 0) {
@@ -1084,7 +1089,7 @@ export class MediaStreamServer {
     }
   }
 
-  /** 鏍￠獙鍒嗘鍝嶅簲锛氱姸鎬佺爜銆丆ontent-Range 璧风偣銆侀暱搴?*/
+  /** 校验分段响应：状态码、Content-Range 起点、长度 */
   private static segmentOk(item: ProxyRangeResult, endLimit: number,
     fileSize: number): boolean {
     if (item.body === undefined || item.body.byteLength === 0) {
@@ -1111,7 +1116,7 @@ export class MediaStreamServer {
     return false;
   }
 
-  /** 绐楀彛鏄惁瑕嗙洊鍖洪棿 */
+  /** 窗口是否覆盖区间 */
   private windowCovers(entry: StreamEntry, start: number, end: number): boolean {
     if (entry.window.start < 0) {
       return false;
@@ -1120,7 +1125,7 @@ export class MediaStreamServer {
     return start >= entry.window.start && end <= entry.window.start + len - 1;
   }
 
-  /** 鍏ㄥ眬鍐呭瓨涓婇檺锛氬繀瑕佹椂娓呯悊绌洪棽绐楀彛骞舵敹缂╅渶姹?*/
+  /** 全局内存上限：必要时清理空闲窗口并收缩需求 */
   private enforceGlobalLimit(neededBytes: number, exceptToken: string): number {
     if (this.liveWindowBytes + neededBytes <= MediaStreamServer.GLOBAL_WINDOW_LIMIT) {
       return neededBytes;
@@ -1143,7 +1148,7 @@ export class MediaStreamServer {
     return available > MediaStreamServer.WINDOW_MIN ? available : MediaStreamServer.WINDOW_MIN;
   }
 
-  /** 骞惰濉厖绐楀彛锛屼繚搴忔嫾瑁?*/
+  /** 并行填充窗口，保序拼接 */
   private async fillWindow(entry: StreamEntry, start: number,
     targetBytes: number): Promise<ArrayBuffer> {
     const total: number = entry.fileSize;
@@ -1189,7 +1194,7 @@ export class MediaStreamServer {
         let stop: boolean = false;
         for (let index = 0; index < batch.length; index++) {
           const item: ProxyRangeResult = batch[index];
-          // 浠呮帴鍙?206锛涙湇鍔＄瀵光€滀粠 0 寮€濮嬩笖瑕嗙洊鏁存枃浠垛€濈殑璇锋眰杩斿洖 200 鏃朵篃鍏煎
+          // 仅接受 206；服务端对“从 0 开始且覆盖整个文件”的请求返回 200 时也兼容
           const fullBody: boolean = item.code === 200 && item.start === 0 && total > 0 &&
             item.body !== undefined && item.body.byteLength === total;
           if ((item.code !== 206 && !fullBody) || item.body === undefined ||
@@ -1227,7 +1232,7 @@ export class MediaStreamServer {
     return buffer.buffer.slice(0, filled);
   }
 
-  /** 纭繚绐楀彛瑕嗙洊鎵€闇€鍖洪棿锛堝姩鎬佸闀?鍥炶惤 + per-token 涓茶閿侊級 */
+  /** 确保窗口覆盖所需区间（动态增长/回退 + per-token 串行锁） */
   private async ensureWindow(entry: StreamEntry, neededStart: number,
     neededEnd: number): Promise<boolean> {
     if (entry.released) {
@@ -1260,7 +1265,7 @@ export class MediaStreamServer {
       if (entry.released) {
         return false;
       }
-      // 涓€娆＄綉缁滄姈鍔ㄥ氨浼氳鏁寸獥浣滃簾锛涘厛鍘熸牱閲嶈瘯涓€娆★紝鍐嶅垽瀹氬け璐?
+      // 一次网络抖动就会让整窗作废；先原样重试一次，再判定失败
       if (data.byteLength === 0) {
         MediaDiagnostics.warn('stream', `window refill retry start=${neededStart}`);
         data = await this.fillWindow(entry, neededStart, target);
@@ -1283,14 +1288,14 @@ export class MediaStreamServer {
     }
   }
 
-  /** 绛夊緟绐楀彛濉厖瀹屾垚 */
+  /** 等待窗口填充完成 */
   private waitFill(entry: StreamEntry): Promise<void> {
     return new Promise<void>((resolve: () => void) => {
       entry.fillWaiters.push(resolve);
     });
   }
 
-  /** 鍞ら啋绛夊緟鑰?*/
+  /** 唤醒等待者 */
   private wakeFill(entry: StreamEntry): void {
     const waiters: (() => void)[] = entry.fillWaiters;
     entry.fillWaiters = [];
@@ -1299,7 +1304,7 @@ export class MediaStreamServer {
     }
   }
 
-  /** 浠ｇ悊鏁存枃浠惰繛缁祦锛泂tart 鐢ㄤ簬 bytes=<offset>- 鐨勫熬閮ㄨ姹?*/
+  /** 代理整文件连续流；start 用于 bytes=<offset>- 的尾部请求 */
   private async streamProxy(connection: socket.TCPSocketConnection, entry: StreamEntry,
     startOffset: number = 0, rangeHeader: string = ''): Promise<void> {
     const total: number = entry.fileSize;
@@ -1328,7 +1333,7 @@ export class MediaStreamServer {
     }
   }
 
-  /** 棰勫彇涓€娈典唬鐞嗘暟鎹?*/
+  /** 预取一段代理数据 */
   private async fetchProxyRange(session: rcp.Session, entry: StreamEntry, start: number,
     end: number): Promise<ProxyRangeResult> {
     const begin: number = Date.now();
@@ -1356,7 +1361,7 @@ export class MediaStreamServer {
     }
   }
 
-  /** 鏈湴鏂囦欢婧?*/
+  /** 本地文件源 */
   private async serveFile(connection: socket.TCPSocketConnection, entry: StreamEntry,
     rangeHeader: string): Promise<void> {
     if (rangeHeader.length === 0) {
@@ -1364,8 +1369,8 @@ export class MediaStreamServer {
       return;
     }
     if (entry.growing && !entry.done) {
-      // 澧為暱鏂囦欢鐨勫紑鍖洪棿璇锋眰锛坆ytes=0-锛夊繀椤绘寔缁祦寮忚緭鍑猴紝
-      // 鍚﹀垯鎸夊綋鍓嶅ぇ灏忚繑鍥炴湁闄愮墖娈典細琚挱鏀惧櫒褰撲綔鏂囦欢缁撴潫銆?
+      // 增长文件的开放区间请求（bytes=0-）必须持续流式输出，
+      // 否则按当前大小返回有限片段会被播放器当作文件结束。
       const openRange: StreamRange = this.parseRange(rangeHeader, 0);
       if (rangeHeader.trim().endsWith('-') && openRange.start <= 0) {
         await this.streamFile(connection, entry);
@@ -1399,7 +1404,7 @@ export class MediaStreamServer {
     await this.sendResponse(connection, 206, entry.mimeType, body.byteLength, contentRange, body, true);
   }
 
-  /** 鏈湴鏁存枃浠惰繛缁祦锛堝惈澧為暱鏂囦欢锛?*/
+  /** 本地整文件连续流（含增长文件） */
   private async streamFile(connection: socket.TCPSocketConnection, entry: StreamEntry): Promise<void> {
     let header: string = `HTTP/1.1 200 OK\r\nContent-Type: ${entry.mimeType}\r\n` +
       'Accept-Ranges: bytes\r\nAccess-Control-Allow-Origin: *\r\nConnection: keep-alive\r\n';
@@ -1444,7 +1449,7 @@ export class MediaStreamServer {
     this.closeConnection(connection);
   }
 
-  /** 绛夊緟鏂囦欢澧為暱鍒版寚瀹氬ぇ灏?*/
+  /** 等待文件增长到指定大小 */
   private async waitForSize(entry: StreamEntry, needed: number): Promise<number> {
     const deadline: number = Date.now() + MediaStreamServer.WAIT_TIMEOUT;
     while (true) {
@@ -1459,7 +1464,7 @@ export class MediaStreamServer {
     }
   }
 
-  /** 鍙戦€佸畬鏁村搷搴旓紙澶?+ 浣擄級 */
+  /** 发送完整响应（头 + 体） */
   private async sendResponse(connection: socket.TCPSocketConnection, code: number,
     contentType: string, contentLength: number, contentRange: string, body: ArrayBuffer,
     partial: boolean): Promise<void> {
@@ -1485,7 +1490,7 @@ export class MediaStreamServer {
       return;
     }
     if (code === 200 && body.byteLength === 0 && contentLength > 0) {
-      // HEAD锛氬彧鍙戝ご
+      // HEAD：只发头
       this.closeConnection(connection);
       return;
     }
@@ -1498,7 +1503,7 @@ export class MediaStreamServer {
     this.closeConnection(connection);
   }
 
-  /** 鍙戦€佸搷搴斿ご */
+  /** 发送响应头 */
   private async sendHeader(connection: socket.TCPSocketConnection, header: string): Promise<boolean> {
     try {
       const bytes: Uint8Array = MediaStreamServer.encode(header);
@@ -1509,7 +1514,7 @@ export class MediaStreamServer {
     }
   }
 
-  /** 鍙戦€佸搷搴斾綋锛涙寜灏忓潡鍙戦€侊紝閬垮厤涓€娆℃€у婊?socket 鍙戦€侀槦鍒?*/
+  /** 发送响应体；按小块发送，避免一次性塞满 socket 发送队列 */
   private async sendBodyChunked(connection: socket.TCPSocketConnection,
     body: ArrayBuffer): Promise<boolean> {
     let offset: number = 0;
@@ -1526,17 +1531,17 @@ export class MediaStreamServer {
     return true;
   }
 
-  /** 鍏抽棴杩炴帴 */
+  /** 关闭连接 */
   private closeConnection(connection: socket.TCPSocketConnection): void {
     try {
       connection.close();
     } catch (error) {
-      // 宸插叧闂椂蹇界暐
+      // 已关闭时忽略
     }
     this.forgetConnection(connection);
   }
 
-  /** 璇诲彇鏂囦欢鐗囨 */
+  /** 读取文件片段 */
   private readChunk(path: string, offset: number, length: number): ArrayBuffer | null {
     if (length <= 0) {
       return new ArrayBuffer(0);
@@ -1558,7 +1563,7 @@ export class MediaStreamServer {
     }
   }
 
-  /** 鏂囦欢澶у皬 */
+  /** 文件大小 */
   private statSize(path: string): number {
     if (path.length === 0) {
       return 0;
@@ -1570,7 +1575,7 @@ export class MediaStreamServer {
     }
   }
 
-  /** 瑙ｆ瀽 Content-Range 璧风偣锛涢潪娉曡繑鍥?-1 */
+  /** 解析 Content-Range 起点；非法返回 -1 */
   private static rangeStartOf(contentRange: string): number {
     const prefix: number = contentRange.indexOf('bytes');
     if (prefix < 0) {
@@ -1584,7 +1589,7 @@ export class MediaStreamServer {
     return Number.isFinite(start) ? start : -1;
   }
 
-  /** 瑙ｆ瀽 Range 澶?*/
+  /** 解析 Range 头 */
   private parseRange(value: string, fileSize: number): StreamRange {
     if (value.length === 0) {
       return { start: 0, end: fileSize > 0 ? fileSize - 1 : MediaStreamServer.RANGE_CHUNK - 1,
@@ -1597,7 +1602,7 @@ export class MediaStreamServer {
     }
     const startText: string = value.substring(value.indexOf('=') + 1, dash).trim();
     const endText: string = value.substring(dash + 1).trim();
-    // 鍚庣紑鍖洪棿 bytes=-N锛氳繑鍥炴枃浠舵湯灏?N 瀛楄妭
+    // 后缀区间 bytes=-N：返回文件末尾 N 字节
     if (startText.length === 0 && endText.length > 0 && fileSize > 0) {
       const suffix: number = Number(endText);
       if (Number.isFinite(suffix) && suffix > 0) {
@@ -1620,7 +1625,7 @@ export class MediaStreamServer {
     return { start: start, end: end, hasRange: true };
   }
 
-  /** 璇诲彇璇锋眰澶达紙鎸夎鍖归厤锛岄伩鍏?if-range 鍛戒腑 range 瀛愪覆锛?*/
+  /** 读取请求头（按行匹配，避免 if-range 命中 range 子串） */
   private headerValue(request: string, name: string): string {
     const prefix: string = `${name.toLowerCase()}:`;
     const lines: string[] = request.split('\r\n');
@@ -1633,21 +1638,21 @@ export class MediaStreamServer {
     return '';
   }
 
-  /** 鐢熸垚 token */
+  /** 生成 token */
   private nextToken(prefix: string): string {
     this.counter++;
     const stamp: string = Date.now().toString(36);
     return `${prefix}${stamp}${this.counter}`;
   }
 
-  /** 寤惰繜 */
+  /** 延迟 */
   private sleep(milliseconds: number): Promise<void> {
     return new Promise<void>((resolve: () => void) => {
       setTimeout(() => resolve(), milliseconds);
     });
   }
 
-  /** 鎷兼帴 ArrayBuffer */
+  /** 拼接 ArrayBuffer */
   private static concat(first: ArrayBuffer, second: ArrayBuffer): ArrayBuffer {
     if (first.byteLength === 0) {
       return second;
@@ -1658,7 +1663,7 @@ export class MediaStreamServer {
     return total.buffer;
   }
 
-  /** 璇锋眰澶磋浆瀛楃涓?*/
+  /** 请求头转字符串 */
   private static toText(data: ArrayBuffer): string {
     const bytes: Uint8Array = new Uint8Array(data);
     let text: string = '';
@@ -1669,7 +1674,7 @@ export class MediaStreamServer {
     return text;
   }
 
-  /** 瀛楃涓茶浆瀛楄妭 */
+  /** 字符串转字节 */
   private static encode(text: string): Uint8Array {
     const bytes: Uint8Array = new Uint8Array(text.length);
     for (let index = 0; index < text.length; index++) {

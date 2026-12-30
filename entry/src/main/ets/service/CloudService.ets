@@ -1900,7 +1900,7 @@ export class CloudService {
     let file: fileIo.File | null = null;
     let session: rcp.Session | null = null;
     try {
-      file = fileIo.openSync(localPath, fileIo.OpenMode.READ_ONLY);
+      file = await fileIo.open(localPath, fileIo.OpenMode.READ_ONLY);
       session = HttpService.createSession();
       while (!state.failed && !state.canceled) {
         if (control !== null && control.isCanceled()) {
@@ -1923,13 +1923,16 @@ export class CloudService {
         const offset: number = (index - 1) * chunkSize;
         let buffer: ArrayBuffer;
         try {
-          buffer = CloudService.readExact(file.fd, offset, expected);
+          buffer = await CloudService.readExact(file.fd, offset, expected);
         } catch (readError) {
           state.failed = true;
           state.error = readError instanceof Error ? readError.message : 'Failed to read chunk';
           break;
         }
         try {
+          if (state.failed || state.canceled || (control !== null && control.isCanceled())) {
+            break;
+          }
           await CloudService.putChunk(account, uploadId, index, buffer, destUrl, totalSize, session,
             control, token);
         } catch (putError) {
@@ -1961,28 +1964,33 @@ export class CloudService {
         TransferPerf.log('chunk_error', `uploadId=${uploadId} error=${state.error}`);
       }
     } finally {
-      if (file !== null) {
-        fileIo.closeSync(file);
-      }
-      if (session !== null) {
-        HttpService.closeSession(session);
+      try {
+        if (file !== null) {
+          await fileIo.close(file);
+        }
+      } finally {
+        if (session !== null) {
+          HttpService.closeSession(session);
+        }
       }
     }
   }
 
   /** 从文件绝对偏移读取指定长度，循环补读直到读满 */
-  private static readExact(fd: number, offset: number, length: number): ArrayBuffer {
+  private static async readExact(fd: number, offset: number, length: number): Promise<ArrayBuffer> {
     const buffer: ArrayBuffer = new ArrayBuffer(length);
     const target: Uint8Array = new Uint8Array(buffer);
     let total: number = 0;
     while (total < length) {
       const remaining: number = length - total;
-      const temp: ArrayBuffer = new ArrayBuffer(remaining);
-      const got: number = fileIo.readSync(fd, temp, { offset: offset + total, length: remaining });
+      const temp: ArrayBuffer = total === 0 ? buffer : new ArrayBuffer(remaining);
+      const got: number = await fileIo.read(fd, temp, { offset: offset + total, length: remaining });
       if (got <= 0) {
         break;
       }
-      target.set(new Uint8Array(temp, 0, got), total);
+      if (total > 0) {
+        target.set(new Uint8Array(temp, 0, got), total);
+      }
       total += got;
     }
     if (total !== length) {
@@ -2045,7 +2053,7 @@ export class CloudService {
       let offset: number = 0;
       while (offset < size) {
         const length: number = Math.min(step, size - offset);
-        const chunk: ArrayBuffer = CloudService.readExact(file.fd, offset, length);
+        const chunk: ArrayBuffer = await CloudService.readExact(file.fd, offset, length);
         await md5.update({ data: new Uint8Array(chunk) });
         await sha1.update({ data: new Uint8Array(chunk) });
         offset += length;
@@ -2080,7 +2088,7 @@ export class CloudService {
       let offset: number = 0;
       while (offset < size) {
         const length: number = Math.min(step, size - offset);
-        const chunk: ArrayBuffer = CloudService.readExact(file.fd, offset, length);
+        const chunk: ArrayBuffer = await CloudService.readExact(file.fd, offset, length);
         await md.update({ data: new Uint8Array(chunk) });
         offset += length;
       }

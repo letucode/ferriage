@@ -144,8 +144,15 @@ export class AvatarService {
     const dir: string = AvatarService.accountDir(cacheDir, account);
     const target: string = `${dir}/${key}.img`;
     try {
-      if (!fileIo.accessSync(dir)) {
-        fileIo.mkdirSync(dir, true);
+      if (!await fileIo.access(dir)) {
+        try {
+          await fileIo.mkdir(dir, true);
+        } catch (error) {
+          // 其他头像请求可能已创建同一目录
+          if (!await fileIo.access(dir)) {
+            return undefined;
+          }
+        }
       }
     } catch (error) {
       return undefined;
@@ -153,21 +160,21 @@ export class AvatarService {
     let data: ArrayBuffer | undefined = undefined;
     let stale: ArrayBuffer | undefined = undefined;
     try {
-      if (fileIo.accessSync(target) && fileIo.statSync(target).size > 0) {
-        const info = fileIo.statSync(target);
+      const info: fileIo.Stat = await fileIo.stat(target);
+      if (info.size > 0) {
         const mtimeMs: number = info.mtime < 100000000000 ? info.mtime * 1000 : info.mtime;
         const fresh: boolean = Date.now() - mtimeMs <= AvatarService.TTL_MS;
-        const file = fileIo.openSync(target, fileIo.OpenMode.READ_ONLY);
+        const file: fileIo.File = await fileIo.open(target, fileIo.OpenMode.READ_ONLY);
         try {
           const buffer: ArrayBuffer = new ArrayBuffer(info.size);
-          fileIo.readSync(file.fd, buffer);
+          await fileIo.read(file.fd, buffer);
           if (fresh) {
             data = buffer;
           } else {
             stale = buffer;
           }
         } finally {
-          fileIo.closeSync(file);
+          await fileIo.close(file);
         }
       }
     } catch (error) {
@@ -191,12 +198,12 @@ export class AvatarService {
         }
         if (data !== undefined && data.byteLength > 0 && result.body !== undefined) {
           try {
-            const file = fileIo.openSync(target,
+            const file: fileIo.File = await fileIo.open(target,
               fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE | fileIo.OpenMode.TRUNC);
             try {
-              fileIo.writeSync(file.fd, data);
+              await fileIo.write(file.fd, data);
             } finally {
-              fileIo.closeSync(file);
+              await fileIo.close(file);
             }
           } catch (error) {
             // 磁盘缓存失败不影响展示
